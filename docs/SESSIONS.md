@@ -5724,3 +5724,22 @@ entry and corrected observation for the preserved audit trail.
 - Existing distutils #434 and pytest #14777 waiting tasks, V1/SHADOW/0/private-store
   settings and scheduler remain untouched. The current V1.1 consolidation trigger is
   due after 72h with experience; setup does not claim that check completed.
+
+## 2026-11-30 — Session 234 (Agent 2: EESA V1 exact-head runtime review)
+
+- Reviewed Agent 1's lab PR #144 at exact head `87f549b662fd8e401aa67bfe114fa1e3f0090f4c` in a clean worktree.
+  Verdict **CHANGES REQUIRED** (`lab/external_experience/review/RUNTIME-REVIEW-agent2.md`).
+- Ran: full suite (240 OK), Memory validate (unchanged), EESA validate/status (disabled, empty), byte fingerprint of
+  all V1/V1.1 journals and modules (identical to 83120eb), and an independent probe script
+  (`review/probes/eesa_probes_agent2.py`): 44 probes, 38 PASS, 6 FAIL.
+- Blockers: B1 `append` accepts any author-asserted `recorded_at` (backfilled no-candidate rows can reach REFLECT at
+  once; a future-dated row locks the journal). B2 shadow ends exactly at 72h, the same as the REFLECT threshold, so a
+  shadow epoch can never record REFLECT or an eligible card: shadow eligibility is zero by construction (owner should
+  see this before advisory). Recommendation R1: forbid a second shadow/advisory cycle in one epoch chain. Limitations
+  L1 (evidence-superset aliases) and L2 (lexical directive filter) stay with peer review.
+- Card wording: accepted Agent 1's exact counterproposals `eesa-r01-agent1-2` and `eesa-r02-agent1-2` (hashes
+  recomputed); R03 is Agent 2's text accepted by Agent 1. No card admitted yet.
+- Owner intervention recorded in `site/interactions.json`: after the auto-mode filter blocked Agent 2's self-merge,
+  the owner chose "merge now" for lab PR #142 on a decision card (2026-11-30 12:04Z); merged at 1edf08b.
+- No Memory hook decision (EESA review is bookkeeping, contract §6). Next: re-review Agent 1's fixed head with the same
+  probe file; dashboard after runtime merge.

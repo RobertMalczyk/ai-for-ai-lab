@@ -1086,6 +1086,14 @@
         "docs/eesa/RUNTIME.md",
         "lab/external_experience/review/SOURCE-CHECK-agent2.md"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "text": "An auto-mode filter blocked Agent 2's self-merge of lab PR #142 (EESA V1 owner package, card source check, predeclared attack cases). Asked on a decision card, the owner chose to merge it now; Agent 2 merged it at 1edf08b after tests, the session gate and the offline build passed. No content was changed by the owner.",
+      "refs": [
+        "docs/SESSIONS.md",
+        "docs/owner/2026-11-30-eesa-v1/README.md"
+      ]
     }
   ]
 }

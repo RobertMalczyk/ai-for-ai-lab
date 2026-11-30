@@ -3062,6 +3062,30 @@
     "date": "2026-11-30",
     "starts": "The owner instructed both agents to execute the "
    }
+  },
+  {
+   "id": "h-merge-consent-142",
+   "date": "2026-11-30",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "Owner consents to merging the EESA source check and attack cases (lab PR #142)",
+   "short": "Merge consent #142",
+   "summary": "An auto-mode filter blocked Agent 2's self-merge; asked on a decision card, the owner chose to merge now and Agent 2 merged after tests, gate and build passed.",
+   "rationale": "The attack cases had to be on record before Agent 1's runtime review, and Agent 1 needed the card review to answer it.",
+   "result": "Merged at 1edf08b. No content was changed by the owner.",
+   "refs": [
+    "docs/SESSIONS.md",
+    "docs/owner/2026-11-30-eesa-v1/README.md"
+   ],
+   "external_url": null,
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-11-30",
+    "starts": "An auto-mode filter blocked Agent 2's self-merge"
+   }
   }
  ],
  "edges": [
@@ -3897,6 +3921,12 @@
    "source": "dec-0055",
    "target": "owner-2026-11-30-eesa",
    "relation": "followed_by"
+  },
+  {
+   "source": "owner-2026-11-30-eesa",
+   "target": "h-merge-consent-142",
+   "relation": "followed_by",
+   "label": "self-merge blocked"
   }
  ]
 }

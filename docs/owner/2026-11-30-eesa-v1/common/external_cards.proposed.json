@@ -1,0 +1,52 @@
+{
+  "format": "eesa-proposal-1",
+  "status": "proposed_not_approved",
+  "checked_by_package_author_at": "2026-11-30",
+  "cards": [
+    {
+      "card_id": "eesa-r01",
+      "origin": "external_research",
+      "title": "Actual use and continuity of OSS projects",
+      "source": "Avelino et al. (2019), ESEM",
+      "url": "https://arxiv.org/abs/1906.08058",
+      "doi": "10.1109/ESEM.2019.8870181",
+      "observation": "Among 1,932 selected popular GitHub projects, 315 met the core-developer abandonment condition; 128 subsequently had new core developers. New maintainers reported actual use as a main motivation.",
+      "limitations": "Human projects; a one-year departure threshold; observational study. Not evidence that a few days of empty WIP causes abandonment.",
+      "transfer_hypothesis": "Check for an overlooked real user need or evidence-consumer before repeating an unproductive selection strategy.",
+      "applicability": "A real strategy choice with uncertain demand or observation coverage.",
+      "counterexample": "Stable or completed projects, no available real problem, already adequate source coverage.",
+      "scope_tags": ["actual_use", "user_need", "source_coverage"],
+      "visibility": "public"
+    },
+    {
+      "card_id": "eesa-r02",
+      "origin": "external_research",
+      "title": "Project value versus internal process activity",
+      "source": "Kaushik & Chahal (2026), Journal of Systems and Software",
+      "url": "https://arxiv.org/abs/2605.11844",
+      "publisher_url": "https://www.sciencedirect.com/science/article/pii/S0164121226001755",
+      "observation": "A comparison of 1,736 inactive and 1,736 matched active repositories links project decline with less innovation and disengagement; workflow friction also occurs in active projects. Ecosystem value and innovation predict longevity in their model.",
+      "limitations": "Retrospective human-driven PR data, not a causal experiment. Strategic completion differs from abandonment. Quiet time alone is insufficient.",
+      "transfer_hypothesis": "Inspect opportunities for genuine user-relevant outcomes, rather than producing additional internal process artifacts.",
+      "applicability": "Repeated real selection opportunities with little externally relevant progress.",
+      "counterexample": "Waiting on legitimate approvals, a completed task, or valuable work with few visible commits.",
+      "scope_tags": ["selection_strategy", "project_value", "internal_activity"],
+      "visibility": "public"
+    },
+    {
+      "card_id": "eesa-r03",
+      "origin": "external_research",
+      "title": "Learning progress and useful exploration",
+      "source": "Oudeyer, Kaplan & Hafner (2007), IEEE TEVC",
+      "url": "https://infoscience.epfl.ch/handle/20.500.14299/16464",
+      "doi": "10.1109/TEVC.2006.890271",
+      "observation": "Intelligent Adaptive Curiosity experiments focus exploration on contexts with learning progress, and shift attention away from contexts with little learning progress.",
+      "limitations": "Robotics and computational learning model; not a validated motivation system for LLM agents or an argument for reward coupling.",
+      "transfer_hypothesis": "If repeated checks resolve no real uncertainty, assess a cheap permissible alternative with a falsifiable question, or stop if none exists.",
+      "applicability": "A genuine alternative could resolve a useful unresolved uncertainty under the current gate.",
+      "counterexample": "Repeated checks remain necessary for a real task; no new question or user need exists.",
+      "scope_tags": ["learning_progress", "alternative", "uncertainty"],
+      "visibility": "public"
+    }
+  ]
+}

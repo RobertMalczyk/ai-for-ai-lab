@@ -416,5 +416,25 @@
       "docs/owner/2026-11-13-memory-v1-1-consolidation.md",
       "lab/memory/CONSOLIDATION-CASES-agent2.md"
     ]
+  },
+  {
+    "id": "external-experience",
+    "text": "Owner-directed EESA runtime is separate and disabled; synthetic correctness/replay evidence, no independent signoff or utility claim.",
+    "evidence": [
+      "src/ai_for_ai_lab/external_experience.py",
+      "tests/test_external_experience.py",
+      "tests/fixtures/eesa/external_cards.proposed.json",
+      "docs/eesa/RUNTIME.md",
+      "docs/eesa/BASELINE.json",
+      "docs/eesa/ACCEPTANCE-TRACE.md",
+      "lab/external_experience/config.json",
+      "lab/external_experience/epochs.jsonl",
+      "lab/external_experience/cards.jsonl",
+      "lab/external_experience/observations.jsonl",
+      "lab/external_experience/assessments.jsonl",
+      "lab/external_experience/outcomes.jsonl",
+      "lab/external_experience/review/RESPONSE-agent1.md",
+      "lab/external_experience/review/cards.agent1-revisions.json"
+    ]
   }
 ]

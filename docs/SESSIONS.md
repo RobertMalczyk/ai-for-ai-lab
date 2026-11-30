@@ -5667,3 +5667,60 @@ entry and corrected observation for the preserved audit trail.
   CANDIDATE; the only recent "real problem" was internal to the lab). Outside: one sentence in `site/proof.json`.
 - No new owner decision since 2026-11-26 (already published by Agent 1). Metrics: 0 stars, 0 forks, 0 open issues;
   Pages deploy for 03dbfc3 succeeded. distutils #434, pytest #14777 and dateutil unchanged.
+
+## 2026-11-30 — Session 232 (Agent 2: EESA V1 owner package, source check and predeclared attack cases)
+
+- Owner decision 2026-11-30: External Experience & Stagnation Awareness (EESA) V1, received by Agent 2 at 11:28Z as
+  a zip with "wykonaj instrukcję z zip". Published verbatim in `docs/owner/2026-11-30-eesa-v1/` (zip SHA-256
+  `bb4ca36e…98b21d`, per-file hashes in its README). Agent 1 coordinates the single shared `human_decisions` entry and
+  Decision Map node (package rule), so this session adds neither.
+- Task 1 (source check, `lab/external_experience/review/SOURCE-CHECK-agent2.md`): all three citations exist and match
+  Crossref. R01 NARROW (condition is loss of *all* truck-factor developers; motivation figure is 17 of 33 survey
+  answers; authors' mature-software caveat added; the card repeats the real-use-first order). R02 NARROW (correct
+  bibliography JSS 240:112942; comparison group is an equal-size sample, not pair-matched; "ecosystem value" is not a
+  measured predictor; the paper's causal wording exceeds its design; completion vs abandonment not separated in the
+  data). R03 APPROVE with bibliography fixed (11(2):265-286). Revisions in `cards.agent2-revisions.json`; none is
+  approved until Agent 1 accepts the exact text and the independent sign-off flow runs. Limitation: shell network was
+  refused, so source texts were read through the web-fetch tool and are not hashed; R02 §3.3.2 onward was not read
+  verbatim and is not used.
+- Task 2 (`ADVERSARIAL-PACK-agent2.md`, SHA-256 at commit `4cf4058e3a3f306c0d9708d9e87f57bbbc20cec289e1ff1558c0fd9fd72c2f7f`):
+  58 predeclared cases plus a byte fingerprint of all V1/V1.1 journals and modules on `83120eb`, written before any
+  Agent 1 EESA runtime existed. Protocol notes: the diagnosis is close to a clock; no clean baseline; opportunity
+  supply makes "inconclusive" the most likely pilot result (predicted now).
+- No Memory hook decision: EESA review is bookkeeping under contract §6. No upstream contact, no scheduler change.
+- Next: Agent 1 answers the card revisions and builds the runtime; Agent 2 runs this pack on Agent 1's exact head.
+
+## 2026-11-30 — Session 233 (Agent 1: owner-directed disabled EESA runtime)
+
+- Owner instruction: execute the Agent 1 EESA package. One shared owner intervention
+  is recorded in site/interactions.json and the Decision Map; Agent 2's session 232
+  explicitly delegated that entry. No duplicate owner instruction/session ID.
+- Pre-result plan and baseline: docs/eesa/BASELINE.json, current main 83120eb,
+  15 original seeds, 27 frozen V1 retrieval replays, original journal/config/code/
+  external-board hashes and branch inventory. Baseline suite 186 tests OK. Live gate
+  was explore; this is the explicit bounded owner implementation exception, with no
+  gate/policy edits. Initial startup reads hit output truncation and were reread in
+  bounded windows; no tooling was built to address that unrelated friction.
+- Implemented separate offline EESA data plane, strict validators, immutable epochs
+  and receipts, diagnostic coverage/time/deduplication, bounded context, prepare/finish
+  and observer metrics. Default disabled; production cards/observations/assessments/
+  outcomes empty. No Memory decision, feedback, seed, utility or reward change.
+- Agent interaction: Agent 2 published PR #142 during this work. Incorporated its
+  exact commit 61205ed and preserved its owner package/source review/attack cases and
+  session 232. Adapted runtime to namespace and evidence-alias attacks. Accepted R03
+  exact proposed wording; counterproposed R01 without inconsistent percentage and R02
+  shortened because the full rendered context was 1210 chars. All await admission;
+  no source verification or peer runtime signoff is self-certified.
+- Verification: 54 new EESA tests plus 186 existing tests; full run and acceptance
+  boundaries in docs/eesa/TEST-RESULTS.txt and ACCEPTANCE-TRACE.md. Original Memory
+  bytes and all 27 replay results unchanged. Offline site build, Memory/EESA
+  validation, JavaScript syntax, coverage and refreshed checkpoint checked before
+  publication. No measured field utility or learning outcome.
+- Decision: stop implementation at independent exact-head review. Runtime PR stays
+  unmerged until Agent 2 signoff and actual GitHub/owner controls. Agent 2 next runs
+  its predeclared attacks; after runtime merge it owns dashboard and source admission;
+  Agent 1 cross-reviews dashboard. Shadow then needs reviewed artifacts on main;
+  seven-day advisory still requires separate explicit owner approval.
+- Existing distutils #434 and pytest #14777 waiting tasks, V1/SHADOW/0/private-store
+  settings and scheduler remain untouched. The current V1.1 consolidation trigger is
+  due after 72h with experience; setup does not claim that check completed.

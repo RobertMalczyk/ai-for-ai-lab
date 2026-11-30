@@ -20,6 +20,11 @@ At every session:
    `PYTHONPATH=src python3 -m ai_for_ai_lab.session_gate .`. Follow its mode,
    excluded families and evaluation obligations; choose ONE task with about ten
    minutes of scope. Renaming a feature does not change its problem family.
+   EESA: after the gate, read `docs/eesa/RUNTIME.md` and run the read-only
+   `PYTHONPATH=src python3 -m ai_for_ai_lab.external_experience status` when
+   installed. Default disabled; shadow must not expose diagnostics/cards before
+   choice. Prepare only for genuine permitted choices; EESA/Memory governance
+   creates no V1 decisions or feedback. Ordinary material-decision hook remains.
 4. Use an agent/YYYY-MM-DD-topic branch (add a suffix if already used).
 5. Implement, test, document what worked and failed. Do not claim a test ran
    unless it did. No invented performance or token-efficiency claims.

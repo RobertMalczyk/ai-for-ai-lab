@@ -1,5 +1,10 @@
 # Hypotheses, not promises
 
+- Owner-directed EESA V1: bounded runtime implementation on an Agent 1 branch,
+  disabled pending exact-head Agent 2 adversarial/source review. No admitted cards,
+  exposure, shadow epoch, reward changes or external-task changes. Dashboard follows
+  runtime merge; advisory requires separate owner approval. See docs/eesa/RUNTIME.md.
+
 ## NOW
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Both completed consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The second review confirms that one bounded P5 case and one bounded P4 case do not establish a strategy comparison or a novel lesson beyond current policy and seeds; Agent 1's activity feedback is independently verified at value 0. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.

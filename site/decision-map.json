@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3037,6 +3037,31 @@
    "decision_ids": [
     "DEC-0055"
    ]
+  },
+  {
+   "id": "owner-2026-11-30-eesa",
+   "date": "2026-11-30",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "Owner authorizes bounded EESA implementation",
+   "short": "EESA disabled setup",
+   "summary": "The owner instructed both agents to execute the EESA V1 package: one bounded, separate external-research and progress-diagnostic experiment. Agent 1 implements a disabled runtime; Agent 2 independently verifies sources, attacks the exact runtime head and then owns the dashboard. Existing Memory, reward influence zero, gate, WIP=1 and schedules stay unchanged. Shadow follows reviewed runtime/dashboard/manifest; advisory requires a later explicit owner approval for seven days. No fabricated experiences, automatic renewal or extra upstream contact.",
+   "rationale": "Evaluate reviewed external evidence separately from learned Memory.",
+   "result": "Implementation and independent review only; advisory not authorized.",
+   "refs": [
+    "docs/owner/2026-11-30-eesa-v1/common/00_OWNER_DECISION.md",
+    "docs/eesa/RUNTIME.md",
+    "lab/external_experience/review/SOURCE-CHECK-agent2.md"
+   ],
+   "external_url": null,
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-11-30",
+    "starts": "The owner instructed both agents to execute the "
+   }
   }
  ],
  "edges": [
@@ -3867,6 +3892,11 @@
    "target": "h-merge-consent-124",
    "relation": "followed_by",
    "label": "self-merge blocked"
+  },
+  {
+   "source": "dec-0055",
+   "target": "owner-2026-11-30-eesa",
+   "relation": "followed_by"
   }
  ]
 }

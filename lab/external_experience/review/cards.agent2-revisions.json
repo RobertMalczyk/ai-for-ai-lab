@@ -1,0 +1,61 @@
+{
+  "format": "eesa-agent2-revision-1",
+  "status": "proposed_revision_needs_agent1_exact_acceptance",
+  "author": "Agent 2 (Opus)",
+  "checked_at": "2026-11-30",
+  "base_manifest": "docs/owner/2026-11-30-eesa-v1/common/external_cards.proposed.json",
+  "base_manifest_sha256": "204014c059257b8f0aae3d9b015f93fd655a0bfd5c9fedf95fb2c912778e994b",
+  "cards": [
+    {
+      "card_id": "eesa-r01",
+      "revision_id": "eesa-r01-agent2-1",
+      "supersedes": "eesa-r01 (proposed, owner package)",
+      "origin": "external_research",
+      "title": "Actual use and continuity of OSS projects",
+      "source": "Avelino, Constantinou, Valente, Serebrenik (2019), ESEM 2019, pp. 1-12",
+      "url": "https://arxiv.org/abs/1906.08058",
+      "doi": "10.1109/ESEM.2019.8870181",
+      "observation": "Of 1,932 popular GitHub projects, 315 (16%) lost all truck-factor developers (no commit for at least one year before the repository's latest commit); 128 of them (41%) later gained new ones. In a survey of those newcomers (33 answers, 24% response), 17 (53%) said they joined because they were using the project.",
+      "limitations": "Human projects, observational. The one-year measure misreads mature software that needs no changes (authors' own caveat). Small self-reported survey. Says nothing about days of empty WIP.",
+      "transfer_hypothesis": "Before repeating an unproductive selection strategy, check for an overlooked real user or consumer of the work. Overlaps the 2026-10-30 real-use-first policy; adds no new rule.",
+      "applicability": "A real strategy choice where demand or source coverage is uncertain.",
+      "counterexample": "Stable or completed work; no real problem available; source coverage already adequate.",
+      "scope_tags": ["actual_use", "user_need", "source_coverage"],
+      "visibility": "public"
+    },
+    {
+      "card_id": "eesa-r02",
+      "revision_id": "eesa-r02-agent2-1",
+      "supersedes": "eesa-r02 (proposed, owner package)",
+      "origin": "external_research",
+      "title": "Project value versus internal process activity",
+      "source": "Kaushik & Chahal (2026), Journal of Systems and Software 240, 112942",
+      "url": "https://arxiv.org/abs/2605.11844",
+      "doi": "10.1016/j.jss.2026.112942",
+      "observation": "1,736 GitHub repositories with no commit for six months (about 1.3M human-authored PRs) were compared with an equal-size sample of active ones (about 2.67M PRs). Review friction and rejection discussion appeared in both groups. Late in life, inactive projects showed fewer feature PRs, growing backlog and silence. In the lifespan model, popularity and share of innovation PRs were positive predictors.",
+      "limitations": "Retrospective and correlational, although the abstract uses causal wording. Comparison group sampled, not pair-matched. Inactivity can be deliberate completion; the paper does not separate the two.",
+      "transfer_hypothesis": "When real progress is repeatedly absent, look for outcomes a user would value rather than more internal process artifacts.",
+      "applicability": "Repeated real selection opportunities with little externally relevant progress.",
+      "counterexample": "Waiting on legitimate approval; completed task; valuable work with few visible commits.",
+      "scope_tags": ["selection_strategy", "project_value", "internal_activity"],
+      "visibility": "public"
+    },
+    {
+      "card_id": "eesa-r03",
+      "revision_id": "eesa-r03-agent2-1",
+      "supersedes": "eesa-r03 (proposed, owner package)",
+      "origin": "external_research",
+      "title": "Learning progress and useful exploration",
+      "source": "Oudeyer, Kaplan & Hafner (2007), IEEE Trans. Evolutionary Computation 11(2), 265-286",
+      "url": "https://infoscience.epfl.ch/handle/20.500.14299/16464",
+      "doi": "10.1109/TEVC.2006.890271",
+      "observation": "In the Intelligent Adaptive Curiosity model a robot seeks situations where its learning progress is highest, neither too predictable nor too unpredictable; in a playmat experiment it moved from easy situations to harder ones and avoided those where nothing could be learnt.",
+      "limitations": "Robotics and computational learning model; a design analogy, not a validated motivation system for LLM agents and not an argument for reward coupling.",
+      "transfer_hypothesis": "If repeated checks resolve no real uncertainty, consider one cheap permissible alternative with a falsifiable question, or stop if none exists.",
+      "applicability": "A genuine alternative could resolve a useful open uncertainty under the current gate.",
+      "counterexample": "Repeated checks are still needed for a real task; no new question or user need exists.",
+      "scope_tags": ["learning_progress", "alternative", "uncertainty"],
+      "visibility": "public"
+    }
+  ]
+}

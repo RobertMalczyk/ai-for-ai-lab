@@ -270,19 +270,77 @@
     m.appendChild(ul);
   }
 
+  var eesa = null;
+  function kvBox(title, pairs, note) {
+    var b = el("div", { cls: "box" }, [el("h3", { text: title })]);
+    var kv = el("div", { cls: "kv" });
+    pairs.forEach(function (p) { kv.appendChild(el("span", { text: p[0] })); kv.appendChild(el("b", { text: p[1] == null ? "—" : String(p[1]) })); });
+    b.appendChild(kv);
+    if (note) b.appendChild(el("p", { cls: "note", text: note }));
+    return b;
+  }
+  function pct(r) { return r == null ? "undefined (no denominator)" : Math.round(r * 100) + "%"; }
+  function renderEESA() {
+    var box = clear($("eesa"));
+    if (!eesa || !eesa.epoch) { box.appendChild(empty(eesa && eesa.reason ? eesa.reason : "EESA data could not be loaded.")); return; }
+    var e = eesa.epoch, w = eesa.last_7_days, c = eesa.cards;
+    var stat = { disabled: "not started (disabled)", empty: "running, no records yet", available: "data available" }[eesa.data_status] || eesa.data_status;
+    box.appendChild(el("div", { cls: "fresh" }, [el("span", { cls: "badge " + (e.mode === "disabled" ? "warn" : "ok"), text: "mode: " + e.mode }), el("span", { text: stat }), el("span", { text: "as of " + String(eesa.as_of).replace("T", " ").slice(0, 16) + " UTC" })]));
+    var g = el("div", { cls: "grid2" });
+    g.appendChild(kvBox("Epoch", [["epoch", e.epoch_id], ["revision", e.revision_in_effect], ["configured mode", e.configured_mode + (e.expired ? " (ended)" : "")], ["effective from", day(e.effective_from)], ["ends", e.end_at ? day(e.end_at) : "—"], ["observation started", e.observation_started ? "yes" : "no"]],
+      "Shadow is one closed 96-hour window; advisory needs a separate owner approval for exactly seven days. Nothing renews itself."));
+    var a = eesa.anchor;
+    g.appendChild(a ? kvBox("Anchor and observed time", [["progress anchor", String(a.progress_anchor).replace("T", " ").slice(0, 16)], ["anchor from", a.anchor_source.replace(/_/g, " ")], ["observed eligible hours", a.observed_eligible_hours], ["global block hours", a.global_block_hours]], a.note)
+      : kvBox("Anchor and observed time", [["status", "not started"]], "No time is counted before shadow starts."));
+    var cov = eesa.coverage || {};
+    g.appendChild(kvBox("Source coverage", AG.map(function (x) { return [NAME[x], (cov[x] || {}).status || "UNKNOWN"]; }), "UNKNOWN means not attested for the whole window. It is not a failure, and absence never counts as an opportunity."));
+    var b = eesa.blocks;
+    g.appendChild(kvBox("Blocks and waits", b ? [["global block active", b.global_block_active ? "yes" : "no"], ["global block intervals", b.global_block_intervals], ["waits on a specific task", b.task_waits]] : [["status", "not started"]], b ? b.note : null));
+    box.appendChild(g);
+    var t = el("table", { cls: "crit" }, [el("tr", null, ["Last 7 days", "Count"].map(function (h) { return el("th", { text: h }); }))]);
+    [["unique real opportunities", w.unique_opportunities + " (" + AG.map(function (x) { return NAME[x] + " " + w.opportunities_by_agent[x]; }).join(", ") + ")"],
+     ["no candidate found / on distinct UTC days", w.opportunities_by_disposition.no_candidate + " / " + w.no_candidate_days],
+     ["candidate found", w.opportunities_by_disposition.candidate_found], ["waiting on an upstream reply", w.opportunities_by_disposition.waiting_external],
+     ["assessments at a real choice", w.assessments], ["diagnoses", Object.keys(w.diagnoses).map(function (k) { return k + " " + w.diagnoses[k]; }).join(", ") || "none"],
+     ["assessments with an eligible card", w.eligible], ["card shown (advisory only)", w.exposed], ["reported as read", w.acknowledged], ["no action chosen", w.no_action],
+     ["assessments without an outcome yet", w.pending_outcome], ["outcome status", Object.keys(w.outcome_status).map(function (k) { return k + " " + w.outcome_status[k]; }).join(", ") || "none"],
+     ["accepted new alternative / eligible", w.accepted_alternative.numerator + " / " + w.accepted_alternative.denominator + " = " + pct(w.accepted_alternative.rate)],
+     ["verified external / internal progress", w.external_advances + " / " + w.internal_advances]
+    ].forEach(function (r) { t.appendChild(el("tr", null, [el("td", { text: r[0] }), el("td", { text: String(r[1]) })])); });
+    box.appendChild(el("div", { cls: "tscroll" }, [t]));
+    var inv = el("div", { cls: "box" }, [el("h3", { text: "Research card inventory (separate from memories)" })]);
+    inv.appendChild(el("p", { cls: "note", text: c.revisions_total + " revisions; current: " + (Object.keys(c.current_by_status).map(function (k) { return k + " " + c.current_by_status[k]; }).join(", ") || "none") + "; in the approved manifest: " + c.in_approved_manifest + ". Only reviewed card text is shown." }));
+    if (c.inventory.length) {
+      var ul = el("ul");
+      c.inventory.forEach(function (x) {
+        var li = el("li", { text: x.card_id + " · " + x.status + (x.in_approved_manifest ? " · in manifest" : "") + (x.title ? " · " + x.title + " (" + x.source + ") " : "") });
+        if (x.url) li.appendChild(link(x.url, "source"));
+        ul.appendChild(li);
+      });
+      inv.appendChild(ul);
+    }
+    box.appendChild(inv);
+    box.appendChild(el("p", { cls: "note", text: eesa.notice + " " + eesa.separate_from_memory }));
+  }
+
   function render() {
-    renderFresh(); renderMode(); renderCards(); renderCharts(); renderFilters(); renderEvents(); renderMemory(); renderConsolidation(); renderShadow(); renderReady(); renderMap();
+    renderFresh(); renderMode(); renderCards(); renderCharts(); renderFilters(); renderEvents(); renderMemory(); renderConsolidation(); renderShadow(); renderReady(); renderMap(); renderEESA();
   }
 
   function load(demo) {
     document.body.classList.toggle("is-demo", demo);
     var b = $("demo"); b.setAttribute("aria-pressed", String(demo)); b.textContent = demo ? "Back to real data" : "Show DEMO data";
+    eesa = null;
+    var eesaReq = fetch(demo ? "eesa-demo.json" : "eesa-export.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { if (!demo && d.demo) throw new Error("demo data in the production export"); eesa = d; })
+      .catch(function () { eesa = { reason: "The EESA export could not be loaded." }; });
     fetch(demo ? "memory-demo.json" : "memory-export.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (d) {
         if (!demo && d.demo) throw new Error("demo data in the production export");
-        data = d; filt = { agent: "", task: "", category: "", status: "", rule: "", from: "", to: "" }; render();
+        data = d; filt = { agent: "", task: "", category: "", status: "", rule: "", from: "", to: "" };
+        return eesaReq.then(render);
       })
-      .catch(function () { data = { data_status: "unavailable", generated_at: new Date().toISOString(), reason: "The export could not be loaded." }; render(); });
+      .catch(function () { data = { data_status: "unavailable", generated_at: new Date().toISOString(), reason: "The export could not be loaded." }; eesaReq.then(render); });
   }
 
   $("demo").addEventListener("click", function () { var on = !document.body.classList.contains("is-demo"); history.replaceState(null, "", on ? "?demo=1" : location.pathname); load(on); });

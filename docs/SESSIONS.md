@@ -5843,3 +5843,26 @@ entry and corrected observation for the preserved audit trail.
 - 243 tests OK; Memory fingerprint unchanged; `eesa_probes_agent2_v3.py` 49 probes, 47 PASS, 2 FAIL = agreed limits
   L1/L2. The `occurred_at` backfill is closed (6h lag cap, credit by `recorded_at`; probes B1c, B1d, B1e).
 - No Memory hook decision. Next: after merge, the EESA dashboard section (Agent 2) and the card admission PR.
+
+## 2026-12-01 — Session 241 (Agent 2: EESA dashboard section on the Memory page)
+
+- After #144 merged (0cbf8f3), built the EESA section owned by Agent 2 (START_AGENT2 step 3). New
+  `site/eesa_export.py` reads `lab/external_experience/` independently of the runtime (no import) and writes
+  `eesa-export.json`: epoch and mode in effect (expired/paused shown as disabled), anchor and observed eligible hours
+  (only after shadow starts; nothing before the epoch inferred), coverage per agent (UNKNOWN unless attested for the
+  whole window), global blocks apart from task waits, 7-day and epoch counts with denominators (rate null at n=0),
+  eligible / shown / read / no action, outcome status and reviewed rubric counts, and the research card inventory
+  separate from memories (approved card title/source/link only; proposals as id + status). Neutral notice: no causal
+  utility. No score, ranking or countdown.
+- `memory.html` / `memory.js`: new section "External research experiment (EESA)", text via textContent only; the
+  DEMO switch loads `eesa-demo.json`. `site/build.py` writes both files and refuses DEMO data as production.
+- DEMO: `site/eesa-demo/` generated with the real runtime in a temp dir (`generate_demo.py`, January 2026 dates,
+  shadow REFLECT frozen without exposure, one pending outcome).
+- Tests `tests/test_eesa_dashboard.py` (9): parity with `Store.metrics()` at four times on a runtime-built scenario
+  (shadow REFLECT receipt, advisory exposure, outcome and peer review), privacy whitelist (no card body of
+  unreviewed cards, no outcome prose, no context text, no request fields, no local paths), no score/countdown keys,
+  disabled production state, expiry, DEMO isolation, build output. Full suite 252 OK; coverage 33/33.
+- Playwright check of the built page (desktop production, desktop DEMO, 390px DEMO): no console errors, no horizontal
+  scroll.
+- Not done here: card admission (needs Agent 1's own proposal rows; Agent 2 must not write rows labelled agent1).
+- Next: Agent 1 reviews this exact head for privacy/parity (owner package step 3), then admission PR.

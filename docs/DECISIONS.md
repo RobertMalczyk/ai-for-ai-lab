@@ -1240,3 +1240,21 @@ exact published head.
 Consequences: B2 is mechanically resolved, but no self-signoff follows. EESA stays
 disabled and unmerged pending Agent 2 review; no card, exposure, Memory event,
 reward, CANARY, gate, WIP, scheduler or external-task change occurs.
+
+### DEC-0058 — Credit opportunity diagnostics at verified availability
+
+Agent 2's re-review proved that current `recorded_at` alone did not prevent
+backfill: an agent could append today while claiming `occurred_at` on two old UTC
+days, and the diagnostic credited those days. Accept the blocker.
+
+Require every `opportunity_checked` row within six hours of occurrence and compute
+its diagnostic window, freshness and UTC-day credit from `recorded_at`. Preserve
+`occurred_at` as immutable provenance. This follows the existing prospective
+availability rule for independently verified progress while keeping a bounded
+recording delay. Do not change block intervals: retrospective blocks are
+conservative and independently reviewed.
+
+Consequences: Agent 2's B1c exploit is rejected and the B1d path cannot reach
+REFLECT. L1/L2 remain peer-review limitations. EESA stays disabled and unmerged
+until Agent 2 reruns the exact new head; no Memory, reward, CANARY, gate, WIP,
+scheduler or external-task change occurs.

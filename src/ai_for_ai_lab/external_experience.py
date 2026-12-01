@@ -269,6 +269,8 @@ class Store:
             need(r['progress_scope'] == 'not_applicable', 'unexpected progress claim')
         if r['kind'] == 'opportunity_checked':
             need(r['disposition'] != 'not_applicable' and r['source_class'] not in ('coverage', 'infrastructure', 'internal'), 'genuine source evaluation required')
+            need(utc(r['recorded_at']) - utc(r['occurred_at']) <= timedelta(hours=6),
+                 'opportunity must be recorded within one session; retrospective rows are not diagnostic evidence')
         if r['kind'] == 'global_block_end':
             need(any(x['kind'] == 'global_block_start' and x['observation_key'] == r['observation_key'] and utc(x['recorded_at']) <= utc(r['recorded_at']) for x in self.rows['observations']), 'block end without start')
 
@@ -338,18 +340,20 @@ class Store:
         need(not any(o['agent'] == c['agent'] and utc(c['window_start']) <= utc(o['occurred_at']) <= utc(c['window_end']) for c in coverage if c['coverage'] == 'absent' for o in actual), 'absence contradicts observed evaluation')
         result['distinct_opportunities'] = len(actual)
         result['source_classes'] = sorted({o['source_class'] for o in actual})
-        fresh = any(at - utc(o['occurred_at']) <= timedelta(hours=72) and o['gate_result'] == 'eligible' for o in actual)
+        # Diagnostic credit starts when the evidence-backed row becomes available,
+        # not at an author-asserted historical event time.
+        fresh = any(at - utc(o['recorded_at']) <= timedelta(hours=72) and o['gate_result'] == 'eligible' for o in actual)
         if not covered or gaps or not fresh or request['gate_result'] == 'unknown':
             result.update(diagnosis='UNKNOWN', reason='insufficient attested coverage or fresh evidence')
             return result
         result['coverage'] = 'known'
         current = by_key.get(request['opportunity_key'])
-        if not request['genuine_opportunity'] or not current or current['gate_result'] != 'eligible' or at-utc(current['occurred_at']) > timedelta(hours=72):
+        if not request['genuine_opportunity'] or not current or current['gate_result'] != 'eligible' or at-utc(current['recorded_at']) > timedelta(hours=72):
             result.update(diagnosis='NO_SIGNAL', reason='no current genuine eligible choice')
             return result
         need(set(request['evidence_refs']) == set(current['evidence_refs']), 'choice must bind underlying opportunity evidence')
         no_candidates = [o for o in actual if o['disposition'] == 'no_candidate' and o['gate_result'] == 'eligible']
-        days = sorted({utc(o['occurred_at']).date().isoformat() for o in no_candidates})
+        days = sorted({utc(o['recorded_at']).date().isoformat() for o in no_candidates})
         result['no_candidate_days'] = days
         state = 'NORMAL'
         if result['active_hours'] >= 72 and len(no_candidates) >= 2 and len(days) >= 2:
@@ -394,12 +398,12 @@ class Store:
         """Exact shared evidence identifies one case even across different keys.
 
         Narrow evidence artifacts must identify cases. Semantic aliases across
-        different artifacts still require peer review. Earliest event time wins;
-        repeating a case later does not refresh evidence or add another day.
+        different artifacts still require peer review. Earliest verified recording
+        wins; repeating a case later does not refresh evidence or add another day.
         """
         cases, by_key, key_refs = {}, {}, {}
-        for o in sorted(obs, key=lambda o: (utc(o['occurred_at']), o['event_id'])):
-            if o['kind'] != 'opportunity_checked' or not anchor <= utc(o['occurred_at']) <= at:
+        for o in sorted(obs, key=lambda o: (utc(o['recorded_at']), o['event_id'])):
+            if o['kind'] != 'opportunity_checked' or not anchor <= utc(o['recorded_at']) <= at:
                 continue
             key = o['observation_key']
             refs = tuple(sorted(o['evidence_refs']))

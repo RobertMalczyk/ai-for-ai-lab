@@ -79,7 +79,11 @@ Every new append also requires `recorded_at` to be current UTC: not future and n
 more than five minutes old. This prevents retrospective scheduler-gap backfill and
 future-dated rows that would lock later honest appends. An exact existing-ID retry
 remains idempotent after that window; historical analysis uses replay/calculate,
-not a newly appended historical observation.
+not a newly appended historical observation. An `opportunity_checked` row must
+also be recorded within six hours of `occurred_at`. Diagnostic window, freshness
+and distinct UTC-day credit start at `recorded_at` (verification availability),
+while `occurred_at` remains audit provenance. Thus a late but bounded observation
+cannot manufacture a past diagnostic day.
 
 ## Provenance, diagnosis and safety limits
 
@@ -167,6 +171,14 @@ the new exact head; its synthetic fixture clock must advance with each appended 
 and its historical 72-hour fixture must use the authorized 96-hour window.
 Limitations L1 (semantic evidence
 aliases) and L2 (lexical directive filter) remain explicit peer-review duties.
+
+Agent 2 then re-reviewed corrected head `31abf0e`. B2 and R1 passed; the
+`recorded_at` half of B1 passed, but a second B1 path remained through arbitrarily
+old `occurred_at`. Agent 1 bounded opportunity lag to one six-hour session and
+moved diagnostic credit to verified `recorded_at`. The peer's B1c attack now
+passes. Its B1d scenario now stops at the rejected exploit append rather than
+reaching the final assertion; Agent 2 must treat that rejection as the expected
+pass and rerun the exact new head. The historical probe is unchanged.
 
 After the corrected runtime receives independent signoff, Agent 2 should verify
 sources before admission, preserve one owner entry and use a fresh gate-derived

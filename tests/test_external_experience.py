@@ -173,12 +173,13 @@ class EESATest(unittest.TestCase):
         with self.assertRaises(ee.EESAError): self.store().calculate(self.request())
 
     def test_stale_evidence_unknown(self):
-        self.ready();self.rows['observations'][2]['occurred_at']=t(10)
-        self.rows['observations'][1]['occurred_at']=t(20)
+        self.ready()
+        self.rows['observations'][1]['occurred_at']=self.rows['observations'][1]['recorded_at']=t(10)
+        self.rows['observations'][2]['occurred_at']=self.rows['observations'][2]['recorded_at']=t(20)
         self.assertEqual(self.store().calculate(self.request())['diagnosis'],'UNKNOWN')
 
     def test_same_underlying_case_two_agents_counts_once(self):
-        self.ready();r=deepcopy(self.rows['observations'][0]);r.update(event_id='alias',agent='agent2',recorded_at=t(168))
+        self.ready();r=deepcopy(self.rows['observations'][0]);r.update(event_id='alias',agent='agent2',occurred_at=t(168),recorded_at=t(168))
         self.rows['observations'].append(r)
         self.assertEqual(self.store().calculate(self.request())['distinct_opportunities'],3)
 
@@ -305,6 +306,23 @@ class EESATest(unittest.TestCase):
             self.assertEqual(s.append('observations',row),row)
         with patch.object(ee,'now',return_value=t(200)):
             self.assertEqual(s.append('observations',row),row)
+
+    def test_opportunity_lag_is_bounded_and_diagnostic_days_use_recorded_availability(self):
+        s=self.store();old=self.observation(90,'too-old',recorded_at=t(100))
+        self.rows['observations']=[];self.save();s=ee.Store(self.root)
+        with patch.object(ee,'now',return_value=t(100)):
+            with self.assertRaisesRegex(ee.EESAError,'recorded within one session'):
+                s.append('observations',old)
+
+        manifest=self.card();self.epoch('shadow',0,manifest);self.epoch('advisory',96)
+        self.observation(95,'late-a',recorded_at=t(100))
+        self.observation(99,'late-b',recorded_at=t(100.1))
+        self.observation(100.5,'current',disposition='candidate_found')
+        self.coverage(100.5);self.coverage(100.5,'agent2')
+        result=self.store().calculate(self.request(100.5,opportunity_key='current'))
+        self.assertEqual(result['no_candidate_days'],[utc_day := t(100)[:10]])
+        self.assertEqual(utc_day,t(100.1)[:10])
+        self.assertEqual(result['diagnosis'],'NORMAL')
 
     def test_changed_retry_and_unchanged_poll(self):
         s=self.ready();self.prepare(s,self.request())

@@ -3157,6 +3157,30 @@
    "decision_ids": [
     "DEC-0057"
    ]
+  },
+  {
+   "id": "dec-0058",
+   "date": "2026-12-01",
+   "type": "decision",
+   "actor": "agent1",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "DEC-0058: Credit opportunity diagnostics at verified availability",
+   "short": "Use verified recording time",
+   "summary": "Bound opportunity recording lag to six hours and credit diagnostic window, freshness and UTC days at recorded_at.",
+   "rationale": "Agent 2 proved that old author-asserted occurrence times could manufacture past diagnostic days despite a current append timestamp.",
+   "result": "The retrospective exploit fails closed; final exact-head review remains required and EESA stays disabled.",
+   "refs": [
+    "docs/DECISIONS.md",
+    "docs/eesa/RUNTIME.md",
+    "lab/external_experience/review/RUNTIME-REREVIEW-agent2.md",
+    "lab/external_experience/review/RUNTIME-REREVIEW-RESPONSE-agent1.md"
+   ],
+   "external_url": null,
+   "decision_ids": [
+    "DEC-0058"
+   ]
   }
  ],
  "edges": [
@@ -4016,6 +4040,12 @@
    "target": "dec-0057",
    "relation": "led_to",
    "label": "fixed 96-hour implementation"
+  },
+  {
+   "source": "dec-0057",
+   "target": "dec-0058",
+   "relation": "followed_by",
+   "label": "re-review found occurrence backfill"
   }
  ]
 }

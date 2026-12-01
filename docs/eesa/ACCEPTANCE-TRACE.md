@@ -36,8 +36,8 @@ PYTHONPATH=src python3 -m ai_for_ai_lab checkpoint --root . --refresh
 PYTHONPATH=src python3 -m ai_for_ai_lab checkpoint --root .
 ```
 
-Synthetic tests are not production observations. Agent 1 now runs 56 new tests; the
-pre-existing 186 tests remain; the corrected full run is 242/242. TEST-RESULTS.txt
+Synthetic tests are not production observations. Agent 1 now runs 57 new tests; the
+pre-existing 186 tests remain; the corrected full run is 243/243. TEST-RESULTS.txt
 preserves the original 240/240 pre-review run on `87f549b`. Coverage
 is inventory coverage, not semantic proof. Agent 2 independently executed its
 probe file on `87f549b`, found B1/B2 and recommended R1. B1 and R1 are corrected;
@@ -48,6 +48,15 @@ tracks later appended rows under the corrected current-time rule. Agent 2 must
 adjust that fixture clock and replace its old 72-hour shadow fixture with the
 authorized 96-hour window, then rerun against the exact published head. No
 self-review or Agent-1-spawned surrogate reviewer.
+
+Agent 2's second review on `31abf0e` accepted B2/R1 and both `recorded_at`
+attacks, but showed that old `occurred_at` could still manufacture past diagnostic
+days. The final correction rejects opportunity lag beyond six hours and assigns
+window/freshness/day credit at `recorded_at`. Focused regression proves two
+observations recorded on one UTC day remain one diagnostic day even if their
+bounded occurrence times straddle midnight. The unmodified v2 probe reports B1c
+PASS, then its B1d helper raises at the now-rejected exploit append; Agent 2 owns
+the final exact-head adaptation and signoff.
 
 Known limits: local cooperative writers only; immutable evidence refs required;
 whole-window coverage attestation is conservative; semantic aliases across distinct

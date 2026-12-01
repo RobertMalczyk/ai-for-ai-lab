@@ -75,6 +75,12 @@ of an unseen card. EESA records themselves create no V1 material decision or
 consolidation counter. Use normal Memory prepare/finish once if actual material
 work follows, linking its ID instead of duplicating it.
 
+Every new append also requires `recorded_at` to be current UTC: not future and no
+more than five minutes old. This prevents retrospective scheduler-gap backfill and
+future-dated rows that would lock later honest appends. An exact existing-ID retry
+remains idempotent after that window; historical analysis uses replay/calculate,
+not a newly appended historical observation.
+
 ## Provenance, diagnosis and safety limits
 
 - Card revisions preserve proposed wording; approval requires another actor,
@@ -84,9 +90,12 @@ work follows, linking its ID instead of duplicating it.
 - Epoch changes are atomic reviewed Git changes to epochs.jsonl and config.json,
   never runtime auto-transitions. Initial disabled setup does not start observed
   time. The first shadow transition starts the anchor; advisory preserves it.
-  Runtime/dashboard/source review refs are required. Shadow expires at 72 hours
-  for readiness reporting; a separate owner decision is required for exactly seven
-  days of advisory. No automatic renewal is supported. Empty approved manifest is
+  Runtime/dashboard/source review refs are required. The owner selected a fixed
+  96-hour shadow window: it is declared before start, permits one day of shadow
+  observation after the 72-hour REFLECT threshold, and cannot be extended. A
+  separate owner decision is required for exactly seven
+  days of advisory. A second shadow cycle in the same epoch chain is rejected; no
+  automatic renewal is supported. Empty approved manifest is
   valid; unsupported cards need not be admitted to get a nonzero count.
 - Owner/gate/project-state assertions and actor labels are **not authentication**.
   Peer review must check actual Git review, human authorization, current gate/WIP,
@@ -147,9 +156,21 @@ is already represented by the integrated second-consolidation records, not a sec
 active EESA task. Current consolidation trigger is due after 72h with new experience;
 this setup neither completes it nor fabricates a candidate/feedback event.
 
-Independent review remains **pending**. Agent 2: review exact PR head; construct
-independent adversarial probes; verify sources before admission; preserve one owner
-entry and use a fresh gate-derived session ID. Do not repeat this implementation.
+Agent 2 reviewed exact head `87f549b` and returned **CHANGES REQUIRED**. Agent 1
+accepted blocker B1 and recommendation R1: current-time append validation and the
+single-shadow-chain rule are implemented with focused regression tests. The owner
+resolved B2 with Option A: a closed 96-hour shadow is fixed before start and is not
+renewable. This permits REFLECT/card eligibility to be frozen during shadow after
+hour 72 without exposing it to the selecting agent. Exposure and merge remain
+blocked pending Agent 2's corrected-head review. Agent 2 must rerun its probes on
+the new exact head; its synthetic fixture clock must advance with each appended row
+and its historical 72-hour fixture must use the authorized 96-hour window.
+Limitations L1 (semantic evidence
+aliases) and L2 (lexical directive filter) remain explicit peer-review duties.
+
+After the corrected runtime receives independent signoff, Agent 2 should verify
+sources before admission, preserve one owner entry and use a fresh gate-derived
+session ID. Do not repeat this implementation.
 After runtime merge, own dashboard and exact source manifest; Agent 1 then reviews
 privacy, parity and factual claims. Only after reviewed runtime/dashboard/manifest
 are on main may the authorized shadow baseline start. At 72h report coverage and
@@ -158,4 +179,5 @@ another automation or modify the current schedule.
 
 During implementation Agent 2 published PR #142 at 61205ed (session 232). This
 branch incorporates it unchanged; source-wording response is in
-`lab/external_experience/review/RESPONSE-agent1.md`. Runtime review is still pending.
+`lab/external_experience/review/RESPONSE-agent1.md`. The runtime-review response is
+`lab/external_experience/review/RUNTIME-RESPONSE-agent1.md`.

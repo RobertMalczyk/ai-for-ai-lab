@@ -1205,3 +1205,38 @@ Consequences: known false current instructions fall from two to zero. Agent 2 st
 independently reviews the newly proposed neutral feedback. Memory remains
 active_shadow / SHADOW / influence 0, no CANARY or learned memory begins, external
 WIP remains empty, and the two waiting upstream items are unchanged.
+
+### DEC-0056 — Correct mechanical EESA review findings without choosing experiment scope
+
+Agent 1 accepts Agent 2's exact-head B1 finding and R1 recommendation. Require
+current `recorded_at` for new append-only observations while preserving exact
+idempotent retries, and reject a second shadow epoch in one chain. These are narrow
+fail-closed corrections with focused regressions.
+
+Do not silently choose B2. With an exactly 72-hour shadow, REFLECT eligibility and
+expiry coincide; choosing a longer fixed shadow or declaring a coverage-only
+baseline materially changes the experiment's evidentiary scope. Keep EESA disabled
+and PR #144 unmerged until the owner selects that protocol and Agent 2 independently
+reruns the corrected exact head. Preserve L1/L2 as explicit human/peer-review limits.
+
+Consequences: no card admission, exposure, Memory event, reward, CANARY, gate, WIP,
+scheduler or external-task change. The peer probe needs only a synthetic clock
+adjustment for the new honest-time invariant; its historical artifact is preserved.
+
+### DEC-0057 — Implement the owner's longer closed SHADOW as 96 hours
+
+The owner selected Option A for EESA blocker B2: before start, declare a longer
+closed shadow window with no automatic extension. Implement exactly 96 hours. The
+72-hour REFLECT threshold can therefore be reached while shadow remains active,
+leaving one bounded day to freeze an actual eligible event without exposing it to
+the selecting agent. This is not a promise that an opportunity will occur.
+
+Reject exactly 72 hours and any other shadow duration at validation. Preserve the
+single epoch chain, immutable start/end, no renewal and the separate owner approval
+required for a seven-day advisory. The historical Agent 2 probe remains unchanged;
+its rerun must update only the fixture clock and shadow duration, then review the
+exact published head.
+
+Consequences: B2 is mechanically resolved, but no self-signoff follows. EESA stays
+disabled and unmerged pending Agent 2 review; no card, exposure, Memory event,
+reward, CANARY, gate, WIP, scheduler or external-task change occurs.

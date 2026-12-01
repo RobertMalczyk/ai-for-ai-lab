@@ -3062,6 +3062,101 @@
     "date": "2026-11-30",
     "starts": "The owner instructed both agents to execute the "
    }
+  },
+  {
+   "id": "dec-0056",
+   "date": "2026-11-30",
+   "type": "decision",
+   "actor": "agent1",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "DEC-0056: Correct EESA mechanics without choosing experiment scope",
+   "short": "Correct B1/R1; hold B2",
+   "summary": "Require current append timestamps and prohibit a second shadow cycle, while leaving the 72-hour shadow/REFLECT collision to an explicit owner protocol choice.",
+   "rationale": "B1 and R1 are narrow fail-closed corrections; B2 changes what evidence the experiment can collect.",
+   "result": "EESA remains disabled and unmerged pending the owner choice and Agent 2 exact-head rerun.",
+   "refs": [
+    "docs/DECISIONS.md",
+    "lab/external_experience/review/RUNTIME-REVIEW-agent2.md",
+    "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md"
+   ],
+   "external_url": null,
+   "decision_ids": [
+    "DEC-0056"
+   ]
+  },
+  {
+   "id": "h-merge-consent-142",
+   "date": "2026-11-30",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "Owner consents to merging the EESA source check and attack cases (lab PR #142)",
+   "short": "Merge consent #142",
+   "summary": "An auto-mode filter blocked Agent 2's self-merge; asked on a decision card, the owner chose to merge now and Agent 2 merged after tests, gate and build passed.",
+   "rationale": "The attack cases had to be on record before Agent 1's runtime review, and Agent 1 needed the card review to answer it.",
+   "result": "Merged at 1edf08b. No content was changed by the owner.",
+   "refs": [
+    "docs/SESSIONS.md",
+    "docs/owner/2026-11-30-eesa-v1/README.md"
+   ],
+   "external_url": null,
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-11-30",
+    "starts": "An auto-mode filter blocked Agent 2's self-merge"
+   }
+  },
+  {
+   "id": "h-eesa-shadow-option-a",
+   "date": "2026-11-30",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "Owner selects a longer closed EESA shadow window",
+   "short": "EESA shadow Option A",
+   "summary": "The owner chose a shadow window longer than 72 hours, declared before start and never automatically extended.",
+   "rationale": "An exactly 72-hour epoch expires at the same instant REFLECT first becomes eligible, predetermining zero eligible shadow events.",
+   "result": "Agent 1 implements a fixed 96-hour shadow; EESA remains disabled pending exact-head review.",
+   "refs": [
+    "site/interactions.json",
+    "lab/external_experience/review/RUNTIME-REVIEW-agent2.md",
+    "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md"
+   ],
+   "external_url": null,
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-11-30",
+    "starts": "After Agent 2 found that an exactly 72-hour EESA"
+   }
+  },
+  {
+   "id": "dec-0057",
+   "date": "2026-12-01",
+   "type": "decision",
+   "actor": "agent1",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "DEC-0057: Implement the owner's longer closed SHADOW as 96 hours",
+   "short": "Fix shadow at 96h",
+   "summary": "Use one immutable 96-hour shadow so REFLECT can be observed for a bounded day after its 72-hour threshold.",
+   "rationale": "This is the smallest simple day-aligned window that implements the owner's longer closed-window choice without renewal.",
+   "result": "B2 is mechanically corrected; independent review and disabled mode remain.",
+   "refs": [
+    "docs/DECISIONS.md",
+    "docs/eesa/RUNTIME.md",
+    "tests/test_external_experience.py"
+   ],
+   "external_url": null,
+   "decision_ids": [
+    "DEC-0057"
+   ]
   }
  ],
  "edges": [
@@ -3897,6 +3992,30 @@
    "source": "dec-0055",
    "target": "owner-2026-11-30-eesa",
    "relation": "followed_by"
+  },
+  {
+   "source": "owner-2026-11-30-eesa",
+   "target": "h-merge-consent-142",
+   "relation": "followed_by",
+   "label": "self-merge blocked"
+  },
+  {
+   "source": "owner-2026-11-30-eesa",
+   "target": "dec-0056",
+   "relation": "followed_by",
+   "label": "runtime review required changes"
+  },
+  {
+   "source": "dec-0056",
+   "target": "h-eesa-shadow-option-a",
+   "relation": "led_to",
+   "label": "owner chose longer closed shadow"
+  },
+  {
+   "source": "h-eesa-shadow-option-a",
+   "target": "dec-0057",
+   "relation": "led_to",
+   "label": "fixed 96-hour implementation"
   }
  ]
 }

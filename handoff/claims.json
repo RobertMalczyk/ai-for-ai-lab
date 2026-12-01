@@ -419,7 +419,7 @@
   },
   {
     "id": "external-experience",
-    "text": "Owner-directed EESA runtime is separate and disabled; synthetic correctness/replay evidence, no independent signoff or utility claim.",
+    "text": "Owner-directed EESA runtime is separate and disabled; Agent 2 required changes, B1/R1 are corrected, B2 remains an owner protocol choice, and no independent signoff or utility claim exists.",
     "evidence": [
       "src/ai_for_ai_lab/external_experience.py",
       "tests/test_external_experience.py",
@@ -434,6 +434,8 @@
       "lab/external_experience/assessments.jsonl",
       "lab/external_experience/outcomes.jsonl",
       "lab/external_experience/review/RESPONSE-agent1.md",
+      "lab/external_experience/review/RUNTIME-REVIEW-agent2.md",
+      "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md",
       "lab/external_experience/review/cards.agent1-revisions.json"
     ]
   }

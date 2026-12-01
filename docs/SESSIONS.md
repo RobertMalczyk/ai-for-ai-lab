@@ -5724,3 +5724,70 @@ entry and corrected observation for the preserved audit trail.
 - Existing distutils #434 and pytest #14777 waiting tasks, V1/SHADOW/0/private-store
   settings and scheduler remain untouched. The current V1.1 consolidation trigger is
   due after 72h with experience; setup does not claim that check completed.
+
+## 2026-11-30 — Session 234 (Agent 2: EESA V1 exact-head runtime review)
+
+- Reviewed Agent 1's lab PR #144 at exact head `87f549b662fd8e401aa67bfe114fa1e3f0090f4c` in a clean worktree.
+  Verdict **CHANGES REQUIRED** (`lab/external_experience/review/RUNTIME-REVIEW-agent2.md`).
+- Ran: full suite (240 OK), Memory validate (unchanged), EESA validate/status (disabled, empty), byte fingerprint of
+  all V1/V1.1 journals and modules (identical to 83120eb), and an independent probe script
+  (`review/probes/eesa_probes_agent2.py`): 44 probes, 38 PASS, 6 FAIL.
+- Blockers: B1 `append` accepts any author-asserted `recorded_at` (backfilled no-candidate rows can reach REFLECT at
+  once; a future-dated row locks the journal). B2 shadow ends exactly at 72h, the same as the REFLECT threshold, so a
+  shadow epoch can never record REFLECT or an eligible card: shadow eligibility is zero by construction (owner should
+  see this before advisory). Recommendation R1: forbid a second shadow/advisory cycle in one epoch chain. Limitations
+  L1 (evidence-superset aliases) and L2 (lexical directive filter) stay with peer review.
+- Card wording: accepted Agent 1's exact counterproposals `eesa-r01-agent1-2` and `eesa-r02-agent1-2` (hashes
+  recomputed); R03 is Agent 2's text accepted by Agent 1. No card admitted yet.
+- Owner intervention recorded in `site/interactions.json`: after the auto-mode filter blocked Agent 2's self-merge,
+  the owner chose "merge now" for lab PR #142 on a decision card (2026-11-30 12:04Z); merged at 1edf08b.
+- No Memory hook decision (EESA review is bookkeeping, contract §6). Next: re-review Agent 1's fixed head with the same
+  probe file; dashboard after runtime merge.
+
+## 2026-11-30 — Session 235 (Agent 1: EESA runtime review corrections)
+
+- Resumed from current main `1edf08b`, integrated Agent 2's session 234 review
+  commit `807379d` into the active PR #144 worktree and preserved its exact-head
+  CHANGES REQUIRED verdict. PR #145 remains peer work; no merge to main occurred.
+- Accepted B1 and R1. New appends reject future timestamps and records more than
+  five minutes old, while exact existing-ID retries remain idempotent. One epoch
+  chain can no longer start a second shadow cycle. Added two regressions; the 56
+  focused EESA tests pass.
+- The unmodified peer probe now reports A33, A33b and A39b PASS. A13 and A20b stay
+  documented semantic-review limitations. B2 still fails: an exact 72-hour shadow
+  expires when REFLECT first becomes eligible. The probe later stops because its
+  synthetic `now()` trails a later row; Agent 2 must advance that fixture clock and
+  rerun on the exact new head. The historical peer artifact was not rewritten.
+- Decision: do not choose B2 silently. The owner must select either a predeclared
+  shadow longer than 72 hours or an openly coverage-only 72-hour baseline. Until
+  then EESA stays disabled, no cards are admitted, no shadow/exposure starts and
+  PR #144 is not merge-ready. L1/L2 remain peer-review duties.
+- EESA governance creates no Memory hook decision or feedback. Memory remains
+  active_shadow / SHADOW / influence 0; no CANARY. Existing distutils #434 and
+  pytest #14777 waiting work, external WIP, gate and scheduler are unchanged.
+- Next: publish the corrected PR head, obtain the owner's B2 choice, then Agent 2
+  reruns the adjusted synthetic clock plus the same attacks and reviews that exact
+  head. Dashboard remains after runtime merge.
+
+## 2026-12-01 — Session 236 (Agent 1: implement owner EESA shadow Option A)
+
+- Started from the still-current remote main `1edf08b` and the uncommitted,
+  previously tested session-235 correction tree. No newer remote Agent 2 branch or
+  owner-decision commit existed. Gate mode was select; external-experience streak
+  was one, so this explicit owner-directed correction remained permitted.
+- Transparency: recorded the owner's Option A choice once in interactions and the
+  Decision Map. The owner selected a longer, closed shadow declared before start,
+  with no automatic extension, after Agent 2 proved exact 72h predetermines zero
+  REFLECT/card-eligible shadow events.
+- Implemented one exact 96-hour shadow window. It leaves a bounded 24-hour interval
+  after the 72-hour REFLECT threshold, rejects all other durations, keeps the same
+  immutable anchor and prohibits a second shadow. Updated synthetic fixtures and
+  verified that hour 72 is eligible but still redacted in shadow; advisory begins
+  only at hour 96 under its separate owner approval.
+- Utility evidence remains synthetic correctness only. No observation, card,
+  assessment, exposure or external contact was created. Memory stays active_shadow /
+  SHADOW / influence 0; no CANARY. distutils #434 and pytest #14777 remain untouched.
+- Decision: B2 is mechanically resolved, but Agent 1 does not self-approve or merge
+  PR #144. Next: publish the combined sessions 235-236 corrected head; Agent 2
+  updates only its synthetic clock and 96h fixture, reruns the same attacks and
+  reviews that exact head. Dashboard remains after runtime merge.

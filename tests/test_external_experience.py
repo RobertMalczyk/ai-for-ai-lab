@@ -41,7 +41,7 @@ class EESATest(unittest.TestCase):
         scope = {'disabled':'implementation_only','shadow':'shadow_start','advisory':'advisory_seven_days'}[mode]
         row = dict(revision_id=f'epoch-{len(self.rows["epochs"])}',epoch_id='test',supersedes=old['revision_id'] if old else None,
             recorded_at=t(hour),effective_from=t(hour),epoch_start=t(hour) if mode=='shadow' or old is None else old['epoch_start'],
-            end_at=t(hour+(72 if mode=='shadow' else 168)) if mode!='disabled' else None,
+            end_at=t(hour+(96 if mode=='shadow' else 168)) if mode!='disabled' else None,
             mode=mode,owner_decision_ref='docs/advisory.md' if mode=='advisory' else 'docs/owner.md',approval_scope=scope,
             approved_manifest=manifest if manifest is not None else (old['approved_manifest'] if old else {}),
             manifest_sha256='',review_refs=[] if mode=='disabled' else ['docs/runtime.md','docs/dashboard.md','docs/source.md'],
@@ -96,7 +96,7 @@ class EESATest(unittest.TestCase):
     def ready(self, hour=168, mode='advisory', card=True):
         manifest=self.card() if card else {}
         self.epoch('shadow',0,manifest)
-        if mode=='advisory': self.epoch('advisory',72)
+        if mode=='advisory': self.epoch('advisory',96)
         self.observation(1,'first')
         if hour>=168: self.observation(100,'second',agent='agent2')
         self.observation(hour,'current')
@@ -107,6 +107,10 @@ class EESATest(unittest.TestCase):
     def prepare(self, store, request):
         with patch.object(ee,'now',return_value=request['as_of']):
             return store.prepare(request)
+
+    def append(self, store, kind, row):
+        with patch.object(ee,'now',return_value=row['recorded_at']):
+            return store.append(kind,row)
 
     def test_disabled_readonly_no_receipt(self):
         s=self.store(); before={p.name:p.read_bytes() for p in self.path.glob('*.json*')}
@@ -124,11 +128,16 @@ class EESATest(unittest.TestCase):
     def test_reflect_boundary_and_shadow_redaction(self):
         s=self.ready(72-1/3600,mode='shadow')
         self.assertEqual(s.calculate(self.request(72-1/3600))['diagnosis'],'NORMAL')
-        # Advisory starts exactly at 72h; shadow expires exactly there.
-        self.epoch('advisory',72); self.rows['observations']=[]
+        self.rows['observations']=[]
         self.observation(1,'first');self.observation(72,'current');self.coverage(72);self.coverage(72,'agent2')
         s=self.store()
         self.assertEqual(s.calculate(self.request(72))['diagnosis'],'REFLECT')
+        self.assertEqual(s.calculate(self.request(72))['mode'],'shadow')
+        self.assertEqual(s.calculate(self.request(72))['context'],'')
+        # Advisory begins only after the predeclared closed 96h shadow window.
+        self.epoch('advisory',96)
+        s=self.store()
+        self.assertEqual(s.calculate(self.request(96))['mode'],'advisory')
         self.assertEqual(s.calculate(self.request(72-1/3600))['mode'],'shadow')
         self.assertEqual(s.calculate(self.request(72-1/3600))['context'],'')
 
@@ -140,7 +149,7 @@ class EESATest(unittest.TestCase):
         self.assertNotIn('diagnosis',s.status(t(71)))
 
     def test_elapsed_without_observations_unknown(self):
-        self.epoch('shadow',0);self.epoch('advisory',72)
+        self.epoch('shadow',0);self.epoch('advisory',96)
         s=self.store();r=s.calculate(self.request())
         self.assertEqual(r['diagnosis'],'UNKNOWN');self.assertEqual(r['context'],'')
         with self.assertRaises(ee.EESAError): self.prepare(s,self.request())
@@ -235,12 +244,12 @@ class EESATest(unittest.TestCase):
     def test_withdrawal_is_forward_effective(self):
         s=self.ready();self.prepare(s,self.request())
         r=dict(self.rows['cards'][-1],revision_id='withdrawn',supersedes='card-approved',recorded_at=t(170),status='withdrawn',reviewer=None,review_ref=None,checked_at=None)
-        s.append('cards',r)
+        self.append(s,'cards',r)
         self.assertTrue(ee.Store(self.root).validate())
         self.assertEqual(s.calculate(self.request(241))['context'],'')
 
     def test_oversized_context_omitted_not_truncated(self):
-        manifest=self.card(size=1600);self.epoch('shadow',0,manifest);self.epoch('advisory',72)
+        manifest=self.card(size=1600);self.epoch('shadow',0,manifest);self.epoch('advisory',96)
         self.observation(1,'first');self.observation(168,'current');self.coverage(168);self.coverage(168,'agent2')
         self.assertEqual(self.store().calculate(self.request())['eligible_cards'],[])
 
@@ -266,13 +275,13 @@ class EESATest(unittest.TestCase):
         self.assertTrue(r['cooldown']);self.assertEqual(r['context'],'')
         self.observation(240,'next2');self.coverage(240);self.coverage(240,'agent2')
         s=self.store()
-        # Epoch expires at hour 240, so same-card replay cannot renew it.
-        self.assertEqual(s.calculate(self.request(240,opportunity_key='next2'))['diagnosis'],'DISABLED')
+        # Epoch expires at hour 264, so same-card replay cannot renew it.
+        self.assertEqual(s.calculate(self.request(264,opportunity_key='next2'))['diagnosis'],'DISABLED')
 
     def test_expiry_and_retry_cannot_redeliver(self):
         s=self.ready();q=self.request();self.prepare(s,q)
-        self.assertEqual(s.status(t(240))['mode'],'disabled')
-        with patch.object(ee,'now',return_value=t(240)):
+        self.assertEqual(s.status(t(264))['mode'],'disabled')
+        with patch.object(ee,'now',return_value=t(264)):
             self.assertEqual(s.prepare(q)['context'],'')
 
     def test_old_or_future_prepare_refused(self):
@@ -282,6 +291,21 @@ class EESATest(unittest.TestCase):
         with patch.object(ee,'now',return_value=t(160)):
             with self.assertRaises(ee.EESAError):s.prepare(self.request())
 
+    def test_append_refuses_backfill_and_future_timestamp_but_retry_is_idempotent(self):
+        s=self.store();row=self.observation(1,'backfill')
+        self.rows['observations']=[];self.save();s=ee.Store(self.root)
+        with patch.object(ee,'now',return_value=t(100)):
+            with self.assertRaisesRegex(ee.EESAError,'current recorded_at'):
+                s.append('observations',row)
+        row['occurred_at']=row['recorded_at']=t(100)
+        with patch.object(ee,'now',return_value=t(99)):
+            with self.assertRaisesRegex(ee.EESAError,'current recorded_at'):
+                s.append('observations',row)
+        with patch.object(ee,'now',return_value=t(100)):
+            self.assertEqual(s.append('observations',row),row)
+        with patch.object(ee,'now',return_value=t(200)):
+            self.assertEqual(s.append('observations',row),row)
+
     def test_changed_retry_and_unchanged_poll(self):
         s=self.ready();self.prepare(s,self.request())
         with self.assertRaises(ee.EESAError):self.prepare(s,self.request(scope_tags=['other']))
@@ -289,20 +313,27 @@ class EESATest(unittest.TestCase):
         self.assertEqual(len(ee.Store(self.root).rows['assessments']),1)
 
     def test_seven_day_and_separate_owner_approval_required(self):
-        self.ready();self.rows['epochs'][-1]['end_at']=t(241)
+        self.ready();self.rows['epochs'][-1]['end_at']=t(265)
         with self.assertRaises(ee.EESAError):self.store()
-        self.rows['epochs'][-1]['end_at']=t(240);self.rows['epochs'][-1]['owner_decision_ref']='docs/owner.md'
+        self.rows['epochs'][-1]['end_at']=t(264);self.rows['epochs'][-1]['owner_decision_ref']='docs/owner.md'
         with self.assertRaises(ee.EESAError):self.store()
 
     def test_epoch_anchor_survives_mode_change(self):
         self.ready();self.assertEqual(self.rows['epochs'][-1]['epoch_start'],t(0))
-        self.rows['epochs'][-1]['epoch_start']=t(72)
+        self.rows['epochs'][-1]['epoch_start']=t(96)
         with self.assertRaises(ee.EESAError):self.store()
 
     def test_no_renewal_after_stop(self):
         self.ready();stop=self.epoch('disabled',200);stop['approval_scope']='stop'
         self.epoch('shadow',250)
         with self.assertRaises(ee.EESAError):self.store()
+
+    def test_shadow_cycle_cannot_restart_after_implementation_only_revision(self):
+        self.ready();stop=self.epoch('disabled',200);stop['approval_scope']='stop'
+        implementation=self.epoch('disabled',201);implementation['approval_scope']='implementation_only'
+        self.epoch('shadow',250)
+        with self.assertRaisesRegex(ee.EESAError,'shadow epoch cannot restart'):
+            self.store()
 
     def test_partial_tail_and_unknown_fields_fail_closed(self):
         self.ready();p=self.path/'observations.jsonl';p.write_bytes(p.read_bytes().rstrip(b'\n'))
@@ -340,9 +371,9 @@ class EESATest(unittest.TestCase):
         row.update(changes);return row
 
     def test_no_action_pending_then_independent_review(self):
-        s=self.ready();self.prepare(s,self.request());out=self.outcome();s.append('outcomes',out)
+        s=self.ready();self.prepare(s,self.request());out=self.outcome();self.append(s,'outcomes',out)
         review=dict(out,outcome_id='review-1',supersedes='outcome-1',actor='agent2',reviewer='agent2',review_ref='docs/peer.md',status='observed',rubric=1)
-        s.append('outcomes',review);m=s.metrics(t(170))
+        self.append(s,'outcomes',review);m=s.metrics(t(170))
         self.assertEqual(m['no_action'],1);self.assertEqual(m['accepted_alternative_numerator'],0)
         self.assertEqual(m['causal_utility'],'not_established')
 
@@ -354,7 +385,7 @@ class EESATest(unittest.TestCase):
     def test_shadow_cannot_claim_card_acknowledged(self):
         s=self.ready(71,mode='shadow');self.prepare(s,self.request(71))
         with self.assertRaises(ee.EESAError):s.append('outcomes',self.outcome())
-        s.append('outcomes',self.outcome(acknowledged=False,applicability='not_exposed'))
+        self.append(s,'outcomes',self.outcome(acknowledged=False,applicability='not_exposed'))
 
     def test_metrics_no_denominator_is_null_and_no_raw_refs(self):
         m=self.store().metrics(t(168));self.assertIsNone(m['accepted_alternative_rate'])
@@ -425,13 +456,13 @@ class EESATest(unittest.TestCase):
         with self.assertRaises(ee.EESAError):self.store()
 
     def test_same_card_same_evidence_after_cooldown_not_reexposed(self):
-        s=self.ready(72);self.prepare(s,self.request(72));self.rows=deepcopy(s.rows)
-        self.observation(144,'current2');self.coverage(144);self.coverage(144,'agent2')
+        s=self.ready(96);self.prepare(s,self.request(96));self.rows=deepcopy(s.rows)
+        self.observation(168,'current2');self.coverage(168);self.coverage(168,'agent2')
         s=self.store()
-        result=s.calculate(self.request(144,assessment_id='new',opportunity_key='current2'))
+        result=s.calculate(self.request(168,assessment_id='new',opportunity_key='current2'))
         self.assertFalse(result['cooldown'])
         self.assertEqual(result['context'],'')  # same context_key
-        result=s.calculate(self.request(144,assessment_id='new',opportunity_key='current2',context_key='materially-new'))
+        result=s.calculate(self.request(168,assessment_id='new',opportunity_key='current2',context_key='materially-new'))
         self.assertTrue(result['context'])
 
     def test_reference_parent_symlink_rejected(self):

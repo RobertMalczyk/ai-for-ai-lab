@@ -205,7 +205,9 @@ class Store:
             utc(r['end_at'])
         if r['mode'] == 'shadow':
             need(r['approval_scope'] == 'shadow_start' and old and old['mode'] == 'disabled', 'shadow authorization required')
-            need(utc(r['end_at']) - utc(r['effective_from']) == timedelta(hours=72), 'shadow must stop at 72h readiness report')
+            need(sum(e['mode'] == 'shadow' for e in self.rows['epochs']) == 1,
+                 'shadow epoch cannot restart')
+            need(utc(r['end_at']) - utc(r['effective_from']) == timedelta(hours=96), 'shadow must use the predeclared 96h closed window')
         if r['mode'] == 'advisory':
             need(old and old['mode'] == 'shadow' and r['approval_scope'] == 'advisory_seven_days', 'explicit advisory authorization required')
             need(r['owner_decision_ref'] != old['owner_decision_ref'], 'separate owner advisory decision required')
@@ -499,6 +501,8 @@ class Store:
             if old is not None:
                 need(old == row, 'ID retry changed payload')
                 return old
+            need(timedelta(0) <= utc(now()) - utc(row['recorded_at']) <= timedelta(minutes=5),
+                 'append requires current recorded_at; historical rows are not observations')
             fresh._write(kind, row)
             self.rows = fresh.rows
             return row

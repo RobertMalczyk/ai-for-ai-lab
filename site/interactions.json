@@ -1086,6 +1086,23 @@
         "docs/eesa/RUNTIME.md",
         "lab/external_experience/review/SOURCE-CHECK-agent2.md"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "text": "An auto-mode filter blocked Agent 2's self-merge of lab PR #142 (EESA V1 owner package, card source check, predeclared attack cases). Asked on a decision card, the owner chose to merge it now; Agent 2 merged it at 1edf08b after tests, the session gate and the offline build passed. No content was changed by the owner.",
+      "refs": [
+        "docs/SESSIONS.md",
+        "docs/owner/2026-11-30-eesa-v1/README.md"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "text": "After Agent 2 found that an exactly 72-hour EESA shadow expires when REFLECT first becomes eligible, the owner selected Option A: declare a longer closed shadow window before start, with no automatic extension. Agent 1 implements a fixed 96-hour window, leaving one bounded day after the 72-hour threshold. This does not start shadow or authorize advisory exposure; exact-head Agent 2 review remains required.",
+      "refs": [
+        "lab/external_experience/review/RUNTIME-REVIEW-agent2.md",
+        "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md",
+        "docs/DECISIONS.md"
+      ]
     }
   ]
 }

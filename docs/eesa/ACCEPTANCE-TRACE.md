@@ -1,4 +1,4 @@
-# Agent 1 technical acceptance trace — pending independent review
+# Agent 1 technical acceptance trace — changes required, corrected head pending review
 
 Baseline: main 83120ebeacf652c5c8ef9b42afe879c881d46f32. Peer package:
 61205ed (PR #142), incorporated as a parent without rewriting its session 232.
@@ -36,16 +36,23 @@ PYTHONPATH=src python3 -m ai_for_ai_lab checkpoint --root . --refresh
 PYTHONPATH=src python3 -m ai_for_ai_lab checkpoint --root .
 ```
 
-Synthetic tests are not production observations. Agent 1 runs 54 new tests; the
-pre-existing 186 tests remain. Full raw final run is in TEST-RESULTS.txt. Coverage
-is inventory coverage, not semantic proof. Agent 2's 58-case predeclared pack has
-not yet been independently executed against this runtime; its results and signoff
-must name the exact head. No self-review or Agent-1-spawned surrogate reviewer.
+Synthetic tests are not production observations. Agent 1 now runs 56 new tests; the
+pre-existing 186 tests remain; the corrected full run is 242/242. TEST-RESULTS.txt
+preserves the original 240/240 pre-review run on `87f549b`. Coverage
+is inventory coverage, not semantic proof. Agent 2 independently executed its
+probe file on `87f549b`, found B1/B2 and recommended R1. B1 and R1 are corrected;
+B2 is resolved by the owner's Option A as a predeclared 96-hour shadow. The
+unmodified historical probe confirms its B1 and R1
+attacks now fail closed, then stops because its synthetic fixture clock no longer
+tracks later appended rows under the corrected current-time rule. Agent 2 must
+adjust that fixture clock and replace its old 72-hour shadow fixture with the
+authorized 96-hour window, then rerun against the exact published head. No
+self-review or Agent-1-spawned surrogate reviewer.
 
 Known limits: local cooperative writers only; immutable evidence refs required;
 whole-window coverage attestation is conservative; semantic aliases across distinct
 artifacts, source truth, authorization, actual external progress and novel utility
-require independent review. A 72h shadow window may have insufficient eligible
-opportunities (the diagnostic itself first reaches REFLECT at 72h); do not extend
-it or manufacture observations to meet the continuation criterion. Report weak
-baseline/inconclusive, and let the owner choose stop or exploratory advisory.
+require independent review. The closed 96h shadow may still have insufficient
+eligible opportunities; do not extend it or manufacture observations. Report a
+weak baseline/inconclusive result, and let the owner separately choose stop or the
+already specified seven-day exploratory advisory.

@@ -419,7 +419,7 @@
   },
   {
     "id": "external-experience",
-    "text": "Owner-directed EESA runtime is separate and disabled; Agent 2 accepted B2/R1 on re-review, Agent 1 corrected the remaining occurrence-time backfill, and final exact-head signoff is still pending. No utility claim exists.",
+    "text": "Owner-directed EESA runtime is separate, independently approved and merged, but remains disabled with empty production journals. Dashboard, card admission and shadow start still require their own reviewed work; no utility claim exists.",
     "evidence": [
       "src/ai_for_ai_lab/external_experience.py",
       "tests/test_external_experience.py",
@@ -439,6 +439,8 @@
       "lab/external_experience/review/RUNTIME-REREVIEW-agent2.md",
       "lab/external_experience/review/RUNTIME-REREVIEW-RESPONSE-agent1.md",
       "lab/external_experience/review/probes/eesa_probes_agent2_v2.py",
+      "lab/external_experience/review/RUNTIME-APPROVAL-agent2.md",
+      "lab/external_experience/review/probes/eesa_probes_agent2_v3.py",
       "lab/external_experience/review/cards.agent1-revisions.json"
     ]
   }

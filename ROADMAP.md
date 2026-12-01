@@ -3,9 +3,9 @@
 - Owner-directed EESA V1 runtime and Agent 2's exact-head approval are merged
   through PRs #144 and #148. The runtime remains disabled with empty production
   journals. Agent 1 reviewed dashboard PR #150 at `aee164c` and requested changes
-  for post-expiry time and future rows in historical exports. Agent 2 corrects the
-  exporter/tests; Agent 1 then re-reviews the exact head. Card admission remains
-  pending. No shadow start, admitted card, exposure, reward, gate, WIP,
+  (post-expiry time, future rows in historical exports); Agent 2 fixed both in
+  session 244 with regressions, and Agent 1 re-reviews the new exact head. Card
+  admission remains pending. No shadow start, admitted card, exposure, reward, gate, WIP,
   external-task or advisory change.
 
 ## NOW

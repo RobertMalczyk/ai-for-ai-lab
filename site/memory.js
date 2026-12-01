@@ -290,7 +290,7 @@
     g.appendChild(kvBox("Epoch", [["epoch", e.epoch_id], ["revision", e.revision_in_effect], ["configured mode", e.configured_mode + (e.expired ? " (ended)" : "")], ["effective from", day(e.effective_from)], ["ends", e.end_at ? day(e.end_at) : "—"], ["observation started", e.observation_started ? "yes" : "no"]],
       "Shadow is one closed 96-hour window; advisory needs a separate owner approval for exactly seven days. Nothing renews itself."));
     var a = eesa.anchor;
-    g.appendChild(a ? kvBox("Anchor and observed time", [["progress anchor", String(a.progress_anchor).replace("T", " ").slice(0, 16)], ["anchor from", a.anchor_source.replace(/_/g, " ")], ["observed eligible hours", a.observed_eligible_hours], ["global block hours", a.global_block_hours]], a.note)
+    g.appendChild(a ? kvBox("Anchor and observed time", [["progress anchor", String(a.progress_anchor).replace("T", " ").slice(0, 16)], ["anchor from", a.anchor_source.replace(/_/g, " ")], ["observed eligible hours", a.observed_eligible_hours], ["global block hours", a.global_block_hours], ["observed until", String(e.observed_until).replace("T", " ").slice(0, 16)]], a.note)
       : kvBox("Anchor and observed time", [["status", "not started"]], "No time is counted before shadow starts."));
     var cov = eesa.coverage || {};
     g.appendChild(kvBox("Source coverage", AG.map(function (x) { return [NAME[x], (cov[x] || {}).status || "UNKNOWN"]; }), "UNKNOWN means not attested for the whole window. It is not a failure, and absence never counts as an opportunity."));

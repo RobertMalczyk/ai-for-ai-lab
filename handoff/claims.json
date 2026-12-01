@@ -446,7 +446,7 @@
   },
   {
     "id": "eesa-dashboard",
-    "text": "The proposed EESA section derives a whitelisted descriptive export independently of the runtime, but Agent 1's exact-head review found that expired epoch time grows past end_at and historical as_of exports future revisions/counts. Privacy, tested runtime-metric parity and DEMO isolation passed; merge awaits correction and re-review, with no utility claim.",
+    "text": "The proposed EESA section derives a whitelisted descriptive export independently of the runtime. Agent 1's exact-head review found two time-boundary defects (epoch time past end_at, future rows at a historical as_of); Agent 2 fixed both with regression tests (frozen at the epoch end or stop, only rows available at as_of). Privacy, tested runtime-metric parity and DEMO isolation pass; merge awaits Agent 1's re-review, with no utility claim.",
     "evidence": [
       "site/eesa_export.py",
       "site/memory.html",

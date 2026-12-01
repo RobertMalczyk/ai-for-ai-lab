@@ -176,7 +176,7 @@ class EESAExportTest(unittest.TestCase):
         self.assertIn("No causal utility", x["notice"])
 
     def test_disabled_production_state(self):
-        x = xx.build_export(ROOT / "lab/external_experience", GH, as_of="2026-12-01T18:00:00Z")
+        x = xx.build_export(ROOT / "lab/external_experience", GH)
         self.assertFalse(x["demo"])
         self.assertEqual(x["epoch"]["mode"], "disabled")
         self.assertIsNone(x["anchor"])
@@ -188,6 +188,47 @@ class EESAExportTest(unittest.TestCase):
         x = scenario().export(300)
         self.assertEqual(x["epoch"]["mode"], "disabled")
         self.assertTrue(x["epoch"]["expired"])
+
+    def test_expired_epoch_is_frozen_at_end(self):
+        """Agent 1 review B1 (session 243): nothing in the epoch fields grows after end_at (hour 264)."""
+        L = scenario()
+        at_end, later = L.export(264), L.export(300)
+        L.ob(290); L.cover(290.1)                     # rows recorded after the epoch ended
+        after_rows = L.export(300)
+        for x in (later, after_rows):
+            self.assertEqual(x["epoch"]["observed_until"], T(264))
+            self.assertEqual(x["anchor"]["observed_eligible_hours"], 264.0)
+            self.assertEqual(x["anchor"]["elapsed_hours"], 264.0)
+            for k in ("anchor", "blocks", "coverage", "epoch_totals"):
+                self.assertEqual(x[k], at_end[k], k)
+        self.assertEqual(at_end["epoch_totals"]["unique_opportunities"], 5)
+        self.assertEqual(after_rows["last_7_days"]["unique_opportunities"], 1)  # the 7-day window keeps its own horizon
+
+    def test_stop_revision_freezes_epoch_fields(self):
+        L = scenario()
+        L.ep("disabled", 130, "stop", end=None)
+        with open(L.p / "epochs.jsonl", "a") as f:
+            f.write(ee.encode(L.rows["epochs"][-1]) + "\n")
+        x, y = L.export(130), L.export(200)
+        self.assertEqual(y["epoch"]["observed_until"], T(130))
+        self.assertEqual(y["anchor"]["observed_eligible_hours"], 130.0)
+        for k in ("anchor", "blocks", "coverage", "epoch_totals"):
+            self.assertEqual(x[k], y[k], k)
+
+    def test_historical_as_of_sees_no_future_rows(self):
+        """Agent 1 review B2 (session 243): at hour 80 the hour-96 advisory revision and later rows are absent."""
+        x = scenario().export(80)
+        self.assertEqual([h["mode"] for h in x["epoch"]["history"]], ["disabled", "shadow"])
+        self.assertEqual(x["epoch"]["revision_in_effect"], x["epoch"]["history"][-1]["revision_id"])
+        self.assertNotIn("current_revision", x["epoch"])
+        self.assertEqual(x["journal_rows"]["assessments"], 1)
+        self.assertEqual(x["journal_rows"]["outcomes"], 0)
+        self.assertEqual(x["journal_rows"]["observations"], 7)
+        self.assertEqual(x["journal_rows"]["epochs"], 2)
+        self.assertEqual(x["epoch_totals"]["assessments"], 1)
+        late = scenario().export(124)
+        self.assertEqual(late["journal_rows"]["outcomes"], 2)
+        self.assertEqual([h["mode"] for h in late["epoch"]["history"]], ["disabled", "shadow", "advisory"])
 
     def test_demo_is_isolated(self):
         demo = xx.build_export(ROOT / "site/eesa-demo", GH, as_of="2026-01-08T10:00:00Z", demo=True)

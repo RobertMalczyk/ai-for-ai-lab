@@ -13,7 +13,13 @@ Rules (owner package 2026-11-30, START_AGENT2 step 3, contract section 6):
 - coverage that is not attested is UNKNOWN; absence is not failure; global blocks are shown
   apart from waits on a specific task;
 - descriptive only: no agent score, no ranking, no countdown, no time-to-closure;
-- DEMO data lives in site/eesa-demo/ and never enters this export.
+- DEMO data lives in site/eesa-demo/ and never enters this export;
+- frozen as_of: only rows available at `as_of` are read (recorded_at, and effective_from for
+  epoch revisions; assessments by their request as_of), so a historical export never shows a
+  later revision, row or count;
+- epoch fields (anchor, observed time, blocks, waits, coverage, epoch totals) stop at the
+  observation horizon: the epoch's end_at once expired, or the effective_from of the stop or
+  pause revision in effect. Advancing as_of past it cannot change them.
 """
 import datetime as dt
 import json
@@ -65,6 +71,14 @@ def _cases(obs, start, end):
 def _epoch_at(epochs, at):
     seen = [e for e in epochs if _ts(e["recorded_at"]) <= at and _ts(e["effective_from"]) <= at]
     return seen[-1] if seen else None
+
+
+def _available(rows, at):
+    """Only what was known at `at`: a historical as_of never sees later rows or revisions."""
+    out = {k: [r for r in v if _ts(r["recorded_at"]) <= at] for k, v in rows.items() if k != "assessments"}
+    out["epochs"] = [e for e in out["epochs"] if _ts(e["effective_from"]) <= at]
+    out["assessments"] = [a for a in rows["assessments"] if _ts(a["request"]["as_of"]) <= at]
+    return out
 
 
 def _blocks(obs, start, end):
@@ -148,7 +162,7 @@ def _cards(cards, manifest, github, at):
                         url=c["content"]["url"] if str(c["content"]["url"]).startswith("https://") else None,
                         review_ref=safe_ref(c["review_ref"], github), checked_at=c["checked_at"])
         inventory.append(item)
-    return {"revisions_total": len(cards), "current_by_status": dict(sorted(Counter(c["status"] for c in leaves).items())),
+    return {"revisions_total": len([c for c in cards if _ts(c["recorded_at"]) <= at]), "current_by_status": dict(sorted(Counter(c["status"] for c in leaves).items())),
             "in_approved_manifest": sum(i["in_approved_manifest"] for i in inventory),
             "inventory": sorted(inventory, key=lambda i: (i["card_id"], i["revision_id"]))}
 
@@ -164,8 +178,7 @@ def build_export(root, github, as_of=None, demo=False, source_commit=None):
     if not (root / "config.json").exists():
         out.update(data_status="unavailable", reason="No EESA journals found.")
         return out
-    rows = {k: _jsonl(root / f"{k}.jsonl") for k in JOURNALS}
-    cfg = json.loads((root / "config.json").read_text(encoding="utf-8"))
+    rows = _available({k: _jsonl(root / f"{k}.jsonl") for k in JOURNALS}, at)
     e = _epoch_at(rows["epochs"], at)
     if e is None:
         out.update(data_status="unavailable", reason="No epoch is in effect.")
@@ -173,36 +186,40 @@ def build_export(root, github, as_of=None, demo=False, source_commit=None):
     expired = e["mode"] != "disabled" and e["end_at"] is not None and at >= _ts(e["end_at"])
     stopped = e["project_state"] != "active"
     mode = "disabled" if expired or stopped else e["mode"]
-    started = any(x["mode"] == "shadow" and _ts(x["effective_from"]) <= at for x in rows["epochs"])
+    started = any(x["mode"] == "shadow" for x in rows["epochs"])
+    # Observation horizon: end of the epoch, or start of the stop/pause revision in effect.
+    horizon = _ts(e["end_at"]) if expired else _ts(e["effective_from"]) if (e["mode"] == "disabled" or stopped) else at
+    horizon = min(horizon, at)
     out["epoch"] = {
-        "epoch_id": e["epoch_id"], "current_revision": cfg.get("current_revision"), "revision_in_effect": e["revision_id"],
+        "epoch_id": e["epoch_id"], "revision_in_effect": e["revision_id"],
         "mode": mode, "configured_mode": e["mode"], "expired": expired, "project_state": e["project_state"],
         "effective_from": e["effective_from"], "end_at": e["end_at"], "observation_started": started,
+        "observed_until": _iso(horizon),
         "owner_decision_ref": safe_ref(e["owner_decision_ref"], github),
         "history": [{k: x[k] for k in ("revision_id", "mode", "approval_scope", "effective_from", "end_at")} for x in rows["epochs"]],
     }
-    obs = _leaves(rows["observations"], "event_id", at)
+    obs = _leaves(rows["observations"], "event_id", horizon)
     if started:
-        anchor = _ts(e["epoch_start"])
+        start = anchor = _ts(e["epoch_start"])
         adv = [_ts(o["recorded_at"]) for o in obs if o["kind"] == "progress_verified" and o["progress_scope"] == "external" and _ts(o["recorded_at"]) >= anchor]
         anchor = max(adv) if adv else anchor
-        blocked_h, active_block, n_blocks = _blocks(obs, anchor, at)
+        blocked_h, active_block, n_blocks = _blocks(obs, anchor, horizon)
         out["anchor"] = {"progress_anchor": _iso(anchor), "anchor_source": "verified_external_progress" if adv else "epoch_start",
-                         "elapsed_hours": round((at - anchor).total_seconds() / 3600, 2),
+                         "elapsed_hours": round(max(0.0, (horizon - anchor).total_seconds() / 3600), 2),
                          "global_block_hours": round(blocked_h, 2),
-                         "observed_eligible_hours": round(max(0.0, (at - anchor).total_seconds() / 3600 - blocked_h), 2),
-                         "note": "Hours observed within this epoch only; nothing before the epoch is inferred."}
+                         "observed_eligible_hours": round(max(0.0, (horizon - anchor).total_seconds() / 3600 - blocked_h), 2),
+                         "note": "Hours observed within this epoch only, up to its end or stop; nothing before or after the epoch is inferred."}
         out["blocks"] = {"global_block_active": active_block, "global_block_intervals": n_blocks,
-                         "task_waits": sum(o["kind"] == "opportunity_checked" and o["disposition"] == "waiting_external" for o in obs),
-                         "note": "A wait on one upstream task is not a global block and is never counted as failure."}
-        out["coverage"] = _coverage(obs, anchor, at)
-        start = _ts(e["epoch_start"])
+                         "task_waits": len({o["observation_key"] for o in obs if o["kind"] == "opportunity_checked"
+                                            and o["disposition"] == "waiting_external" and start <= _ts(o["recorded_at"]) <= horizon}),
+                         "note": "Waits recorded in this epoch. A wait on one upstream task is not a global block and is never counted as failure."}
+        out["coverage"] = _coverage(obs, anchor, horizon)
     else:
         out["anchor"] = None
         out["blocks"] = None
         out["coverage"] = {a: {"records": {}, "status": "UNKNOWN"} for a in AGENTS}
-        start = at - dt.timedelta(days=7)
-    out["epoch_totals"] = _window(rows, start if started else at, at) if started else None
+    # Epoch totals are frozen at the horizon: no row recorded after the epoch ended or stopped.
+    out["epoch_totals"] = _window(_available(rows, horizon), start, horizon) if started else None
     out["last_7_days"] = _window(rows, at - dt.timedelta(days=7), at)
     out["cards"] = _cards(rows["cards"], e["approved_manifest"], github, at)
     out["journal_rows"] = {k: len(v) for k, v in rows.items()}

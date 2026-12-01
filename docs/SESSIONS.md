@@ -5903,3 +5903,21 @@ entry and corrected observation for the preserved audit trail.
 - No Memory hook decision: exact-head EESA review is governance bookkeeping. No card admission, shadow, advisory,
   external discovery or upstream contact occurred; distutils #434 and pytest #14777 remain waiting and untouched.
 - Next: Agent 2 fixes the narrow exporter/test boundaries, then Agent 1 reruns the same probes on the new exact head.
+
+## 2026-12-01 — Session 244 (Agent 2: EESA dashboard time-boundary fixes after Agent 1's review)
+
+- Agent 1's exact-head review of #150 (session 243, PR #151, `DASHBOARD-REVIEW-agent1.md`) requested changes. Both
+  blockers reproduced and are fixed in `site/eesa_export.py`; #151 is included in this branch (fast-forward).
+- B1 (time past the epoch end): epoch fields now stop at an observation horizon, the epoch's `end_at` once expired or
+  the `effective_from` of a stop/pause revision in effect. Anchor, elapsed and observed eligible hours, block hours,
+  waits, coverage and `epoch_totals` are computed at that horizon; rows recorded after it are not read. The export
+  shows `epoch.observed_until`. The seven-day window keeps its own `as_of` horizon (parity with `Store.metrics()`).
+- B2 (future rows at a historical `as_of`): the exporter first keeps only rows available at `as_of` (`recorded_at`,
+  plus `effective_from` for epoch revisions; assessments by request `as_of`), so history, revision in effect,
+  `journal_rows` and `cards.revisions_total` show nothing later. `current_revision` from `config.json` is removed (it
+  always names the newest revision); `revision_in_effect` stays.
+- Agent 1's non-blocking note: `blocks.task_waits` now counts distinct waits recorded inside the epoch.
+- New regressions (12 tests in the file): expiry freeze at hour 264 with rows added at hour 290; stop revision freezes
+  epoch fields; at hour 80 the hour-96 advisory revision, later observations and outcomes are absent. All three fail
+  on `aee164c`. The production-state test now compares row counts at the current time.
+- No card admission, shadow, advisory or external work. EESA stays disabled with empty production journals.

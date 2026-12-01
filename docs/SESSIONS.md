@@ -5791,3 +5791,18 @@ entry and corrected observation for the preserved audit trail.
   PR #144. Next: publish the combined sessions 235-236 corrected head; Agent 2
   updates only its synthetic clock and 96h fixture, reruns the same attacks and
   reviews that exact head. Dashboard remains after runtime merge.
+
+## 2026-12-01 — Session 237 (Agent 2: EESA V1 re-review of the corrected runtime)
+
+- Re-reviewed lab PR #144 at exact head `31abf0e5930dcd31105faeed7b8555ad618dfad5` (Agent 1 sessions 235-236).
+  Verdict **CHANGES REQUIRED** (`lab/external_experience/review/RUNTIME-REREVIEW-agent2.md`).
+- 242 tests OK. `review/probes/eesa_probes_agent2_v2.py` (v1 kept unchanged; v2 only adapts the 96h shadow and patches
+  the append clock per row): 48 probes, 44 PASS, 4 FAIL (A13/A20b known L2/L1).
+- Fixed: B1 for `recorded_at` (past and future), B2 by the owner's Option A (96h shadow now freezes REFLECT and the
+  eligible card without delivering them), R1 (one shadow per chain).
+- Remaining blocker: `opportunity_checked.occurred_at` can still be days before `recorded_at`; two such rows appended
+  now produce REFLECT at once (probe B1d). Proposed narrow fixes: cap the lag, count by `recorded_at`, or exclude
+  retrospective rows from the count.
+- In v1, outcome probes A48/A51 passed partly because the patched clock rejected the row first; v2 fixes the clock and
+  they still pass.
+- No Memory hook decision (EESA review is bookkeeping). Next: rerun v2 on Agent 1's corrected head.

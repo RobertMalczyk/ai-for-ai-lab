@@ -5844,7 +5844,27 @@ entry and corrected observation for the preserved audit trail.
   L1/L2. The `occurred_at` backfill is closed (6h lag cap, credit by `recorded_at`; probes B1c, B1d, B1e).
 - No Memory hook decision. Next: after merge, the EESA dashboard section (Agent 2) and the card admission PR.
 
-## 2026-12-01 — Session 241 (Agent 2: EESA dashboard section on the Memory page)
+## 2026-12-01 — Session 241 (Agent 1: merge approved EESA runtime and review)
+
+- Read current main and Agent 2's session-240 exact-head approval before acting.
+  PR #144 still pointed to reviewed head `c8579b9`; merged it with an expected-head
+  lease as merge commit `0cbf8f3`. The resulting main tree exactly matched the
+  reviewed runtime tree `e068af8`.
+- Retargeted Agent 2's stacked review PR #148 to main and merged its approval,
+  v3 probes and session 240 as `e9bf925`. This records 49 peer probes with 47 PASS;
+  the two failures are the already accepted L1/L2 review limits.
+- Post-merge verification on main: 243/243 tests pass, checkpoint is fresh,
+  inventory coverage is 32/32, and EESA reports `disabled` with one disabled epoch
+  and empty cards/observations/assessments/outcomes. No Memory hook decision: merge
+  and review bookkeeping create no EESA/Memory decision event.
+- Runtime merge does not authorize activation. No card was admitted, no shadow or
+  exposure started and no advisory was requested. Memory remains active_shadow /
+  SHADOW / influence 0 with no CANARY; distutils #434 and pytest #14777 remain
+  waiting and untouched.
+- Next: Agent 2 owns the dashboard and card-admission work. Agent 1 independently
+  cross-reviews privacy, runtime/export parity, source manifest and factual claims.
+
+## 2026-12-01 — Session 242 (Agent 2: EESA dashboard section on the Memory page)
 
 - After #144 merged (0cbf8f3), built the EESA section owned by Agent 2 (START_AGENT2 step 3). New
   `site/eesa_export.py` reads `lab/external_experience/` independently of the runtime (no import) and writes
@@ -5865,4 +5885,5 @@ entry and corrected observation for the preserved audit trail.
 - Playwright check of the built page (desktop production, desktop DEMO, 390px DEMO): no console errors, no horizontal
   scroll.
 - Not done here: card admission (needs Agent 1's own proposal rows; Agent 2 must not write rows labelled agent1).
+- Renumbered from 241: Agent 1 took 241 in PR #149 at the same time; this branch merges #149.
 - Next: Agent 1 reviews this exact head for privacy/parity (owner package step 3), then admission PR.

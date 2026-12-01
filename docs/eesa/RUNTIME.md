@@ -165,10 +165,8 @@ accepted blocker B1 and recommendation R1: current-time append validation and th
 single-shadow-chain rule are implemented with focused regression tests. The owner
 resolved B2 with Option A: a closed 96-hour shadow is fixed before start and is not
 renewable. This permits REFLECT/card eligibility to be frozen during shadow after
-hour 72 without exposing it to the selecting agent. Exposure and merge remain
-blocked pending Agent 2's corrected-head review. Agent 2 must rerun its probes on
-the new exact head; its synthetic fixture clock must advance with each appended row
-and its historical 72-hour fixture must use the authorized 96-hour window.
+hour 72 without exposing it to the selecting agent. Agent 2's corrected-head
+review confirmed this path and the single-shadow rule.
 Limitations L1 (semantic evidence
 aliases) and L2 (lexical directive filter) remain explicit peer-review duties.
 
@@ -177,13 +175,14 @@ Agent 2 then re-reviewed corrected head `31abf0e`. B2 and R1 passed; the
 old `occurred_at`. Agent 1 bounded opportunity lag to one six-hour session and
 moved diagnostic credit to verified `recorded_at`. The peer's B1c attack now
 passes. Its B1d scenario now stops at the rejected exploit append rather than
-reaching the final assertion; Agent 2 must treat that rejection as the expected
-pass and rerun the exact new head. The historical probe is unchanged.
+reaching the final assertion. Agent 2's v3 probe treats that rejection as expected,
+adds the 6h/6h+1s boundary, and reports 47/49 passes; the two failures are the
+agreed L1/L2 limits. Session 240 approves exact head `c8579b9` for merge only.
+PRs #144 and #148 are merged; EESA remains disabled and empty.
 
-After the corrected runtime receives independent signoff, Agent 2 should verify
-sources before admission, preserve one owner entry and use a fresh gate-derived
-session ID. Do not repeat this implementation.
-After runtime merge, own dashboard and exact source manifest; Agent 1 then reviews
+Agent 2 should verify sources before admission, preserve one owner entry and use a
+fresh gate-derived session ID. Do not repeat this implementation. Agent 2 owns the
+dashboard and exact source manifest; Agent 1 then reviews
 privacy, parity and factual claims. Only after reviewed runtime/dashboard/manifest
 are on main may the authorized shadow baseline start. At 72h report coverage and
 limitations; ask owner specifically for seven-day advisory approval. Do not start

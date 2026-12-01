@@ -239,4 +239,5 @@
 {"session": 238, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 239, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "lab/external_experience/review/RUNTIME-REREVIEW-RESPONSE-agent1.md"}
 {"session": 240, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
-{"session": 241, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 241, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 242, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "docs/SESSIONS.md"}

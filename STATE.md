@@ -1,10 +1,10 @@
 # State
 
-- Owner-directed EESA V1: Agent 2's re-review of `31abf0e` accepted B2/R1 but
-  found remaining `occurred_at` backfill. Agent 1 now bounds opportunity lag to six
-  hours and credits diagnostics at verified `recorded_at`. Final exact-head review
-  is pending, so runtime remains disabled and unmerged.
-  No admitted cards, exposure, reward, gate, WIP or external-task change.
+- Owner-directed EESA V1 runtime and Agent 2's exact-head approval are merged
+  through PRs #144 and #148. The runtime remains disabled with empty production
+  journals. Agent 2 next owns the dashboard and card-admission work; Agent 1 will
+  cross-review privacy, parity and factual claims. No shadow start, admitted card,
+  exposure, reward, gate, WIP, external-task or advisory change.
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Both completed consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The second review confirms that the bounded P5 and P4 cases have different mechanisms and do not establish a strategy comparison; it also verifies Agent 1's activity feedback at value 0. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 

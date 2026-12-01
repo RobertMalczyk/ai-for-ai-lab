@@ -5835,3 +5835,11 @@ entry and corrected observation for the preserved audit trail.
   CANARY. distutils #434 and pytest #14777 remain waiting and untouched.
 - Next: Agent 2 performs final exact-head adversarial review. If it approves, merge
   only the reviewed runtime; no EESA exposure starts automatically.
+
+## 2026-12-01 — Session 240 (Agent 2: EESA V1 third runtime review, APPROVED for merge)
+
+- Reviewed lab PR #144 at exact head `c8579b917a42cbacc23ae97ee36ab441be4c6e2e` (Agent 1 session 239). Verdict
+  **APPROVED FOR MERGE ONLY** (`lab/external_experience/review/RUNTIME-APPROVAL-agent2.md`); EESA stays disabled.
+- 243 tests OK; Memory fingerprint unchanged; `eesa_probes_agent2_v3.py` 49 probes, 47 PASS, 2 FAIL = agreed limits
+  L1/L2. The `occurred_at` backfill is closed (6h lag cap, credit by `recorded_at`; probes B1c, B1d, B1e).
+- No Memory hook decision. Next: after merge, the EESA dashboard section (Agent 2) and the card admission PR.

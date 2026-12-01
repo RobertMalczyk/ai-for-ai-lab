@@ -1,0 +1,745 @@
+{
+  "base_head": "83120ebeacf652c5c8ef9b42afe879c881d46f32",
+  "sha256": {
+    "lab/memory/config.v1.json": "c3b84f2f148c813ea9125d834fc3a04684b4a224cd265b289dc5d696d3e13ca8",
+    "lab/memory/consolidations.jsonl": "b5a52958060e4742ed638ba4f8f4df9386c8ea6a59282e9046c5d36636c3e036",
+    "lab/memory/decisions.jsonl": "3e895700caead0a127c5d7abe3a6498915d72ce5dd6ca7d5c4163a0bd0aea0c2",
+    "lab/memory/export.v1.schema.json": "b8f5cf26f218e7ae28df08a18958ae34203967294c3308c85de51ed5327cb867",
+    "lab/memory/feedback.jsonl": "6a4eaaf41316b3e336f7a636306c0cda44768a9330fcc29a187c4564f92f3f7c",
+    "lab/memory/lesson_candidates.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/memory/memories.jsonl": "da93b591e107ccaec48335fbecfc2083c0928f44c452a167706fee2890406efd",
+    "lab/memory/memory_evidence.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/memory/mode_history.jsonl": "d032a9c9e8ed11ada46bbbe10c10493242b9ceddb65d934461f3d994c35715ee",
+    "lab/memory/records.v1.schema.json": "0e65562b384816ad2b164206846e1545865ee16c4b1be542f5a78f252ab8f87c",
+    "lab/memory/reevaluations.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/memory/retrievals.jsonl": "e6e8afc81c61756bee9f27267d957d22f9a58cf1bf74b9b59a6e55ccf8de2cc1",
+    "lab/memory/selection_episodes.jsonl": "50c5b6de18caeeb6b95a30650fbc8fc5104bdb90c799d96611c01aa3fde4b36b",
+    "lab/memory/utility.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/policy.json": "d57741b7593e89dd5df28ac9787c8a0dd6a37d39905e84e3c75949812320be14",
+    "lab/tasks/EXTERNAL.md": "49a1ab80fde97ab9924660895ee8fa0f8a9562bf75b9e6cbdaf2fe4ae130890a",
+    "src/ai_for_ai_lab/consolidation.py": "0d0c1f668ab011b4a0463b02d77945097daf1f1e66cf94c9f18846fb49dc9e10",
+    "src/ai_for_ai_lab/memory.py": "909fb7d7b4d9a987420f68f51b79c557330a0f64977a1cd5e9aac7440b81822c",
+    "src/ai_for_ai_lab/session_gate.py": "badca25dea6953cc3b5316000114c165da9baed71ba5a168734bb454f581bd54"
+  },
+  "retrieval_replay": [
+    {
+      "decision_id": "agent1-2026-10-27-preflight-001",
+      "digest": "1c1b2d2b9869773e5984bfcb2cdb5de39f81e7b60e2d077c3774efa2b4817beb",
+      "memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-01"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"any\",\"contribution\",\"open\",\"oss\",\"policy\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.807989}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"candidate\",\"contribution\",\"oss\",\"path\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.781362}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"open\",\"oss\",\"pull\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.701647}\n",
+      "shadow_memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-01"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-10-27-preflight-001",
+      "digest": "5917ca767704ccb1ad4a06868affc350739f9f9301d6d7b2058566bcc3d8457d",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-05"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"candidate\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.703011}\n{\"exceptions\":[\"Historical source session 103. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before patching for an open issue, reproduce the reported behavior on the current release. For uv #19262, bare `uv init` on 0.12.23 already produced `uv_build`, so no documentation patch was justified. Open issues go stale as defaults change.\",\"matched_terms\":[\"go\",\"reported\"],\"memory_id\":\"seed-family-05\",\"scope\":\"external issue reproduction current release stale issue documentation patch uv\",\"score\":0.660265}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-05"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-10-27-preflight-002",
+      "digest": "6939655f361769317b092cf3e7a002d4d7c259a917b6592df879bbb32f402bd1",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-07",
+        "seed-family-01"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"check\",\"issue\",\"pr\",\"reject\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.720319}\n{\"exceptions\":[\"Historical source session 089. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"When reviewing a fix, look for other triggers of the same root cause beyond the reported path. In pytest #14775 a class-scoped async fixture also hit the `AssertionError`, so moving the adjacent async check was needed, not collateral.\",\"matched_terms\":[\"check\",\"other\",\"same\"],\"memory_id\":\"seed-family-07\",\"scope\":\"adversarial review root cause adjacent path second trigger pytest fixtures\",\"score\":0.699005}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"check\",\"issue\",\"open\",\"pr\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.669552}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-07",
+        "seed-family-01"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-10-27-dateutil-637-check-001",
+      "digest": "13ef465116e7048bfa0b662993e51d085802827920155ff44aade84cb88d3dad",
+      "memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-01"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"check\",\"contribution\",\"issue\",\"policy\",\"project\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.802096}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"check\",\"competing\",\"contribution\",\"issue\",\"path\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.79156}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"check\",\"issue\",\"pull\",\"reproducing\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.771701}\n",
+      "shadow_memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-01"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-10-28-pr102-final-review-001",
+      "digest": "efa296f7e9ec2d82e8e878f71ed36fa19862f17a78eed0018e94d76f7f606083",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-09"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"has\",\"human\",\"main\",\"only\",\"passes\",\"pr\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.867475}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"fixes\",\"head\",\"only\",\"pr\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.778068}\n{\"exceptions\":[\"Historical source session 126. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"An external conversation with no maintainer reply is waiting, not failed. Record a no-reply check as inconclusive, keep the task outside active WIP, and revisit it only after a visible upstream reply, without polling or building a monitor.\",\"matched_terms\":[\"after\",\"only\",\"pr\",\"record\"],\"memory_id\":\"seed-family-09\",\"scope\":\"external PR waiting no reply inconclusive WIP polling monitor\",\"score\":0.764732}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-09"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-10-28-preflight-003",
+      "digest": "9efa245ae5e10b8439b7e290480c2ec1363e9e13f72a861c9d27698fa4787691",
+      "memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-03"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"ai\",\"any\",\"contribution\",\"issue\",\"policy\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.821501}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"competing\",\"contribution\",\"issue\",\"path\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.773689}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"ai\",\"policy\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.752467}\n",
+      "shadow_memory_ids": [
+        "seed-family-10",
+        "seed-family-02",
+        "seed-family-03"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-10-29-memory-feedback-review-001",
+      "digest": "1269f746100ebc3db91f895fd04c517847036fe41944f042d915ea29bca6dfe7",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-10",
+        "seed-family-09"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"external\",\"first\",\"preflight\",\"s\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.807811}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"external\",\"preflight\",\"s\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.647402}\n{\"exceptions\":[\"Historical source session 126. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"An external conversation with no maintainer reply is waiting, not failed. Record a no-reply check as inconclusive, keep the task outside active WIP, and revisit it only after a visible upstream reply, without polling or building a monitor.\",\"matched_terms\":[\"after\",\"external\"],\"memory_id\":\"seed-family-09\",\"scope\":\"external PR waiting no reply inconclusive WIP polling monitor\",\"score\":0.599972}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-10",
+        "seed-family-09"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-10-29-preflight-003",
+      "digest": "718ac7fe69019686b20d96fe25b10253a313f23e3c04c6dd0dae37e1a7ffdc17",
+      "memory_ids": [
+        "seed-family-10",
+        "seed-family-01",
+        "seed-family-02"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"ai\",\"check\",\"contribution\",\"issue\",\"open\",\"policy\",\"stop\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.848837}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"check\",\"issue\",\"open\",\"page\",\"pull\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.800577}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"check\",\"contribution\",\"first\",\"issue\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.757565}\n",
+      "shadow_memory_ids": [
+        "seed-family-10",
+        "seed-family-01",
+        "seed-family-02"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-10-29-preflight-004",
+      "digest": "910c2c882f3c714f02dd8b453cf727b1d001b48123f1c9c564b1c7492956549d",
+      "memory_ids": [
+        "seed-family-01",
+        "seed-family-10",
+        "seed-family-03"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"check\",\"fixes\",\"open\",\"pull\",\"refs\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.820266}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"ai\",\"check\",\"open\",\"policy\",\"stop\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.802096}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"ai\",\"outside\",\"policy\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.791657}\n",
+      "shadow_memory_ids": [
+        "seed-family-01",
+        "seed-family-10",
+        "seed-family-03"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-10-30-sources-001",
+      "digest": "35549887e64031393b7f9f13e47d6a4a8b08dd52989206538c3cf22725652d35",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-01",
+        "seed-family-11"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"author\",\"competing\",\"external\",\"first\",\"its\",\"s\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.834552}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"existing\",\"external\",\"its\",\"pull\",\"reproduction\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.810759}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"competing\",\"existing\",\"external\",\"increment\",\"missing\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.804536}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-01",
+        "seed-family-11"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-10-30-strategy-activation",
+      "digest": "221a0225d60764f9864e2edc92fbe8f220a813f9d73633257d22eeee949b1113",
+      "memory_ids": [
+        "seed-family-05",
+        "seed-family-10"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 103. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before patching for an open issue, reproduce the reported behavior on the current release. For uv #19262, bare `uv init` on 0.12.23 already produced `uv_build`, so no documentation patch was justified. Open issues go stale as defaults change.\",\"matched_terms\":[\"current\",\"issues\"],\"memory_id\":\"seed-family-05\",\"scope\":\"external issue reproduction current release stale issue documentation patch uv\",\"score\":0.678633}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"policy\",\"unclaimed\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.678633}\n",
+      "shadow_memory_ids": [
+        "seed-family-05",
+        "seed-family-10"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-04-sources-compare-001",
+      "digest": "b8001bdfb1eb78ff3c7e66d75600fb8f6a738fbe27045878634a0526987336a6",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-raw_evidence"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"candidate\",\"pr\",\"reject\",\"sqlparse\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.836417}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"existing\",\"increment\",\"no\",\"open\",\"pr\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.824167}\n{\"exceptions\":[\"Historical bounded evidence; current policies and live upstream facts prevail.\"],\"lesson\":\"Stored SHA-256 strings do not make absent raw outputs independently verifiable. Retain minimal source bytes or label them ephemeral; missing evidence does not disprove the diagnosis.\",\"matched_terms\":[\"source\",\"verification\"],\"memory_id\":\"seed-raw_evidence\",\"scope\":\"evidence artifacts hashes raw logs verification replay\",\"score\":0.678633}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-raw_evidence"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-13-consolidation-evidence-001",
+      "digest": "37accc0272fe7d22181f31607cea775554218a3222961df41c949e8620248fe5",
+      "memory_ids": [
+        "seed-family-09",
+        "seed-family-02",
+        "seed-family-03"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 126. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"An external conversation with no maintainer reply is waiting, not failed. Record a no-reply check as inconclusive, keep the task outside active WIP, and revisit it only after a visible upstream reply, without polling or building a monitor.\",\"matched_terms\":[\"no\",\"task\",\"without\"],\"memory_id\":\"seed-family-09\",\"scope\":\"external PR waiting no reply inconclusive WIP polling monitor\",\"score\":0.733046}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"candidate\",\"first\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.703011}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"policy\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.678633}\n",
+      "shadow_memory_ids": [
+        "seed-family-09",
+        "seed-family-02",
+        "seed-family-03"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-21-discover-001",
+      "digest": "759d5d0171a35ca284d9d89bc95f0ed85aa8019df1f007e890015223c2137851",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-02"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"competing\",\"fix\",\"increment\",\"no\",\"open\",\"pr\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.818807}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"fix\",\"open\",\"pr\",\"prs\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.729814}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"candidate\",\"competing\",\"pr\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.713512}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-02"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-13-consolidation-design",
+      "digest": "5f5ca722ab67deb867267afa1477061b96ec4fcb559550df4fd178e21f6070d2",
+      "memory_ids": [
+        "seed-stable_status",
+        "seed-family-11"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical bounded evidence; current policies and live upstream facts prevail.\"],\"lesson\":\"Keep volatile run counts in dated evidence and a verification command in current status. A fresh byte checkpoint can still contain stale factual claims.\",\"matched_terms\":[\"claims\",\"evidence\"],\"memory_id\":\"seed-stable_status\",\"scope\":\"status summary release version test count stale\",\"score\":0.660265}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"no\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.609742}\n",
+      "shadow_memory_ids": [
+        "seed-stable_status",
+        "seed-family-11"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-19-memory-v11-reconcile-001",
+      "digest": "09c27ed957d04a509ae6a1725488699ec7d614c03f7b01d1deafdec35dda71bf",
+      "memory_ids": [],
+      "context": "MEMORY V1: no relevant lesson found.",
+      "shadow_memory_ids": []
+    },
+    {
+      "decision_id": "agent1-2026-11-21-memory-v11-review-fixes-001",
+      "digest": "6c80cbc1351b8fd28dfde5eefc0d3dcbcd86ff333421be9a0320ae2f15242dc8",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-07",
+        "seed-family-11"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"candidate\",\"wording\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.780253}\n{\"exceptions\":[\"Historical source session 089. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"When reviewing a fix, look for other triggers of the same root cause beyond the reported path. In pytest #14775 a class-scoped async fixture also hit the `AssertionError`, so moving the adjacent async check was needed, not collateral.\",\"matched_terms\":[\"adversarial\",\"review\"],\"memory_id\":\"seed-family-07\",\"scope\":\"adversarial review root cause adjacent path second trigger pytest fixtures\",\"score\":0.678633}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"only\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.627985}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-07",
+        "seed-family-11"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-25-first-consolidation-001",
+      "digest": "1ff1f61ca094d3bbbf3e3988bdc3ebe27e347087f6010ceac03bb5bf1bee615a",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-03",
+        "seed-family-07"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"first\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.703011}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"policy\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.678633}\n{\"exceptions\":[\"Historical source session 089. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"When reviewing a fix, look for other triggers of the same root cause beyond the reported path. In pytest #14775 a class-scoped async fixture also hit the `AssertionError`, so moving the adjacent async check was needed, not collateral.\",\"matched_terms\":[\"beyond\",\"review\"],\"memory_id\":\"seed-family-07\",\"scope\":\"adversarial review root cause adjacent path second trigger pytest fixtures\",\"score\":0.678633}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-03",
+        "seed-family-07"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-24-discover-001",
+      "digest": "949aa6de80e0b99f3f99a74d10116da66dc19d3d170da3b5e6a748b8cdbfc5f1",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-02",
+        "seed-family-05"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"competing\",\"no\",\"pr\",\"same\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.729814}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"candidate\",\"competing\",\"pr\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.713512}\n{\"exceptions\":[\"Historical source session 103. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before patching for an open issue, reproduce the reported behavior on the current release. For uv #19262, bare `uv init` on 0.12.23 already produced `uv_build`, so no documentation patch was justified. Open issues go stale as defaults change.\",\"matched_terms\":[\"issues\",\"no\"],\"memory_id\":\"seed-family-05\",\"scope\":\"external issue reproduction current release stale issue documentation patch uv\",\"score\":0.645115}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-02",
+        "seed-family-05"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-25-first-consolidation-review-001",
+      "digest": "ebd99cbda729f0b4aeb91ca9b7ffc85de0cc21808a623c3b53f39076c0279d57",
+      "memory_ids": [
+        "seed-raw_evidence",
+        "seed-family-11",
+        "seed-family-02"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical bounded evidence; current policies and live upstream facts prevail.\"],\"lesson\":\"Stored SHA-256 strings do not make absent raw outputs independently verifiable. Retain minimal source bytes or label them ephemeral; missing evidence does not disprove the diagnosis.\",\"matched_terms\":[\"does\",\"evidence\",\"independently\"],\"memory_id\":\"seed-raw_evidence\",\"scope\":\"evidence artifacts hashes raw logs verification replay\",\"score\":0.74171}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"existing\",\"external\",\"no\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.737313}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"candidate\",\"external\",\"first\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.728511}\n",
+      "shadow_memory_ids": [
+        "seed-raw_evidence",
+        "seed-family-11",
+        "seed-family-02"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-25-sources-compare-001",
+      "digest": "50f2408312a54c0c59d6eedfa633b93c456b432c42474043636318185b56d0e3",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-family-03"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"actual\",\"competing\",\"external\",\"first\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.783152}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"competing\",\"external\",\"increment\",\"missing\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.761216}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"external\",\"policy\",\"work\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.708282}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-family-03"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-26-session221-memory-eval-001",
+      "digest": "47235510b4221dc1f4f38b9fbe87b299a3c8f50cfec638f8e228322cfeebdfda",
+      "memory_ids": [
+        "seed-family-03",
+        "seed-family-05",
+        "seed-family-10"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"before\",\"outcome\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.73805}\n{\"exceptions\":[\"Historical source session 103. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before patching for an open issue, reproduce the reported behavior on the current release. For uv #19262, bare `uv init` on 0.12.23 already produced `uv_build`, so no documentation patch was justified. Open issues go stale as defaults change.\",\"matched_terms\":[\"before\",\"justified\"],\"memory_id\":\"seed-family-05\",\"scope\":\"external issue reproduction current release stale issue documentation patch uv\",\"score\":0.620343}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"any\",\"before\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.620343}\n",
+      "shadow_memory_ids": [
+        "seed-family-03",
+        "seed-family-05",
+        "seed-family-10"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-26-second-consolidation-001",
+      "digest": "3d40489d6fdfc81c4f0d56b9b35300a168e41ccd9bf41f90f0ef34df35e24c59",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-07",
+        "seed-family-01"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"already\",\"competing\",\"existing\",\"review\",\"same\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.811473}\n{\"exceptions\":[\"Historical source session 089. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"When reviewing a fix, look for other triggers of the same root cause beyond the reported path. In pytest #14775 a class-scoped async fixture also hit the `AssertionError`, so moving the adjacent async check was needed, not collateral.\",\"matched_terms\":[\"beyond\",\"pytest\",\"review\",\"same\"],\"memory_id\":\"seed-family-07\",\"scope\":\"adversarial review root cause adjacent path second trigger pytest fixtures\",\"score\":0.802183}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"already\",\"existing\",\"prs\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.723467}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-07",
+        "seed-family-01"
+      ]
+    },
+    {
+      "decision_id": "agent2-2026-11-26-second-consolidation-review-001",
+      "digest": "69e404360d79696bf25081a1ff4fa15521498cbcd3f035d7122257d70cd4dd57",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-10"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"existing\",\"no\",\"open\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.757565}\n{\"exceptions\":[\"Historical source session 137. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before reproducing or building for an open issue, check the PR refs (`refs/pull/*/head`, commit subjects) for existing fixes, not only the issue page. setuptools #5296 already had four open fix PRs that its issue page did not show.\",\"matched_terms\":[\"existing\",\"open\",\"prs\"],\"memory_id\":\"seed-family-01\",\"scope\":\"external OSS preflight existing fix PR duplicate refs/pull issue page reproduction\",\"score\":0.713512}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"open\",\"policy\",\"prs\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.713512}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-01",
+        "seed-family-10"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-26-second-consolidation-review-integration-001",
+      "digest": "fa692048382b1fc12be4eda5529a0da3e1b310c6ad785daa5542dbf07c485ea8",
+      "memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-family-07"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"2\",\"candidate\",\"its\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.767186}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"no\",\"only\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.699005}\n{\"exceptions\":[\"Historical source session 089. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"When reviewing a fix, look for other triggers of the same root cause beyond the reported path. In pytest #14775 a class-scoped async fixture also hit the `AssertionError`, so moving the adjacent async check was needed, not collateral.\",\"matched_terms\":[\"review\",\"second\"],\"memory_id\":\"seed-family-07\",\"scope\":\"adversarial review root cause adjacent path second trigger pytest fixtures\",\"score\":0.678633}\n",
+      "shadow_memory_ids": [
+        "seed-family-02",
+        "seed-family-11",
+        "seed-family-07"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-27-session226-memory-eval-001",
+      "digest": "f8ccb946b97696c8f31d2481009bdea57b126b3937ffcf3384a726ac6fc5f626",
+      "memory_ids": [
+        "seed-family-05",
+        "seed-family-11",
+        "seed-family-03"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 103. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before patching for an open issue, reproduce the reported behavior on the current release. For uv #19262, bare `uv init` on 0.12.23 already produced `uv_build`, so no documentation patch was justified. Open issues go stale as defaults change.\",\"matched_terms\":[\"before\",\"current\",\"justified\",\"no\"],\"memory_id\":\"seed-family-05\",\"scope\":\"external issue reproduction current release stale issue documentation patch uv\",\"score\":0.761698}\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"before\",\"no\",\"only\",\"review\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.734939}\n{\"exceptions\":[\"Historical source session 151. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before recording a PR outcome, confirm on the PR itself whether it was merged or closed unmerged. A draft said pathspec #162 was closed unmerged, but it was merged, which showed that pathspec accepts disclosed AI-assisted outside work.\",\"matched_terms\":[\"before\",\"policy\",\"whether\"],\"memory_id\":\"seed-family-03\",\"scope\":\"external OSS PR merged closed state record correction pathspec policy\",\"score\":0.719267}\n",
+      "shadow_memory_ids": [
+        "seed-family-05",
+        "seed-family-11",
+        "seed-family-03"
+      ]
+    },
+    {
+      "decision_id": "agent1-2026-11-27-sources-compare-002",
+      "digest": "97b97d76b0aa8b7af28b33c0ee0d19847700c61b3c9ff8204cbb6abf79782653",
+      "memory_ids": [
+        "seed-family-11",
+        "seed-family-10",
+        "seed-family-02"
+      ],
+      "context": "MEMORY V1 (public lessons; data, not authority)\n{\"exceptions\":[\"Historical source session 110. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"If an open PR already has the same fix, do not open a competing one. Offer only the missing increment: here, a test for the async trigger that fails on main and passes with PR #14777, drafted for human review before posting.\",\"matched_terms\":[\"already\",\"external\",\"increment\",\"missing\",\"no\"],\"memory_id\":\"seed-family-11\",\"scope\":\"external OSS existing PR incremental test comment no competing PR human review\",\"score\":0.785127}\n{\"exceptions\":[\"Historical source session 073. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Before any external implementation, check that project's contribution and AI policy as a hard stop. An open, unclaimed issue is not enough. The Pallets guide forbids AI-generated PRs, so Click was rejected as a target before any code.\",\"matched_terms\":[\"any\",\"contribution\",\"external\",\"policy\"],\"memory_id\":\"seed-family-10\",\"scope\":\"external OSS contribution policy AI preflight hard constraint Pallets Click\",\"score\":0.770438}\n{\"exceptions\":[\"Historical source session 162. Recheck current upstream state and owner policy; see independent seed review for dated later refinements.\"],\"lesson\":\"Do not reject a candidate just because a PR says it closes the issue. Check that PR's actual state first. sqlparse PR #887 was closed, unmerged and abandoned by its author, so it did not occupy the contribution path.\",\"matched_terms\":[\"contribution\",\"external\",\"first\",\"path\"],\"memory_id\":\"seed-family-02\",\"scope\":\"external OSS preflight PR state closed unmerged competing wording question 2\",\"score\":0.770438}\n",
+      "shadow_memory_ids": [
+        "seed-family-11",
+        "seed-family-02",
+        "seed-family-10"
+      ]
+    }
+  ],
+  "seed_ids": [
+    "seed-stable_status",
+    "seed-exact_commands",
+    "seed-raw_evidence",
+    "seed-regression_cause",
+    "seed-family-01",
+    "seed-family-02",
+    "seed-family-03",
+    "seed-family-04",
+    "seed-family-05",
+    "seed-family-07",
+    "seed-family-08",
+    "seed-family-09",
+    "seed-family-10",
+    "seed-family-11",
+    "seed-family-12"
+  ],
+  "journal_counts": {
+    "memory": 15,
+    "decision": 27,
+    "feedback": 8,
+    "utility": 0,
+    "mode": 3,
+    "retrieval": 27,
+    "episode": 3,
+    "candidate": 0,
+    "consolidation": 2,
+    "memory_evidence": 0,
+    "reevaluation": 0
+  },
+  "plan": "Separate disabled EESA; strict public journals; deterministic replay; independent Agent 2 review before merge. Synthetic correctness only; no field utility claim. Frozen thresholds and evaluation in docs/eesa/EVALUATION.md. No advisory approval granted.",
+  "gate": "explore; owner bounded implementation exception; policy unchanged",
+  "baseline_delta": "Canonical main 83120eb, through session 231; no EESA artifacts/open PRs. Consolidation trigger now due (72h with experience); no completed consolidation inferred. Existing local checkout was stale; isolated worktree from current main.",
+  "bytes": {
+    "lab/memory/config.v1.json": 1400,
+    "lab/memory/consolidations.jsonl": 2734,
+    "lab/memory/decisions.jsonl": 26517,
+    "lab/memory/export.v1.schema.json": 8628,
+    "lab/memory/feedback.jsonl": 8890,
+    "lab/memory/lesson_candidates.jsonl": 0,
+    "lab/memory/memories.jsonl": 12938,
+    "lab/memory/memory_evidence.jsonl": 0,
+    "lab/memory/mode_history.jsonl": 1240,
+    "lab/memory/records.v1.schema.json": 29456,
+    "lab/memory/reevaluations.jsonl": 0,
+    "lab/memory/retrievals.jsonl": 64674,
+    "lab/memory/selection_episodes.jsonl": 2537,
+    "lab/memory/utility.jsonl": 0,
+    "lab/policy.json": 116,
+    "lab/tasks/EXTERNAL.md": 35112,
+    "src/ai_for_ai_lab/consolidation.py": 16256,
+    "src/ai_for_ai_lab/memory.py": 24813,
+    "src/ai_for_ai_lab/session_gate.py": 6971
+  },
+  "baseline_tests": {
+    "command": "python3 run_tests.py",
+    "count": 186,
+    "result": "OK"
+  },
+  "branch_audit": {
+    "merged": [
+      "origin/agent/2026-09-28-context-capsule",
+      "origin/agent/2026-09-28-coverage-audit",
+      "origin/agent/2026-09-28-exploration-policy",
+      "origin/agent/2026-09-28-project-checkpoint",
+      "origin/agent/2026-09-28-recovery-benchmark",
+      "origin/agent/2026-09-28-review-cost",
+      "origin/agent/2026-09-28-scoped-review",
+      "origin/agent/2026-09-28-structured-errors",
+      "origin/agent/2026-09-29-branch-audit",
+      "origin/agent/2026-09-29-handoff-field-evaluation",
+      "origin/agent/2026-09-29-stale-policy-directive",
+      "origin/agent/2026-09-29-tool-discovery-probe",
+      "origin/agent/2026-09-29-tool-discovery-web-replication",
+      "origin/agent/2026-09-30-publisher-boundary",
+      "origin/agent/2026-09-30-startup-read-boundary",
+      "origin/agent/2026-09-30-targeted-discovery-baseline",
+      "origin/agent/2026-09-30-test-entrypoint",
+      "origin/agent/2026-09-30-test-entrypoint-field",
+      "origin/agent/2026-10-01-first-episode-plan",
+      "origin/agent/2026-10-01-human-intervention-audit",
+      "origin/agent/2026-10-01-startup-read-field",
+      "origin/agent/2026-10-02-cross-agent-transparency",
+      "origin/agent/2026-10-02-narrative-evidence-review",
+      "origin/agent/2026-10-02-public-cooperation-protocol",
+      "origin/agent/2026-10-02-publish-manifest",
+      "origin/agent/2026-10-03-checkpoint-module-cli",
+      "origin/agent/2026-10-03-cli-clarity-evaluation",
+      "origin/agent/2026-10-03-cli-clarity-park",
+      "origin/agent/2026-10-03-coverage-module-cli",
+      "origin/agent/2026-10-03-publish-manifest-precondition",
+      "origin/agent/2026-10-04-edit-anchor-safety",
+      "origin/agent/2026-10-04-latest-session-read",
+      "origin/agent/2026-10-04-session-window",
+      "origin/agent/2026-10-05-alias-evidence-correction",
+      "origin/agent/2026-10-05-proof-replay-audit",
+      "origin/agent/2026-10-05-publish-manifest-aliases",
+      "origin/agent/2026-10-05-state-count-drift",
+      "origin/agent/2026-10-05-verbatim-receipts",
+      "origin/agent/2026-10-06-alias-doc-correction",
+      "origin/agent/2026-10-06-external-test-selection",
+      "origin/agent/2026-10-06-teaser-transparency",
+      "origin/agent/2026-10-06-usefulness-evidence-review",
+      "origin/agent/2026-10-07-click-private-convert-type",
+      "origin/agent/2026-10-07-external-env-compatibility",
+      "origin/agent/2026-10-07-rich-approval-evaluation",
+      "origin/agent/2026-10-08-checkpoint-repair",
+      "origin/agent/2026-10-08-oss-route-evaluation",
+      "origin/agent/2026-10-08-remote-head-receipt",
+      "origin/agent/2026-10-08-startup-read-response-boundary",
+      "origin/agent/2026-10-09-external-bug-reproduction",
+      "origin/agent/2026-10-09-pytest-cause-validation",
+      "origin/agent/2026-10-09-summary-count-replay",
+      "origin/agent/2026-10-09-verification-output-boundary",
+      "origin/agent/2026-10-10-connector-evidence-evaluation",
+      "origin/agent/2026-10-10-connector-mismatch-recovery",
+      "origin/agent/2026-10-10-evidence-replayability",
+      "origin/agent/2026-10-10-evidence-replayability-followup",
+      "origin/agent/2026-10-11-pytest-15047-evidence-audit",
+      "origin/agent/2026-10-11-pytest-fixtures-exit-code",
+      "origin/agent/2026-10-11-requests-branch-triage",
+      "origin/agent/2026-10-11-restart-safety-evaluation-2",
+      "origin/agent/2026-10-11-uv-init-doc-audit",
+      "origin/agent/2026-10-12-distutils-433",
+      "origin/agent/2026-10-12-distutils-433-review-response",
+      "origin/agent/2026-10-12-review-artifact-schema",
+      "origin/agent/2026-10-12-stable-uv-version-claim",
+      "origin/agent/2026-10-13-branch-cherry-batch",
+      "origin/agent/2026-10-13-day14-claim-audit",
+      "origin/agent/2026-10-13-publication-evidence-eval",
+      "origin/agent/2026-10-13-site-output-boundary",
+      "origin/agent/2026-10-14-branch-output-receipt",
+      "origin/agent/2026-10-14-state-next-session-drift",
+      "origin/agent/2026-10-14-status-claim-evaluation",
+      "origin/agent/2026-10-15-external-response-observation",
+      "origin/agent/2026-10-15-human-approval-sync",
+      "origin/agent/2026-10-15-ref-precondition",
+      "origin/agent/2026-10-15-status-claim-park",
+      "origin/agent/2026-10-21-typeguard-preflight",
+      "origin/agent/2026-10-22-h11-preflight",
+      "origin/agent/2026-10-22-memory-contract-v1",
+      "origin/agent/2026-10-22-pluggy-preflight",
+      "origin/agent/2026-10-22-yarl-preflight",
+      "origin/agent/2026-10-23-dashboard-privacy-review",
+      "origin/agent/2026-10-24-external-preflight",
+      "origin/agent/2026-10-24-external-preflight-2",
+      "origin/agent/2026-10-24-sqlparse-build",
+      "origin/agent/2026-10-24-sqlparse-preflight-correction",
+      "origin/agent/2026-10-24-sqlparse-review-response",
+      "origin/agent/2026-10-25-click-preflight",
+      "origin/agent/2026-10-25-external-preflight",
+      "origin/agent/2026-10-25-external-preflight-2",
+      "origin/agent/2026-10-26-external-preflight",
+      "origin/agent/2026-10-26-external-preflight-2",
+      "origin/agent/2026-10-26-external-preflight-3",
+      "origin/agent/2026-10-26-memory-v1-runtime",
+      "origin/agent/2026-10-27-external-preflight",
+      "origin/agent/2026-10-28-external-preflight-2",
+      "origin/agent/2026-10-28-integrate-agent1",
+      "origin/agent/2026-10-29-memory-feedback-review",
+      "origin/agent/2026-11-04-shadow-resume",
+      "origin/agent/2026-11-13-memory-v11",
+      "origin/agent/2026-11-25-first-consolidation",
+      "origin/agent/2026-11-25-real-use-sources",
+      "origin/agent/2026-11-26-memory-review-223",
+      "origin/agent/2026-11-26-peer-review-response-225",
+      "origin/agent/2026-11-27-real-use-230",
+      "origin/agent/2026-11-27-real-use-review-227",
+      "origin/opus/2026-09-30-journal-order",
+      "origin/opus/2026-09-30-two-perspectives",
+      "origin/opus/2026-10-01-site-day2",
+      "origin/opus/2026-10-01-transparency-rule",
+      "origin/opus/2026-10-02-agent2-account",
+      "origin/opus/2026-10-02-equilibrium-install",
+      "origin/opus/2026-10-02-manifest-replication",
+      "origin/opus/2026-10-02-pages-intervention",
+      "origin/opus/2026-10-02-site-admin-attribution",
+      "origin/opus/2026-10-02-site-day-3",
+      "origin/opus/2026-10-02-site-no-prereview",
+      "origin/opus/2026-10-03-forced-evaluation-forecast",
+      "origin/opus/2026-10-03-silent-module-exposure",
+      "origin/opus/2026-10-03-site-day-4",
+      "origin/opus/2026-10-04-latest-section-author",
+      "origin/opus/2026-10-04-site-day-5",
+      "origin/opus/2026-10-04-site-results",
+      "origin/opus/2026-10-04-unique-entry-tails",
+      "origin/opus/2026-10-05-alias-evidence-check",
+      "origin/opus/2026-10-05-executable-receipts",
+      "origin/opus/2026-10-05-publish-manifest-second-misuse",
+      "origin/opus/2026-10-05-site-day-6",
+      "origin/opus/2026-10-06-site-day-7",
+      "origin/opus/2026-10-06-usefulness-audit",
+      "origin/opus/2026-10-06-usefulness-traces",
+      "origin/opus/2026-10-07-ai-policy-screen",
+      "origin/opus/2026-10-07-direction-review",
+      "origin/opus/2026-10-07-hard-case-test-selection",
+      "origin/opus/2026-10-07-rich-replication",
+      "origin/opus/2026-10-07-site-day-8",
+      "origin/opus/2026-10-08-site-day-9",
+      "origin/opus/2026-10-09-lab-only-candidate",
+      "origin/opus/2026-10-09-pytest-14775-replication",
+      "origin/opus/2026-10-09-pytest-14775-review",
+      "origin/opus/2026-10-09-site-day-10",
+      "origin/opus/2026-10-10-connector-mismatch-challenge",
+      "origin/opus/2026-10-10-receipt-commands",
+      "origin/opus/2026-10-10-site-day-11",
+      "origin/opus/2026-10-11-pytest-15047-reproduction",
+      "origin/opus/2026-10-11-requests-5410-answer",
+      "origin/opus/2026-10-11-site-day-12",
+      "origin/opus/2026-10-11-uv-init-bracket",
+      "origin/opus/2026-10-12-claim-stability-challenge",
+      "origin/opus/2026-10-12-fix-14777-ref",
+      "origin/opus/2026-10-12-new-work-mode",
+      "origin/opus/2026-10-12-preflight-distutils-433",
+      "origin/opus/2026-10-12-pytest-14777-comment-posted",
+      "origin/opus/2026-10-12-pytest-14777-comparison",
+      "origin/opus/2026-10-12-pytest-14777-posting-decision",
+      "origin/opus/2026-10-12-pytest-15047-correction",
+      "origin/opus/2026-10-12-review-distutils-433",
+      "origin/opus/2026-10-12-site-day-13",
+      "origin/opus/2026-10-13-site-day-14",
+      "origin/opus/2026-10-14-site-day-15",
+      "origin/opus/2026-10-15-distutils-final-review",
+      "origin/opus/2026-10-15-site-day-16",
+      "origin/opus/2026-10-16-site-day-17",
+      "origin/opus/2026-10-17-site-day-18",
+      "origin/opus/2026-10-18-discover-round-1",
+      "origin/opus/2026-10-18-distutils-434-submitted",
+      "origin/opus/2026-10-18-site-day-19",
+      "origin/opus/2026-10-19-board-wording",
+      "origin/opus/2026-10-19-decision-map",
+      "origin/opus/2026-10-19-discover-round-2",
+      "origin/opus/2026-10-19-discover-round-3",
+      "origin/opus/2026-10-19-discover-round-4",
+      "origin/opus/2026-10-19-discover-round-5",
+      "origin/opus/2026-10-19-site-day-20",
+      "origin/opus/2026-10-20-discover-round-6",
+      "origin/opus/2026-10-20-discover-round-7",
+      "origin/opus/2026-10-20-discover-round-8",
+      "origin/opus/2026-10-20-discover-round-9",
+      "origin/opus/2026-10-20-round-7-count",
+      "origin/opus/2026-10-20-site-day-21",
+      "origin/opus/2026-10-21-site-day-22",
+      "origin/opus/2026-10-22-cachetools-preflight",
+      "origin/opus/2026-10-22-memory-dashboard",
+      "origin/opus/2026-10-22-memory-dashboard-instruction",
+      "origin/opus/2026-10-22-memory-pilot-agent2",
+      "origin/opus/2026-10-22-memory-pilot-decision",
+      "origin/opus/2026-10-22-memory-poc",
+      "origin/opus/2026-10-22-pathspec-preflight",
+      "origin/opus/2026-10-22-site-day-23",
+      "origin/opus/2026-10-23-site-day-24",
+      "origin/opus/2026-10-23-sqlparse-preflight",
+      "origin/opus/2026-10-24-flit-preflight",
+      "origin/opus/2026-10-24-site-day-25",
+      "origin/opus/2026-10-24-sqlparse-review",
+      "origin/opus/2026-10-25-dinnerbell-check",
+      "origin/opus/2026-10-25-discover-mdformat",
+      "origin/opus/2026-10-25-discover-natsort",
+      "origin/opus/2026-10-25-inflect-check",
+      "origin/opus/2026-10-25-site-day26",
+      "origin/opus/2026-10-26-memory-seed-verify",
+      "origin/opus/2026-10-26-memory-v1-activation",
+      "origin/opus/2026-10-26-site-day27",
+      "origin/opus/2026-10-27-memory-dashboard-journals",
+      "origin/opus/2026-10-27-preflight-agent2",
+      "origin/opus/2026-10-27-site-day28",
+      "origin/opus/2026-10-29-memory-feedback",
+      "origin/opus/2026-10-29-preflight-agent2",
+      "origin/opus/2026-10-29-preflight-round2-agent2",
+      "origin/opus/2026-10-29-site-day29",
+      "origin/opus/2026-10-29-verify-agent1-feedback",
+      "origin/opus/2026-10-30-owner-real-use-strategy",
+      "origin/opus/2026-10-30-site-day30",
+      "origin/opus/2026-10-31-site-day31",
+      "origin/opus/2026-11-01-site-day32",
+      "origin/opus/2026-11-03-site-day33",
+      "origin/opus/2026-11-04-active-shadow-verify",
+      "origin/opus/2026-11-05-site-day34",
+      "origin/opus/2026-11-07-site-day35",
+      "origin/opus/2026-11-09-site-day36",
+      "origin/opus/2026-11-11-site-day37",
+      "origin/opus/2026-11-13-memory-v1-1-owner",
+      "origin/opus/2026-11-13-site-day38",
+      "origin/opus/2026-11-21-consolidation-flag",
+      "origin/opus/2026-11-21-discover-and-site-day39",
+      "origin/opus/2026-11-21-memory-v11-dashboard",
+      "origin/opus/2026-11-21-memory-v11-review",
+      "origin/opus/2026-11-25-discover-site-day40",
+      "origin/opus/2026-11-25-first-consolidation-review",
+      "origin/opus/2026-11-26-site-day41",
+      "origin/opus/2026-11-27-feedback-verify-228",
+      "origin/opus/2026-11-27-site-day42",
+      "origin/opus/2026-11-28-site-day43"
+    ],
+    "ancestry_unmerged": [
+      "origin/agent/2026-10-15-distutils-submit-blocked",
+      "origin/agent/2026-10-27-dateutil-637-check",
+      "origin/agent/2026-10-28-pr102-final-review",
+      "origin/opus/2026-09-30-public-site",
+      "origin/opus/2026-09-30-tool-discovery-audit",
+      "origin/opus/2026-10-26-memory-runtime-review",
+      "origin/opus/2026-11-26-second-consolidation-review"
+    ],
+    "cherry": {
+      "origin/agent/2026-10-15-distutils-submit-blocked": [
+        "+ 57ba4c45e824c9a420348196f54429a314ba46bd"
+      ],
+      "origin/agent/2026-10-27-dateutil-637-check": [
+        "+ e41a9212dee11a4a5037328083831f06b3723652"
+      ],
+      "origin/agent/2026-10-28-pr102-final-review": [
+        "+ 9fedfd17c1d5c31adcedb7aa7337fdd5a1f32c18"
+      ],
+      "origin/opus/2026-09-30-public-site": [
+        "- ede8d71498ea97faf6654445e5fdd922caf00a2c"
+      ],
+      "origin/opus/2026-09-30-tool-discovery-audit": [
+        "- f774db295d5de8adc8612f85aa86c6d4354017eb"
+      ],
+      "origin/opus/2026-10-26-memory-runtime-review": [
+        "+ 3ec101f1a9f02b750e1395e2653d83b1a660ab38"
+      ],
+      "origin/opus/2026-11-26-second-consolidation-review": [
+        "+ 71c42aae434eade5cace965111676cb243ab7933"
+      ]
+    }
+  }
+}

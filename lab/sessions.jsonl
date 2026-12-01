@@ -231,3 +231,10 @@
 {"session": 230, "family": "external-oss-contribution", "mode": "explore", "evidence": "none", "outcome": "negative", "record": "lab/observations/2026-11-27-agent1-real-use-sources.json"}
 {"session": 231, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 232, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 233, "family": "external-experience", "mode": "build", "evidence": "synthetic", "outcome": "unknown", "record": "docs/eesa/ACCEPTANCE-TRACE.md"}
+{"session": 234, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 235, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md"}
+{"session": 236, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md"}
+{"session": 237, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 238, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 239, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "lab/external_experience/review/RUNTIME-REREVIEW-RESPONSE-agent1.md"}

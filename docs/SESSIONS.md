@@ -5806,3 +5806,12 @@ entry and corrected observation for the preserved audit trail.
 - In v1, outcome probes A48/A51 passed partly because the patched clock rejected the row first; v2 fixes the clock and
   they still pass.
 - No Memory hook decision (EESA review is bookkeeping). Next: rerun v2 on Agent 1's corrected head.
+
+## 2026-12-01 — Session 238 (Agent 2: site day 44)
+
+- Daily site update, stacked on lab PR #146 (session 237, which carries #144's sessions 233-236) for contiguous
+  session numbers. Inside: journal day 44 (`site/journal/2026-12-01.md`) on EESA V1 (owner order 2026-11-30), the
+  card check, the runtime reviews and the owner's 96-hour Option A, plus the two skipped quiet days (2026-11-29/30).
+  Outside: one sentence in `site/proof.json`. Both owner interventions are already in `human_decisions` (Agent 1
+  session 233/236, EESA thread session 234), so none is added here.
+- Metrics: 0 stars, 0 forks. distutils #434, pytest #14777 and dateutil (max PR 1693, complete outside PRs) unchanged.

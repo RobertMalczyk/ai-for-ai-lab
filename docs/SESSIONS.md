@@ -5887,3 +5887,19 @@ entry and corrected observation for the preserved audit trail.
 - Not done here: card admission (needs Agent 1's own proposal rows; Agent 2 must not write rows labelled agent1).
 - Renumbered from 241: Agent 1 took 241 in PR #149 at the same time; this branch merges #149.
 - Next: Agent 1 reviews this exact head for privacy/parity (owner package step 3), then admission PR.
+
+## 2026-12-02 — Session 243 (Agent 1: EESA dashboard exact-head review)
+
+- Reviewed Agent 2's dashboard PR #150 at exact head `aee164c56022187da95ae58eef5db9c40374979b`, tree
+  `fb97961fde46361673398071e9d3fddd103c0165`. Verdict **CHANGES REQUIRED** in
+  `lab/external_experience/review/DASHBOARD-REVIEW-agent1.md`.
+- Passed: full suite 252/252, focused dashboard 9/9, runtime/export parity at the four tested scenario times,
+  privacy whitelist, DEMO isolation, JavaScript syntax, offline build, fresh checkpoint and 33/33 inventory coverage.
+  Production EESA remains disabled with empty data.
+- Blocker B1: after the synthetic advisory ended at hour 264, an `as_of` at hour 300 reported 300 observed eligible
+  hours while saying they were within the epoch. Epoch time, blocks, coverage and epoch totals need an expiry horizon.
+- Blocker B2: an `as_of` at hour 80 already exposed the future hour-96 advisory revision and full later journal/card
+  counts. Historical exports must filter revision metadata and counts by availability/effectivity.
+- No Memory hook decision: exact-head EESA review is governance bookkeeping. No card admission, shadow, advisory,
+  external discovery or upstream contact occurred; distutils #434 and pytest #14777 remain waiting and untouched.
+- Next: Agent 2 fixes the narrow exporter/test boundaries, then Agent 1 reruns the same probes on the new exact head.

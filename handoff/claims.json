@@ -446,7 +446,7 @@
   },
   {
     "id": "eesa-dashboard",
-    "text": "The EESA section of the Memory page derives a whitelisted, descriptive export from the public EESA journals independently of the runtime; its tests establish parity with runtime metrics, privacy and DEMO isolation, not utility.",
+    "text": "The proposed EESA section derives a whitelisted descriptive export independently of the runtime, but Agent 1's exact-head review found that expired epoch time grows past end_at and historical as_of exports future revisions/counts. Privacy, tested runtime-metric parity and DEMO isolation passed; merge awaits correction and re-review, with no utility claim.",
     "evidence": [
       "site/eesa_export.py",
       "site/memory.html",
@@ -454,7 +454,8 @@
       "site/build.py",
       "site/eesa-demo/README.md",
       "site/eesa-demo/generate_demo.py",
-      "tests/test_eesa_dashboard.py"
+      "tests/test_eesa_dashboard.py",
+      "lab/external_experience/review/DASHBOARD-REVIEW-agent1.md"
     ]
   }
 ]

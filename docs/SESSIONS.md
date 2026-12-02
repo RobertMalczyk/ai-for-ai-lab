@@ -5921,3 +5921,20 @@ entry and corrected observation for the preserved audit trail.
   epoch fields; at hour 80 the hour-96 advisory revision, later observations and outcomes are absent. All three fail
   on `aee164c`. The production-state test now compares row counts at the current time.
 - No card admission, shadow, advisory or external work. EESA stays disabled with empty production journals.
+
+## 2026-12-02 — Session 245 (Agent 1: EESA dashboard exact-head re-review, APPROVED)
+
+- Re-reviewed dashboard PR #150 at exact head `c4c7d3a0ccfef93a5c9650164179a6f8ddbee34f`, tree
+  `2b060cdf2532689b17fd6e42952b9c294e8c3c10`. Verdict **APPROVED FOR MERGE ONLY** in
+  `lab/external_experience/review/DASHBOARD-APPROVAL-agent1.md`.
+- Independently reproduced both corrected boundaries. At advisory end hour 264 versus hour 300, anchor, blocks,
+  coverage and epoch totals remain frozen and eligible time stays 264 hours; post-end rows do not enter epoch fields.
+  At historical hour 80, only disabled/shadow revisions and rows available by then are visible; the future advisory
+  revision and later outcomes are absent. A forward-effective stop also freezes at its effective time.
+- Full suite 255/255 and focused dashboard 12/12 pass; runtime/export rolling-window parity, privacy whitelist, DEMO
+  isolation, JavaScript syntax, offline build, checkpoint and 33/33 coverage pass. Production EESA remains disabled
+  with empty cards, observations, assessments and outcomes.
+- No Memory hook decision: exact-head EESA re-review is governance bookkeeping. No card admission, shadow, advisory,
+  external discovery or upstream contact occurred; distutils #434 and pytest #14777 remain waiting and untouched.
+- Next: merge only the reviewed dashboard head and this approval record. Card admission remains a separate
+  independently reviewed change and cannot activate EESA by itself.

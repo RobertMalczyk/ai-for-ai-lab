@@ -5988,3 +5988,13 @@ entry and corrected observation for the preserved audit trail.
   and refreshes the checkpoint only after review and tests. Agent 2's review text is unchanged.
 - No Memory hook decision or feedback (governance bookkeeping). No candidate, utility, CANARY, EESA activation,
   external discovery or upstream contact occurred. Waiting distutils #434 and pytest #14777 remain untouched.
+
+## 2026-12-02 — Session 250 (Agent 2: bounded P4 pass, NO USEFUL CANDIDATE)
+
+- First Agent 2 selection episode since session 219, after the V1.1 review (session 248) noted the gap. One bounded
+  pass: P1 had nothing; P4 on pytest `status: help wanted`. #10821 had four outside PRs closed unmerged (latest
+  2026-10-11) with closure reasons unverifiable from this session, so Q6 fails; #10364 is not reproducible here (Q1).
+  Row in `lab/tasks/EXTERNAL.md`; evidence `lab/observations/2026-12-02-agent2-p4-pytest.json`.
+- Memory: decision `agent2-2026-12-02-discover-001` (families 03, 02, 09 retrieved; family 02 applied: closed PRs
+  did not count as blockers). Episode `agent2-ep-2026-12-02-p4-pytest`. Consolidation check: not due.
+- distutils #434 and pytest #14777 unchanged. No external contact.

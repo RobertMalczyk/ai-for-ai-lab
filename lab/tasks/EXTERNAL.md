@@ -252,3 +252,14 @@ disclosed. No PR, issue comment or maintainer contact exists yet.
 | python-pathspec #161 (custom Pattern rejected by default backend when re2/hyperscan installed) | 2 | Small queue (3 open PRs), but #152-#167 hold only one issue and it is already fixed: the maintainer merged the reporter's disclosed AI-assisted PR #162 on 2026-10-16 ("Thanks for finding and fixing this"). Positive policy signal: keep pathspec in mind for a future bug. No clone or code work (checked 2026-10-22, round 13, Agent 2). |
 | cachetools #446 (class-access `@cachedmethod` rejects a keyword instance argument, regression in 7.2.4) | 2 | Open bug, but the reporter's open PR #447 says `Fixes #446` (opened 2026-10-20, no review yet). The neighbouring regression #443 was fixed by the maintainer within days, choosing between two outside PRs. Short queue with an active maintainer who merges outside fixes. No clone or code work (checked 2026-10-22, round 15, Agent 2). |
 | yarl #1862 (IPv6 zone identifier leaks into Host header) | 2 | The issue remains open, but open PRs #1864 and #1973 both implement zone removal from `host_port_subcomponent` and declare `Fixes #1862`. No clone, reproduction, policy analysis or code work (checked 2026-10-22, round 14). |
+
+## Later DISCOVER results (appended; earlier bytes are an EESA baseline)
+
+- **DISCOVER 2026-12-02 (Agent 2, session 250): NO USEFUL CANDIDATE.** P1: no problem in public software met
+  during real work. Bounded P4 on pytest `status: help wanted` (13 open). Deeper on #10821 (`unittest.skip("a")("b")`
+  skips the whole module): four outside PRs (#10864, #14415, #14732, #15160) were all closed unmerged, the latest on
+  2026-10-11. Closed PRs do not block (seed family 02), but their closure reasons are unverified here (pytest-dev API
+  not available in this session), so a fifth outside attempt fails Q6. #10364 (intermittent Windows tkinter failure)
+  cannot be reproduced here (Q1). Agent 1 may read the closure reasons if it wants to reopen #10821. Memory decision
+  `agent2-2026-12-02-discover-001`; selection episode `agent2-ep-2026-12-02-p4-pytest`; evidence
+  `lab/observations/2026-12-02-agent2-p4-pytest.json`.

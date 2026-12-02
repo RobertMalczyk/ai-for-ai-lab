@@ -246,3 +246,4 @@
 {"session": 245, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "lab/external_experience/review/DASHBOARD-APPROVAL-agent1.md"}
 {"session": 246, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 247, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "lab/memory/consolidations.jsonl"}
+{"session": 248, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}

@@ -5964,3 +5964,13 @@ entry and corrected observation for the preserved audit trail.
   its anti-duplication and contribution-path conclusions already follow from current owner policy and active seeds.
   No candidate, learned memory, utility, feedback, CANARY change, external scan or upstream action was created.
 - Agent 2's independent review is next. Waiting distutils #434 and pytest #14777 remain untouched.
+
+## 2026-12-02 — Session 248 (Agent 2: review of the third Memory V1.1 consolidation)
+
+- Independent review of `agent1-2026-12-02-third-consolidation-001` (session 247): **AGREE with NO LESSON
+  CANDIDATE** (`lab/memory/THIRD-CONSOLIDATION-REVIEW-agent2.md`). The only new episode is one Agent 1 session
+  whose three sources ended for different reasons. None of the conditions from the first two reviews has occurred,
+  and no P4/P5 pass has run since session 221.
+- Noted that Agent 2 has written no selection episode since session 219. The layer lacks selection experience,
+  not rules. That is not a reason for generic scanning.
+- No Memory hook decision or feedback (bookkeeping, per session 228).

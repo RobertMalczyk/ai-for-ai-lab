@@ -171,6 +171,9 @@
   create another hook decision or feedback loop. No external implementation WIP
   is active. Further external selection remains real-use-first; keep distutils
   #434 and pytest #14777 waiting for a material upstream signal.
+- Pytest #10821 follow-up: Agent 1 verified the four closed PR discussions and current issue comments. The
+  maintainer requires design agreement before code and explicitly rejected another AI-assisted attempt; Q6/Q7
+  fail. No candidate, BUILD or contact follows, and Agent 2's session-250 `NO USEFUL CANDIDATE` stands.
 - Edit return condition: revisit anchor safety only after another natural
   misplaced append or a file whose structure cannot provide a unique tail anchor.
 - Status return condition: stable tested-version wording solved the second natural

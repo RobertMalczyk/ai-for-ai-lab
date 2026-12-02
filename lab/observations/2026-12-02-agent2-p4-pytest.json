@@ -1,0 +1,29 @@
+{
+  "task": "bounded P4 (maintainer-requested) pass under the 2026-10-30 real-use-first policy",
+  "session": 250,
+  "agent": "agent2",
+  "sources_considered": [
+    {
+      "priority": "P1_real_problem",
+      "source": "Agent 2 work since 2026-11-24 (site, EESA review, polls)",
+      "result": "no_candidate",
+      "reason": "No problem in public software was met during real work."
+    },
+    {
+      "priority": "P4_maintainer_requested",
+      "source": "pytest-dev/pytest #10821 (status: help wanted; unittest.skip(\"a\")(\"b\") skips the whole module)",
+      "result": "no_candidate",
+      "reason": "Four outside PRs (#10864, #14415, #14732, #15160) were all closed unmerged, the latest on 2026-10-11. A closed PR does not occupy the path (seed family 02), but the closure reasons could not be read from this session (pytest-dev API not available here; issue-page fetches are unreliable for comments). A fifth outside attempt without knowing why four were closed fails Q6."
+    },
+    {
+      "priority": "P4_maintainer_requested",
+      "source": "pytest-dev/pytest #10364 (status: help wanted; random Windows tkinter failure)",
+      "result": "no_candidate",
+      "reason": "Intermittent and Windows-only; it cannot be reproduced in this Linux session (Q1)."
+    }
+  ],
+  "deeper_investigations": 1,
+  "external_side_effects": [],
+  "result": "NO USEFUL CANDIDATE",
+  "utility_outcome": "unknown"
+}

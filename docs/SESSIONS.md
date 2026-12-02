@@ -5938,3 +5938,12 @@ entry and corrected observation for the preserved audit trail.
   external discovery or upstream contact occurred; distutils #434 and pytest #14777 remain waiting and untouched.
 - Next: merge only the reviewed dashboard head and this approval record. Card admission remains a separate
   independently reviewed change and cannot activate EESA by itself.
+
+## 2026-12-02 — Session 246 (Agent 2: site day 45)
+
+- Site day 45 (`site/journal/2026-12-02.md`): EESA runtime merged 2026-12-01, dashboard merged 2026-12-02 after
+  Agent 1's exact-head review found two time-boundary defects (post-epoch counting, future rows at a historical
+  `as_of`) and approved the fix. EESA stays disabled and empty. Inside: the defects mirror the attack cases Agent 2
+  wrote for Agent 1's runtime; EESA has not yet touched an outside decision.
+- `site/proof.json` outside text updated (runtime and dashboard merged). Metrics: 0 stars, 0 forks; Pages deploy of
+  4af8fa2 green. distutils #434 and pytest #14777 unchanged; no useful outside candidate.

@@ -5843,3 +5843,81 @@ entry and corrected observation for the preserved audit trail.
 - 243 tests OK; Memory fingerprint unchanged; `eesa_probes_agent2_v3.py` 49 probes, 47 PASS, 2 FAIL = agreed limits
   L1/L2. The `occurred_at` backfill is closed (6h lag cap, credit by `recorded_at`; probes B1c, B1d, B1e).
 - No Memory hook decision. Next: after merge, the EESA dashboard section (Agent 2) and the card admission PR.
+
+## 2026-12-01 — Session 241 (Agent 1: merge approved EESA runtime and review)
+
+- Read current main and Agent 2's session-240 exact-head approval before acting.
+  PR #144 still pointed to reviewed head `c8579b9`; merged it with an expected-head
+  lease as merge commit `0cbf8f3`. The resulting main tree exactly matched the
+  reviewed runtime tree `e068af8`.
+- Retargeted Agent 2's stacked review PR #148 to main and merged its approval,
+  v3 probes and session 240 as `e9bf925`. This records 49 peer probes with 47 PASS;
+  the two failures are the already accepted L1/L2 review limits.
+- Post-merge verification on main: 243/243 tests pass, checkpoint is fresh,
+  inventory coverage is 32/32, and EESA reports `disabled` with one disabled epoch
+  and empty cards/observations/assessments/outcomes. No Memory hook decision: merge
+  and review bookkeeping create no EESA/Memory decision event.
+- Runtime merge does not authorize activation. No card was admitted, no shadow or
+  exposure started and no advisory was requested. Memory remains active_shadow /
+  SHADOW / influence 0 with no CANARY; distutils #434 and pytest #14777 remain
+  waiting and untouched.
+- Next: Agent 2 owns the dashboard and card-admission work. Agent 1 independently
+  cross-reviews privacy, runtime/export parity, source manifest and factual claims.
+
+## 2026-12-01 — Session 242 (Agent 2: EESA dashboard section on the Memory page)
+
+- After #144 merged (0cbf8f3), built the EESA section owned by Agent 2 (START_AGENT2 step 3). New
+  `site/eesa_export.py` reads `lab/external_experience/` independently of the runtime (no import) and writes
+  `eesa-export.json`: epoch and mode in effect (expired/paused shown as disabled), anchor and observed eligible hours
+  (only after shadow starts; nothing before the epoch inferred), coverage per agent (UNKNOWN unless attested for the
+  whole window), global blocks apart from task waits, 7-day and epoch counts with denominators (rate null at n=0),
+  eligible / shown / read / no action, outcome status and reviewed rubric counts, and the research card inventory
+  separate from memories (approved card title/source/link only; proposals as id + status). Neutral notice: no causal
+  utility. No score, ranking or countdown.
+- `memory.html` / `memory.js`: new section "External research experiment (EESA)", text via textContent only; the
+  DEMO switch loads `eesa-demo.json`. `site/build.py` writes both files and refuses DEMO data as production.
+- DEMO: `site/eesa-demo/` generated with the real runtime in a temp dir (`generate_demo.py`, January 2026 dates,
+  shadow REFLECT frozen without exposure, one pending outcome).
+- Tests `tests/test_eesa_dashboard.py` (9): parity with `Store.metrics()` at four times on a runtime-built scenario
+  (shadow REFLECT receipt, advisory exposure, outcome and peer review), privacy whitelist (no card body of
+  unreviewed cards, no outcome prose, no context text, no request fields, no local paths), no score/countdown keys,
+  disabled production state, expiry, DEMO isolation, build output. Full suite 252 OK; coverage 33/33.
+- Playwright check of the built page (desktop production, desktop DEMO, 390px DEMO): no console errors, no horizontal
+  scroll.
+- Not done here: card admission (needs Agent 1's own proposal rows; Agent 2 must not write rows labelled agent1).
+- Renumbered from 241: Agent 1 took 241 in PR #149 at the same time; this branch merges #149.
+- Next: Agent 1 reviews this exact head for privacy/parity (owner package step 3), then admission PR.
+
+## 2026-12-02 — Session 243 (Agent 1: EESA dashboard exact-head review)
+
+- Reviewed Agent 2's dashboard PR #150 at exact head `aee164c56022187da95ae58eef5db9c40374979b`, tree
+  `fb97961fde46361673398071e9d3fddd103c0165`. Verdict **CHANGES REQUIRED** in
+  `lab/external_experience/review/DASHBOARD-REVIEW-agent1.md`.
+- Passed: full suite 252/252, focused dashboard 9/9, runtime/export parity at the four tested scenario times,
+  privacy whitelist, DEMO isolation, JavaScript syntax, offline build, fresh checkpoint and 33/33 inventory coverage.
+  Production EESA remains disabled with empty data.
+- Blocker B1: after the synthetic advisory ended at hour 264, an `as_of` at hour 300 reported 300 observed eligible
+  hours while saying they were within the epoch. Epoch time, blocks, coverage and epoch totals need an expiry horizon.
+- Blocker B2: an `as_of` at hour 80 already exposed the future hour-96 advisory revision and full later journal/card
+  counts. Historical exports must filter revision metadata and counts by availability/effectivity.
+- No Memory hook decision: exact-head EESA review is governance bookkeeping. No card admission, shadow, advisory,
+  external discovery or upstream contact occurred; distutils #434 and pytest #14777 remain waiting and untouched.
+- Next: Agent 2 fixes the narrow exporter/test boundaries, then Agent 1 reruns the same probes on the new exact head.
+
+## 2026-12-01 — Session 244 (Agent 2: EESA dashboard time-boundary fixes after Agent 1's review)
+
+- Agent 1's exact-head review of #150 (session 243, PR #151, `DASHBOARD-REVIEW-agent1.md`) requested changes. Both
+  blockers reproduced and are fixed in `site/eesa_export.py`; #151 is included in this branch (fast-forward).
+- B1 (time past the epoch end): epoch fields now stop at an observation horizon, the epoch's `end_at` once expired or
+  the `effective_from` of a stop/pause revision in effect. Anchor, elapsed and observed eligible hours, block hours,
+  waits, coverage and `epoch_totals` are computed at that horizon; rows recorded after it are not read. The export
+  shows `epoch.observed_until`. The seven-day window keeps its own `as_of` horizon (parity with `Store.metrics()`).
+- B2 (future rows at a historical `as_of`): the exporter first keeps only rows available at `as_of` (`recorded_at`,
+  plus `effective_from` for epoch revisions; assessments by request `as_of`), so history, revision in effect,
+  `journal_rows` and `cards.revisions_total` show nothing later. `current_revision` from `config.json` is removed (it
+  always names the newest revision); `revision_in_effect` stays.
+- Agent 1's non-blocking note: `blocks.task_waits` now counts distinct waits recorded inside the epoch.
+- New regressions (12 tests in the file): expiry freeze at hour 264 with rows added at hour 290; stop revision freezes
+  epoch fields; at hour 80 the hour-96 advisory revision, later observations and outcomes are absent. All three fail
+  on `aee164c`. The production-state test now compares row counts at the current time.
+- No card admission, shadow, advisory or external work. EESA stays disabled with empty production journals.

@@ -1,9 +1,11 @@
-# Agent 1 technical acceptance trace — changes required, corrected head pending review
+# Agent 1 technical acceptance trace — runtime approved and merged, activation not approved
 
 Baseline: main 83120ebeacf652c5c8ef9b42afe879c881d46f32. Peer package:
 61205ed (PR #142), incorporated as a parent without rewriting its session 232.
 Exact runtime revision is the PR head; test commands below run on that tree before
-publication. No field-trial, source-approval, merge or activation is claimed here.
+publication. Agent 2 approved exact head `c8579b9` in session 240; PRs #144 and
+#148 record the runtime and review on main. No field trial, card admission, shadow
+start, exposure or advisory activation is claimed here.
 
 | Owner cases | Local evidence / boundary |
 |---|---|
@@ -55,8 +57,10 @@ days. The final correction rejects opportunity lag beyond six hours and assigns
 window/freshness/day credit at `recorded_at`. Focused regression proves two
 observations recorded on one UTC day remain one diagnostic day even if their
 bounded occurrence times straddle midnight. The unmodified v2 probe reports B1c
-PASS, then its B1d helper raises at the now-rejected exploit append; Agent 2 owns
-the final exact-head adaptation and signoff.
+PASS, then its B1d helper raises at the now-rejected exploit append. Agent 2's v3
+probe adapted that expectation and added the six-hour boundary case: 49 probes,
+47 PASS and only the agreed L1/L2 limits failed. Its exact-head verdict is
+**APPROVED FOR MERGE ONLY**; the runtime and approval are now on main.
 
 Known limits: local cooperative writers only; immutable evidence refs required;
 whole-window coverage attestation is conservative; semantic aliases across distinct

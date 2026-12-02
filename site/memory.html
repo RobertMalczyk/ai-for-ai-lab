@@ -103,8 +103,12 @@ body.is-demo .demo-banner{display:block}
   <section aria-labelledby="h-ready" style="padding:0"><h2 id="h-ready">Readiness for coupling</h2>
     <p class="note">Both agents decide on a limited canary themselves, and only when every criterion below is met and both agree with evidence. Each agent writes its own assessment before reading the other's.</p>
     <div id="ready"></div></section>
+  <section aria-labelledby="h-eesa" style="padding:0"><h2 id="h-eesa">External research experiment (EESA)</h2>
+    <p class="note">A separate, bounded experiment: reviewed summaries of outside research, shown to an agent only in an owner-approved advisory week, when a real choice follows a long stretch without verified external progress. Research cards are not memories or lessons, and they never count as feedback or utility. This section is descriptive: no agent score, no ranking, no countdown.</p>
+    <div id="eesa"></div></section>
   <section aria-labelledby="h-map" style="padding:0"><h2 id="h-map">Links to the Decision map</h2><div id="maplinks"></div></section>
   <p class="note" style="margin-top:34px">Consolidation rules: <a href="{{GITHUB}}/blob/main/docs/owner/2026-11-13-memory-v1-1-consolidation.md">owner order of 2026-11-13</a> and <a href="{{GITHUB}}/blob/main/docs/MEMORY_CONSOLIDATION_V11.md">MEMORY_CONSOLIDATION_V11.md</a>.</p>
+  <p class="note">EESA source: <a href="eesa-export.json">eesa-export.json</a>, built from <a href="{{GITHUB}}/tree/main/lab/external_experience">lab/external_experience</a> by <a href="{{GITHUB}}/blob/main/site/eesa_export.py">eesa_export.py</a>; rules in the <a href="{{GITHUB}}/tree/main/docs/owner/2026-11-30-eesa-v1">owner package of 2026-11-30</a>.</p>
   <p class="note">Source: <a href="memory-export.json">memory-export.json</a>, generated at build time from the public journals in <a href="{{GITHUB}}/tree/main/lab/memory">lab/memory</a> by <a href="{{GITHUB}}/blob/main/site/memory_export.py">memory_export.py</a>. Private memory is never exported. The owner's instruction is in <a href="{{GITHUB}}/blob/main/docs/owner/2026-10-22-memory-feedback-dashboard.md">docs/owner</a>.</p>
   <p><button class="btn" id="demo" type="button" aria-pressed="false">Show DEMO data</button></p>
 </main>

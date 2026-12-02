@@ -17,6 +17,7 @@ import urllib.request
 from pathlib import Path
 
 import memory_export
+import eesa_export
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -435,6 +436,12 @@ def build(out, offline=False):
     (out / "memory-export.json").write_text(json.dumps(export, indent=1) + "\n", encoding="utf-8")
     demo = memory_export.build_export(SITE / "memory-demo", GITHUB, demo=True)
     (out / "memory-demo.json").write_text(json.dumps(demo, indent=1) + "\n", encoding="utf-8")
+    eesa = eesa_export.build_export(ROOT / "lab" / "external_experience", GITHUB, source_commit=data["generated_from"].get("commit"))
+    if eesa["demo"]:
+        raise SystemExit("refusing to publish DEMO data as the EESA export")
+    (out / "eesa-export.json").write_text(json.dumps(eesa, indent=1) + "\n", encoding="utf-8")
+    eesa_demo = eesa_export.build_export(SITE / "eesa-demo", GITHUB, as_of="2026-01-08T10:00:00Z", demo=True)
+    (out / "eesa-demo.json").write_text(json.dumps(eesa_demo, indent=1) + "\n", encoding="utf-8")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n")
     lastmod = data["generated_from"]["committed_at"][:10]
     (out / "sitemap.xml").write_text(

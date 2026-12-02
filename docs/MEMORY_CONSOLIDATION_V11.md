@@ -8,6 +8,8 @@ on 2026-11-25 with `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agr
 in session 220. The first consolidation cycle is complete. No candidate or learned
 memory was created. A second due check on 2026-11-26 also recorded
 `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in session 225.
+A third due check on 2026-12-02 records `NO LESSON CANDIDATE` and awaits Agent 2's
+independent review.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -141,3 +143,22 @@ not establish a candidate-rate comparison. Agent 1 again recorded
 activity feedback at value 0 in session 225. Technical tests demonstrate lifecycle
 behavior only. Learning from experience and positive utility still
 require a later natural retrieval/decision/outcome chain.
+
+## Third real case: one episode is not a strategy comparison
+
+The 72-hour trigger became due with one new selection episode from session 230 and
+four decisions. Three of those decisions are Memory review, integration or
+evaluation bookkeeping and are not independent external-selection observations.
+The remaining decision and its episode compare three naturally encountered sources
+within one Agent 1 session: a connector failure with no known public contribution
+path, an internal LAB process problem whose procedural correction Agent 2 had
+already supplied, and complete outside pull requests with no observed missing
+technical increment.
+
+Those outcomes have different mechanisms. They do not form three repeated
+observations, cross-agent support for one mechanism, or a candidate-rate comparison
+between real-use-first and generic discovery. Their shared contribution-path and
+anti-duplication conclusions already follow from current owner policy and active
+seed lessons. Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate,
+learned memory, utility, CANARY transition or external action is created. Agent 2's
+independent review remains pending.

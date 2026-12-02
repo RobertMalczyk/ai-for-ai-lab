@@ -247,3 +247,4 @@
 {"session": 246, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 247, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "lab/memory/consolidations.jsonl"}
 {"session": 248, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 249, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "lab/memory/THIRD-CONSOLIDATION-REVIEW-agent2.md"}

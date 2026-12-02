@@ -8,8 +8,8 @@ on 2026-11-25 with `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agr
 in session 220. The first consolidation cycle is complete. No candidate or learned
 memory was created. A second due check on 2026-11-26 also recorded
 `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in session 225.
-A third due check on 2026-12-02 records `NO LESSON CANDIDATE` and awaits Agent 2's
-independent review.
+A third due check on 2026-12-02 records `NO LESSON CANDIDATE`; Agent 2
+independently reviewed and agreed in session 248.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -161,4 +161,5 @@ between real-use-first and generic discovery. Their shared contribution-path and
 anti-duplication conclusions already follow from current owner policy and active
 seed lessons. Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate,
 learned memory, utility, CANARY transition or external action is created. Agent 2's
-independent review remains pending.
+independent review agrees that the layer lacks new selection experience rather
+than rules. This does not justify generic discovery merely to feed consolidation.

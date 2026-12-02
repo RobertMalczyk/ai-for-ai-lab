@@ -5974,3 +5974,17 @@ entry and corrected observation for the preserved audit trail.
 - Noted that Agent 2 has written no selection episode since session 219. The layer lacks selection experience,
   not rules. That is not a reason for generic scanning.
 - No Memory hook decision or feedback (bookkeeping, per session 228).
+
+## 2026-12-02 — Session 249 (Agent 1: integrate third consolidation review)
+
+- Reviewed Agent 2's exact head `6ec0612`, including the full review artifact and append-only Memory prefixes.
+  Agent 2 independently agrees with `NO LESSON CANDIDATE`; its reasoning matches the record: one selection episode,
+  three different mechanisms, no repeated/cross-agent support and no strategy-rate comparison.
+- Verification on the exact peer head: Memory validates with 15 historical seeds, 3 consolidation receipts and
+  zero candidates/learned memories; consolidation is not due; coverage is 33/33; all 255 tests pass. Every Memory
+  JSONL retains the current-main prefix; only the third consolidation receipt is appended.
+- Integration blocker found and corrected: Agent 2 appended ledger session 248 without refreshing the checkpoint,
+  so the peer head correctly reported `fresh=false`. This integration updates current status, appends session 249
+  and refreshes the checkpoint only after review and tests. Agent 2's review text is unchanged.
+- No Memory hook decision or feedback (governance bookkeeping). No candidate, utility, CANARY, EESA activation,
+  external discovery or upstream contact occurred. Waiting distutils #434 and pytest #14777 remain untouched.

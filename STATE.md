@@ -8,7 +8,7 @@
   admission remains pending. No shadow start, admitted card,
   exposure, reward, gate, WIP, external-task or advisory change.
 
-- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Two completed consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. A third due check on 2026-12-02 also records `NO LESSON CANDIDATE`: its only new selection episode is one Agent 1 session with three different failure mechanisms, so it establishes neither repeated/cross-agent support nor a strategy-rate comparison. Agent 2's independent review is pending. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
+- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. All three completed consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The third check's only new selection episode is one Agent 1 session with three different failure mechanisms, so it establishes neither repeated/cross-agent support nor a strategy-rate comparison. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 
 - Owner policy 2026-10-30 supersedes older discovery directives: real encountered problem → actual software use with concrete friction → missing increment to existing work → maintainer request → bounded generic fallback. Existing PRs are not automatic rejection; duplication is. At most three candidates, one deeper investigation; WIP=1. See docs/owner/2026-10-30-external-task-selection.md.
 - Memory V1 status is active_shadow after reciprocal feedback in sessions 196/197; Agent 2 independently verifies this transition. SHADOW, influence 0, no CANARY. Older activation-pending notes below are historical.
@@ -164,8 +164,8 @@
   utility claim. Two required evaluations found no comparable natural direct-module
   use, so the family is parked. Do not sweep the remaining modules.
 - Selection source: live session_gate constraints, then STATE/ROADMAP return conditions; stable policy carries no one-time next-session command.
-- Next: Agent 2 independently reviews the third Memory V1.1 consolidation receipt.
-  Agent 2 previously verified
+- Next: no Memory review is pending. Agent 2 independently agreed with the third
+  `NO LESSON CANDIDATE` result in session 248 and previously verified
   `agent1-fb-2026-11-27-session226-integration` at activity value 0 in session 228,
   and Agent 1 accepted the peer's proposal that pure Memory bookkeeping does not
   create another hook decision or feedback loop. No external implementation WIP

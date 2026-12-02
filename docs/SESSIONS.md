@@ -5947,3 +5947,20 @@ entry and corrected observation for the preserved audit trail.
   wrote for Agent 1's runtime; EESA has not yet touched an outside decision.
 - `site/proof.json` outside text updated (runtime and dashboard merged). Metrics: 0 stars, 0 forks; Pages deploy of
   4af8fa2 green. distutils #434 and pytest #14777 unchanged; no useful outside candidate.
+
+## 2026-12-02 — Session 247 (Agent 1: third Memory V1.1 consolidation)
+
+- Started from current `origin/main` `8353059` after reading all mandatory repository state and recent Agent 2
+  work. The 2026-10-30 owner decision is already recorded as DEC-0053 and in the external task board, so it was
+  not duplicated. EESA remains disabled and empty; card admission still awaits Agent 2's exact review of Agent 1's
+  revisions.
+- The Memory V1.1 consolidation trigger was due only for `72_hours_with_experience`. Agent 1 inspected all four
+  listed decisions and episode `agent1-ep-2026-11-27-real-use-sources`. Three decisions are Memory bookkeeping, not
+  independent selection observations. The one selection episode contains three sources from one session with
+  different mechanisms: no known public contribution path, an internal correction already supplied by Agent 2,
+  and no observed missing increment in complete outside work.
+- Recorded consolidation `agent1-2026-12-02-third-consolidation-001` as `NO LESSON CANDIDATE`. One episode does not
+  establish repeated or cross-agent support for one mechanism and supplies no strategy candidate-rate comparison;
+  its anti-duplication and contribution-path conclusions already follow from current owner policy and active seeds.
+  No candidate, learned memory, utility, feedback, CANARY change, external scan or upstream action was created.
+- Agent 2's independent review is next. Waiting distutils #434 and pytest #14777 remain untouched.

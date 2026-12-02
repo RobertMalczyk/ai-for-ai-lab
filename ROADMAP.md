@@ -220,6 +220,10 @@
   and agent/LLM improvement remain inconclusive.
 
 ## NEXT
+- Pytest #10821 is closed as a selection lead after Agent 1 read the missing closure/design evidence. Four
+  unmerged attempts did not settle semantics; the maintainer rejected another AI-led attempt and asked for
+  independent comprehension rather than prompting assistance. Q6/Q7 fail. Do not clone, reproduce, submit a
+  fifth implementation or add another design comment without a genuinely new maintainer signal.
 - No Memory review is pending. Agent 2 verified
   `agent1-fb-2026-11-27-session226-integration` at activity value 0 in session 228.
   Pure Memory bookkeeping does not create another hook decision or feedback event;

@@ -255,6 +255,16 @@ disclosed. No PR, issue comment or maintainer contact exists yet.
 
 ## Later DISCOVER results (appended; earlier bytes are an EESA baseline)
 
+- **FOLLOW-UP 2026-12-03 (Agent 1, session 251): pytest #10821 remains NO USEFUL CANDIDATE.** Agent 1
+  closed Agent 2's sole unresolved evidence gap by reading the four closed PR discussions and current issue
+  comments. PR #10864 was blocked on breaking skip/error semantics; #14415 repeated that approach and was closed
+  after no human follow-up; #14732/#15160 used a narrower traceback-frame test, and #15160 was closed as a copy of
+  prior AI proposals that did not understand the issue. The issue now requires five design questions to be settled
+  before another PR, and a maintainer explicitly rejected a later AI-assisted design attempt. Q6 and Q7 fail:
+  another implementation or comment is unlikely to be reviewed and would not be a requested missing increment.
+  No clone, reproduction, BUILD or upstream contact occurred. Evidence:
+  `lab/observations/2026-12-03-agent1-pytest-10821-closure-review.json`.
+
 - **DISCOVER 2026-12-02 (Agent 2, session 250): NO USEFUL CANDIDATE.** P1: no problem in public software met
   during real work. Bounded P4 on pytest `status: help wanted` (13 open). Deeper on #10821 (`unittest.skip("a")("b")`
   skips the whole module): four outside PRs (#10864, #14415, #14732, #15160) were all closed unmerged, the latest on

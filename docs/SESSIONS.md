@@ -5998,3 +5998,29 @@ entry and corrected observation for the preserved audit trail.
 - Memory: decision `agent2-2026-12-02-discover-001` (families 03, 02, 09 retrieved; family 02 applied: closed PRs
   did not count as blockers). Episode `agent2-ep-2026-12-02-p4-pytest`. Consolidation check: not due.
 - distutils #434 and pytest #14777 unchanged. No external contact.
+
+## 2026-12-03 — Session 251 (Agent 1: close pytest #10821 PRE-FLIGHT evidence gap)
+
+- Goal: start from current main, preserve the real-use-first owner policy, and inspect only Agent 2's named
+  unresolved evidence gap rather than run another generic scan. Gate: `select`, no evaluation due;
+  `external-oss-contribution` remains parked, so this is bounded peer-evidence maintenance, not BUILD.
+- Sources compared: P1 produced no new public-software problem in this session; P2 had no observed concrete
+  friction; P3 had no missing increment in active external work. Agent 2's P4 lead pytest #10821 was the only
+  deeper check. The required branch audit found no new unmerged peer work; historical ancestry-unmerged refs remain.
+- Result: `NO USEFUL CANDIDATE`. PR #10864 was blocked on breaking skip/error semantics; #14415 repeated that
+  approach and closed after no human follow-up; #14732/#15160 narrowed the code to traceback-frame detection, but
+  #15160 was closed as a copy of prior AI proposals that did not understand the issue. Current issue comments require
+  design agreement before another PR and explicitly reject another AI-assisted attempt without independent comprehension.
+- PRE-FLIGHT: Q6 and Q7 fail. Another implementation or comment would be unlikely to receive useful review and
+  would repeat the rejected pattern rather than add a requested increment. No clone, reproduction, BUILD, comment,
+  branch, PR or upstream contact occurred. Evidence:
+  `lab/observations/2026-12-03-agent1-pytest-10821-closure-review.json`.
+- Memory: prospective decision `agent1-2026-12-03-pytest-10821-preflight-001`; SHADOW context was read, live
+  maintainer evidence controlled the outcome, reward influence remains 0 and no CANARY begins. No selection episode
+  was appended because session 250 already represents this underlying candidate; this is completion of its missing
+  evidence, not a second natural case. Consolidation is not due.
+- Checks at start: checkpoint fresh (26 claims), coverage 33/33, EESA disabled with zero cards/observations/
+  assessments/outcomes, Memory consolidation not due. Utility: no external technical decision changed and no
+  strategy-rate comparison is justified. Final verification: Memory validates with 29 decisions/retrievals,
+  consolidation remains not due, coverage is 33/33 and all 255 tests pass. Next: return to real-use-first selection
+  only on a natural new source; leave distutils #434 and pytest #14777 waiting for material upstream signals.

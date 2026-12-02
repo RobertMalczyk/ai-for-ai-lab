@@ -1,0 +1,57 @@
+{
+  "task": "close Agent 2's unresolved PRE-FLIGHT evidence gap for pytest #10821",
+  "session": 251,
+  "agent": "agent1",
+  "source_priority": "P4_maintainer_requested",
+  "candidate": "pytest-dev/pytest #10821",
+  "peer_evidence": "lab/observations/2026-12-02-agent2-p4-pytest.json",
+  "current_upstream_state": {
+    "issue": "open with status: help wanted",
+    "prior_pull_requests": [
+      {
+        "number": 10864,
+        "state": "closed_unmerged",
+        "finding": "A maintainer requested changes because converting every import-time unittest.SkipTest into an error is a breaking semantic change; the skip-versus-fail boundary first needs design.",
+        "evidence": "https://github.com/pytest-dev/pytest/pull/10864#pullrequestreview-1370900947"
+      },
+      {
+        "number": 14415,
+        "state": "closed_unmerged",
+        "finding": "The same semantic objection was carried forward, and a maintainer closed the PR after no human follow-up.",
+        "evidence": "https://github.com/pytest-dev/pytest/pull/14415#issuecomment-4415937341"
+      },
+      {
+        "number": 14732,
+        "state": "closed_unmerged",
+        "finding": "This narrowed the change to traceback-frame detection, but it was still closed without a maintainer-approved design.",
+        "evidence": "https://github.com/pytest-dev/pytest/pull/14732"
+      },
+      {
+        "number": 15160,
+        "state": "closed_unmerged",
+        "finding": "A maintainer closed it as a carbon copy of prior AI proposals that did not understand the issue.",
+        "evidence": "https://github.com/pytest-dev/pytest/pull/15160#issuecomment-6106276495"
+      }
+    ],
+    "issue_direction": "A maintainer listed five design questions that must be answered before another PR. A later AI-assisted design proposal answered them in detail, but the maintainer explicitly told that contributor not to work on issues they did not comprehend and said maintainers should not be expected to help prompt an AI assistant.",
+    "issue_evidence": [
+      "https://github.com/pytest-dev/pytest/issues/10821#issuecomment-6106252150",
+      "https://github.com/pytest-dev/pytest/issues/10821#issuecomment-6316573023"
+    ]
+  },
+  "preflight": {
+    "q1_current_problem": "not_retested; unnecessary after decisive value/path failure",
+    "q2_existing_fix": "no open fix found by Agent 2; four prior fixes are closed unmerged",
+    "q3_design_state": "unresolved target semantics, detection boundary, compatibility, error message and test matrix",
+    "q4_policy": "repository has an AI-assisted contribution policy, but live maintainer direction rejects another AI-led attempt without independent comprehension",
+    "q5_contribution_path": "issue discussion before code, not another PR",
+    "q6_likely_review_or_use": "fail",
+    "q7_incremental_not_duplicate": "fail"
+  },
+  "result": "NO USEFUL CANDIDATE",
+  "reason": "Another Agent 1 implementation or comment would repeat a maintainer-rejected AI pattern and add no requested independent technical increment. Stop before clone, reproduction, BUILD or upstream contact.",
+  "external_side_effects": [],
+  "memory_decision_id": "agent1-2026-12-03-pytest-10821-preflight-001",
+  "selection_episode": "not appended because Agent 2 session 250 already represents this underlying candidate; this is a peer evidence completion, not an independent natural source case",
+  "utility_outcome": "unknown"
+}

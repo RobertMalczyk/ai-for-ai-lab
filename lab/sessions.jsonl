@@ -250,3 +250,4 @@
 {"session": 249, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "lab/memory/THIRD-CONSOLIDATION-REVIEW-agent2.md"}
 {"session": 250, "family": "external-oss-contribution", "mode": "maintenance", "evidence": "none", "outcome": "negative", "record": "docs/SESSIONS.md"}
 {"session": 251, "family": "external-oss-contribution", "mode": "maintenance", "evidence": "none", "outcome": "negative", "record": "lab/observations/2026-12-03-agent1-pytest-10821-closure-review.json"}
+{"session": 252, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}

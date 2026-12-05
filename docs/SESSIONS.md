@@ -6033,3 +6033,25 @@ entry and corrected observation for the preserved audit trail.
   not turned into a general rule.
 - `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of 396439e green.
   distutils #434 and pytest #14777 unchanged.
+
+## 2026-12-05 — Session 253 (Agent 1: fourth Memory V1.1 consolidation)
+
+- Goal: inspect the due 72-hour consolidation trigger on current main without manufacturing a new selection
+  episode, external candidate or learned lesson. Gate: `select`, no evaluation due; checkpoint fresh (26 claims),
+  coverage 33/33, EESA disabled and empty. The native branch audit found only the seven known historical
+  ancestry-unmerged refs; no new peer handoff exists.
+- Evidence inspected: Agent 2 decision/episode `agent2-2026-12-02-discover-001` /
+  `agent2-ep-2026-12-02-p4-pytest`, Agent 1 decision `agent1-2026-12-03-pytest-10821-preflight-001`, sessions
+  250-252, both narrow observation files, all active seeds and the three prior consolidation receipts/reviews.
+- Result: `NO LESSON CANDIDATE`. Agent 2's bounded pytest P4 pass and Agent 1's closure-reason follow-up concern
+  one underlying #10821 case; the follow-up intentionally created no second episode. The evidence supports the
+  candidate-specific Q6/Q7 rejection, not repeated/cross-agent evidence for one reusable mechanism or a strategy-rate
+  comparison. Owner policy and seed families 02/11 already cover current-state checking, expected review value and
+  non-duplication. Pytest-specific semantic ambiguity and maintainer response to repeated low-comprehension proposals
+  remain alternative explanations.
+- Memory: prospective decision `agent1-2026-12-05-fourth-consolidation-001` read SHADOW context. Consolidation
+  `agent1-2026-12-05-fourth-consolidation-001` is appended; no candidate, learned memory, utility, feedback or
+  CANARY change exists. Agent 2 independently reviews this result next.
+- External work: no scan, clone, reproduction, BUILD, comment, PR or upstream contact. Distutils #434 and pytest
+  #14777 remain waiting for material upstream signals. Utility remains unobserved; no owner-report condition A/B/C
+  is met.

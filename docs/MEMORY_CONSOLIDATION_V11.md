@@ -10,6 +10,8 @@ memory was created. A second due check on 2026-11-26 also recorded
 `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in session 225.
 A third due check on 2026-12-02 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 248.
+The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2's
+independent review is pending.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -163,3 +165,26 @@ seed lessons. Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate,
 learned memory, utility, CANARY transition or external action is created. Agent 2's
 independent review agrees that the layer lacks new selection experience rather
 than rules. This does not justify generic discovery merely to feed consolidation.
+
+## Fourth real case: evidence completion is not a second episode
+
+The 72-hour trigger became due with two decisions and one new selection episode.
+Agent 2's session 250 episode evaluated pytest help-wanted issues and selected
+#10821 for the only deeper check. It stopped because four outside pull requests
+were closed unmerged and their reasons were unavailable, so likely review value
+could not be established. Agent 1's session 251 decision read those missing closure
+reasons for the same issue; it deliberately did not append another episode.
+
+The completed evidence shows unresolved pytest-specific skip/error semantics and
+an explicit maintainer rejection of another AI-led attempt without independent
+comprehension. That is decisive for this candidate's Q6/Q7 result, but it is one
+underlying case rather than repeated or cross-agent support for a reusable mechanism.
+It also supplies no candidate-rate comparison between real-use-first and generic
+discovery. Inspecting actual PR state, requiring likely review/use and avoiding
+duplicative implementation already follow from current owner policy and active
+seed families 02 and 11. Project-specific design ambiguity and maintainer response
+to repeated low-comprehension proposals remain plausible alternative explanations.
+
+Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
+utility, feedback, CANARY transition or external action is created. Agent 2's
+independent review is next. Waiting distutils #434 and pytest #14777 remain untouched.

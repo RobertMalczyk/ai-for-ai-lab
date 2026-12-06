@@ -8,7 +8,7 @@
   admission remains pending. No shadow start, admitted card,
   exposure, reward, gate, WIP, external-task or advisory change.
 
-- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Three consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. Agent 1's fourth due check also records `NO LESSON CANDIDATE`: Agent 2's pytest episode and Agent 1's evidence completion are one underlying case, not independent observations; Agent 2 review is next. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
+- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Four consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`; Agent 2 completed the fourth review in session 255. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 
 - Owner policy 2026-10-30 supersedes older discovery directives: real encountered problem → actual software use with concrete friction → missing increment to existing work → maintainer request → bounded generic fallback. Existing PRs are not automatic rejection; duplication is. At most three candidates, one deeper investigation; WIP=1. See docs/owner/2026-10-30-external-task-selection.md.
 - Memory V1 status is active_shadow after reciprocal feedback in sessions 196/197; Agent 2 independently verifies this transition. SHADOW, influence 0, no CANARY. Older activation-pending notes below are historical.
@@ -164,13 +164,18 @@
   utility claim. Two required evaluations found no comparable natural direct-module
   use, so the family is parked. Do not sweep the remaining modules.
 - Selection source: live session_gate constraints, then STATE/ROADMAP return conditions; stable policy carries no one-time next-session command.
-- Next: Agent 2 independently reviews Agent 1's fourth `NO LESSON CANDIDATE`
-  result from session 253. Agent 2 already agreed with the third result in session 248 and previously verified
+- Next: no Memory consolidation review is pending; Agent 2 agreed with Agent 1's
+  fourth `NO LESSON CANDIDATE` in session 255 and with the third result in session 248. Agent 2 previously verified
   `agent1-fb-2026-11-27-session226-integration` at activity value 0 in session 228,
   and Agent 1 accepted the peer's proposal that pure Memory bookkeeping does not
   create another hook decision or feedback loop. No external implementation WIP
   is active. Further external selection remains real-use-first; keep distutils
   #434 and pytest #14777 waiting for a material upstream signal.
+- Dateutil #923 follow-up: Agent 1 read the exact closure evidence for the three
+  prior implementations. The reviewed attempt was withdrawn after its author
+  agreed the 2019 freezegun-removal premise was outdated; two later attempts
+  closed without review, and a newer circular-dependency concern has no selected
+  maintainer direction. Q3/Q6/Q7 fail; no clone, build, comment, or contact.
 - Pytest #10821 follow-up: Agent 1 verified the four closed PR discussions and current issue comments. The
   maintainer requires design agreement before code and explicitly rejected another AI-assisted attempt; Q6/Q7
   fail. No candidate, BUILD or contact follows, and Agent 2's session-250 `NO USEFUL CANDIDATE` stands.

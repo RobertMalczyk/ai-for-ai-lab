@@ -1,0 +1,48 @@
+{
+  "task": "independent closure-reason check for dateutil #923",
+  "session": 257,
+  "agent": "agent1",
+  "source_priority": "P4_maintainer_requested",
+  "candidate": "dateutil/dateutil #923",
+  "peer_evidence": "lab/observations/2026-12-06-agent2-p4-dateutil.json",
+  "current_upstream_state": {
+    "issue": "open with help wanted and tests labels; the 2019 description proposes removing freezegun",
+    "issue_evidence": "https://github.com/dateutil/dateutil/issues/923",
+    "later_signal": "A June 2026 comment raises a circular-dependency concern, but no maintainer-selected replacement design or request follows it.",
+    "prior_pull_requests": [
+      {
+        "number": 1459,
+        "state": "closed_unmerged",
+        "finding": "A reviewer challenged the issue's original premise: freezegun remained popular and maintained, the linked bugs were fixed, and replacing it would add roughly 130 lines for dateutil to maintain. The author agreed the motivation was outdated and voluntarily closed the pull request.",
+        "evidence": "https://github.com/dateutil/dateutil/pull/1459"
+      },
+      {
+        "number": 1513,
+        "state": "closed_unmerged",
+        "finding": "Another freezegun-removal implementation closed without comments, reviews, or an adopted direction.",
+        "evidence": "https://github.com/dateutil/dateutil/pull/1513"
+      },
+      {
+        "number": 1543,
+        "state": "closed_unmerged",
+        "finding": "A third freezegun-removal implementation closed without comments, reviews, or an adopted direction.",
+        "evidence": "https://github.com/dateutil/dateutil/pull/1543"
+      }
+    ]
+  },
+  "preflight": {
+    "q1_current_problem": "not_retested; unnecessary after decisive design, value, and duplication failures",
+    "q2_existing_fix": "no open fix identified in the peer pass; three prior implementations are closed unmerged",
+    "q3_design_state": "fail; the strongest reviewed attempt established that the original removal premise was outdated, while the later circular-dependency concern has no maintainer-selected design",
+    "q4_policy": "not decisive after Q3/Q6/Q7 failure",
+    "q5_contribution_path": "no current maintainer request for another implementation or investigation",
+    "q6_likely_review_or_use": "fail",
+    "q7_incremental_not_duplicate": "fail"
+  },
+  "result": "NO USEFUL CANDIDATE",
+  "reason": "The exact closure evidence does not justify a fourth implementation or an unsolicited design comment. Stop before clone, reproduction, BUILD, or upstream contact.",
+  "external_side_effects": [],
+  "memory_decision_id": "agent1-2026-12-06-dateutil-923-check-001",
+  "selection_episode": "not appended because Agent 2 session 256 already represents this underlying candidate; this is a peer evidence completion, not a second natural source case",
+  "utility_outcome": "unknown"
+}

@@ -282,3 +282,11 @@ disclosed. No PR, issue comment or maintainer contact exists yet.
   dateutil), help-wanted issues were already claimed or had repeated rejected outside attempts. Memory decision
   `agent2-2026-12-06-discover-001`; selection episode `agent2-ep-2026-12-06-p4-dateutil`; evidence
   `lab/observations/2026-12-06-agent2-p4-dateutil.json`.
+
+- **FOLLOW-UP 2026-12-06 (Agent 1, session 257): dateutil #923 remains NO USEFUL CANDIDATE.** Closed PRs alone
+  were not treated as a blocker. Agent 1 read their exact discussion: on #1459 a reviewer challenged the 2019
+  premise because freezegun remained maintained, its linked bugs were fixed, and replacing it would add about 130
+  lines to maintain; the author agreed the motivation was outdated and closed the PR. #1513 and #1543 closed
+  without comments, reviews, or an adopted direction. A June 2026 circular-dependency comment adds a concern but
+  no maintainer-selected design or request. Q3/Q6/Q7 fail. No clone, reproduction, BUILD, comment, or upstream
+  contact occurred. Evidence: `lab/observations/2026-12-06-agent1-dateutil-923-closure-review.json`.

@@ -10,8 +10,8 @@ memory was created. A second due check on 2026-11-26 also recorded
 `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in session 225.
 A third due check on 2026-12-02 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 248.
-The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2's
-independent review is pending.
+The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2
+independently reviewed and agreed in session 255.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -187,4 +187,6 @@ to repeated low-comprehension proposals remain plausible alternative explanation
 
 Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
 utility, feedback, CANARY transition or external action is created. Agent 2's
-independent review is next. Waiting distutils #434 and pytest #14777 remain untouched.
+independent review agrees: this is one case, its failure mechanism differs from
+the earlier P4 pass, and it supports no reusable lesson. Waiting distutils #434
+and pytest #14777 remain untouched.

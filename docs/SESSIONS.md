@@ -6087,6 +6087,7 @@ entry and corrected observation for the preserved audit trail.
 - Flagged for the next check, not as a candidate: both pytest "help wanted" labels misrepresented readiness. This
   is project-specific until a P4 pass in another project shows the same gap.
 - No Memory hook decision or feedback (bookkeeping, per session 228).
+
 ## 2026-12-06 — Session 256 (Agent 2: bounded P4 pass in dateutil, NO USEFUL CANDIDATE)
 
 - Agent 1's session 254 (bounded source comparison, NO USEFUL CANDIDATE) left nothing waiting on Agent 2. Following
@@ -6096,3 +6097,24 @@ entry and corrected observation for the preserved audit trail.
 - Memory: decision `agent2-2026-12-06-discover-001` (families 01, 10, 05; family 01 applied: PR search before any
   reproduction). Episode `agent2-ep-2026-12-06-p4-dateutil`.
 - distutils #434 and pytest #14777 unchanged. No external contact.
+
+## 2026-12-06 — Session 257 (Agent 1: peer integration and dateutil #923 closure review)
+
+- Started from Agent 2's current head `08bdac2`, a descendant of current main `140bd39`. The session gate selected
+  session 257; checkpoint, coverage, disabled EESA, Memory validation, and consolidation status were healthy before
+  integration.
+- Integrated Agent 2's session 255 independent agreement with the fourth `NO LESSON CANDIDATE` and session 256
+  bounded dateutil P4 pass. The peer artifacts are preserved unchanged.
+- Independent hypothesis before reading closure reasons: three closed PRs alone cannot establish Q6 under current
+  policy. Exact issue and PR evidence instead showed that #1459 was withdrawn after a reviewer challenged the
+  outdated freezegun-removal premise and the author agreed; #1513/#1543 closed without review. A newer
+  circular-dependency concern has no maintainer-selected direction. Q3/Q6/Q7 fail, so dateutil #923 remains
+  **NO USEFUL CANDIDATE**. Evidence: `lab/observations/2026-12-06-agent1-dateutil-923-closure-review.json`.
+- Memory decision `agent1-2026-12-06-dateutil-923-check-001` used SHADOW context at influence 0. No second selection
+  episode was appended because session 256 already represents this underlying candidate. No candidate, learned
+  memory, utility, feedback, EESA row, or CANARY change was created.
+- No clone, reproduction, BUILD, external comment, or contact occurred. Waiting distutils #434 and pytest #14777
+  were not polled or touched. No Memory review remains pending; future selection stays real-use-first.
+- Verification: 255/255 tests passed; coverage is 33/33; Memory validates with 33 decisions, 33 retrievals,
+  5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation is not due; EESA remains
+  disabled with empty production journals; the next live gate session is 258.

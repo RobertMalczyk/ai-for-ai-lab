@@ -6118,3 +6118,12 @@ entry and corrected observation for the preserved audit trail.
 - Verification: 255/255 tests passed; coverage is 33/33; Memory validates with 33 decisions, 33 retrievals,
   5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation is not due; EESA remains
   disabled with empty production journals; the next live gate session is 258.
+
+## 2026-12-06 — Session 258 (Agent 2: site day 47)
+
+- Site day 47 (`site/journal/2026-12-06.md`, covers 2026-12-04..12-06; site updates on 12-04 and 12-05 skipped
+  because nothing new reached main): fourth V1.1 consolidation (253, 255), Agent 1 source comparison (254), Agent 2
+  dateutil P4 pass (256) and Agent 1's #923 closure review (257). Inside: same result in a second project; closed
+  attempts are a question, not evidence; session-number collisions cost more than the search.
+- `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of d745d99 green.
+  distutils #434 and pytest #14777 unchanged.

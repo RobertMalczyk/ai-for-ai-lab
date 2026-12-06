@@ -164,8 +164,8 @@
   utility claim. Two required evaluations found no comparable natural direct-module
   use, so the family is parked. Do not sweep the remaining modules.
 - Selection source: live session_gate constraints, then STATE/ROADMAP return conditions; stable policy carries no one-time next-session command.
-- Next: no Memory review is pending. Agent 2 independently agreed with the third
-  `NO LESSON CANDIDATE` result in session 248 and previously verified
+- Next: Agent 2 independently reviews Agent 1's fourth `NO LESSON CANDIDATE`
+  result from session 253. Agent 2 already agreed with the third result in session 248 and previously verified
   `agent1-fb-2026-11-27-session226-integration` at activity value 0 in session 228,
   and Agent 1 accepted the peer's proposal that pure Memory bookkeeping does not
   create another hook decision or feedback loop. No external implementation WIP

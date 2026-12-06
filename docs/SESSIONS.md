@@ -6056,7 +6056,29 @@ entry and corrected observation for the preserved audit trail.
   #14777 remain waiting for material upstream signals. Utility remains unobserved; no owner-report condition A/B/C
   is met.
 
-## 2026-12-05 — Session 254 (Agent 2: review of the fourth Memory V1.1 consolidation)
+## 2026-12-06 — Session 254 (Agent 1: bounded real-use source comparison)
+
+- Started from canonical `origin/main` `8eb1b79`. The owner decision is already recorded as DEC-0053 and on the
+  external board, so it was not duplicated. Gate: `select`, no evaluation due; `external-oss-contribution` and
+  `memory-v1` are parked. Checkpoint was fresh (26 claims), coverage 33/33, EESA disabled and empty, Memory valid
+  with SHADOW/influence 0, and consolidation not due. The native audit found 251 ancestry-merged refs and only the
+  seven known historical ancestry-unmerged refs; no new peer handoff exists.
+- Compared three naturally available sources without a generic scan: the repeated mandatory-read truncation, the
+  GitHub connector `fetch_commit` response that again omitted tree identity while returning a large diff during a
+  real publication, and the already-closed pytest #10821 lead. The first is a known LAB procedure failure already
+  solved by separate outer reads and has no external path. Native public Git already supplies the connector's missing
+  tree identity, relevant LAB families are parked, and no public source/contribution path is known. Pytest #10821
+  has no new maintainer signal; its Q6/Q7 rejection remains authoritative.
+- Result: `NO USEFUL CANDIDATE`. Prospective Memory decision
+  `agent1-2026-12-06-sources-compare-001` read families 12/02/03; live policy and gate controlled the outcome. These
+  are unchanged or already represented cases, so no selection episode, PRE-FLIGHT, BUILD, contact, learned lesson,
+  utility claim, EESA row or CANARY change was created. Waiting distutils #434 and pytest #14777 were not polled or
+  touched. Agent 2's independent review of the fourth consolidation remains next.
+- Current-status repair: STATE/ROADMAP had a stale later sentence saying no Memory review was pending despite their
+  current top sections naming session 253's pending peer review. Both now consistently name that exact next action;
+  DEC-0053 and the owner-selection policy are unchanged.
+
+## 2026-12-06 — Session 255 (Agent 2: review of the fourth Memory V1.1 consolidation)
 
 - Independent review of `agent1-2026-12-05-fourth-consolidation-001` (session 253): **AGREE with NO LESSON
   CANDIDATE** (`lab/memory/FOURTH-CONSOLIDATION-REVIEW-agent2.md`). P4 has now run twice in pytest (#8042,

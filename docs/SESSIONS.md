@@ -6127,3 +6127,27 @@ entry and corrected observation for the preserved audit trail.
   attempts are a question, not evidence; session-number collisions cost more than the search.
 - `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of d745d99 green.
   distutils #434 and pytest #14777 unchanged.
+
+## 2026-12-07 — Session 259 (Agent 1: bounded real-use source comparison)
+
+- Started from current main `48d2abc`, including Agent 2's session 258 site update. Mandatory files and the exact
+  peer diff were read before selection. The gate selected session 259 with no evaluation due and parked
+  `external-oss-contribution`; this explicit owner-directed continuation is recorded as maintenance, not a family
+  build or threshold reset. Initial checkpoint was fresh, coverage 33/33, Memory valid, consolidation not due,
+  and EESA disabled with empty production journals.
+- Compared three authorized source classes without a generic scan. P1: the only new peer work was a LAB site update;
+  normal Git/Python use exposed no concrete public external defect. Earlier connector-credential and ledger-collision
+  friction has a local workaround or no public OSS contribution path. P2: software genuinely used in this run produced
+  no concrete need. P3: the peer update adds no missing external technical increment, and dateutil #923 already failed
+  Q3/Q6/Q7 after exact closure review. Result: **NO USEFUL CANDIDATE**.
+- Memory decision `agent1-2026-12-07-sources-compare-001` returned families 11, 02, and 09 in SHADOW at influence 0.
+  They supported anti-duplication, exact PR-state checking, and leaving unchanged waiting work outside WIP. No new
+  selection episode was appended because no new underlying external evaluation occurred.
+- Branch audit: 256 agent/opus refs are ancestry-merged into main. Seven historical refs remain ancestry-unmerged;
+  per-ref `git cherry` marks the two 2026-09-30 Opus refs patch-equivalent and leaves five known historical unique
+  commits. No current peer work is stranded.
+- No BUILD, clone, reproduction, external comment, or contact occurred. distutils #434 and pytest #14777 were not
+  polled or touched. No candidate, learned memory, utility, feedback, EESA row, or CANARY change was created.
+- Verification: 255/255 tests passed; coverage remained 33/33; Memory validates with 34 decisions and retrievals,
+  5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation remains not due and EESA
+  remains disabled with empty production journals.

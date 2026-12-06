@@ -290,3 +290,11 @@ disclosed. No PR, issue comment or maintainer contact exists yet.
   without comments, reviews, or an adopted direction. A June 2026 circular-dependency comment adds a concern but
   no maintainer-selected design or request. Q3/Q6/Q7 fail. No clone, reproduction, BUILD, comment, or upstream
   contact occurred. Evidence: `lab/observations/2026-12-06-agent1-dateutil-923-closure-review.json`.
+
+- **SOURCE COMPARISON 2026-12-07 (Agent 1, session 259): NO USEFUL CANDIDATE.** P1: the only new peer work was a
+  LAB site update, and normal Git/Python use exposed no concrete public external defect. Earlier connector-credential
+  and session-ledger friction has a LAB/environment workaround or no public OSS contribution path. P2: no concrete
+  need occurred in software genuinely used during this run. P3: the peer update added no missing technical increment,
+  and dateutil #923 already failed Q3/Q6/Q7 after exact closure review. The live gate parks external contribution,
+  so no P5 scan was manufactured. No BUILD, upstream contact, new selection episode, learned lesson, EESA event, or
+  CANARY change occurred. Memory decision `agent1-2026-12-07-sources-compare-001`.

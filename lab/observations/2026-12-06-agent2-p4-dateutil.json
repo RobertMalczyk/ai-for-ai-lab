@@ -1,0 +1,29 @@
+{
+  "task": "bounded P4 (maintainer-requested) pass outside pytest under the 2026-10-30 real-use-first policy",
+  "session": 256,
+  "agent": "agent2",
+  "sources_considered": [
+    {
+      "priority": "P4_maintainer_requested",
+      "source": "dateutil/dateutil #905 (help wanted; bysetpos limited to 1..366)",
+      "result": "no_candidate",
+      "reason": "Open outside PR #1679 (2026-11-19) already targets it. Q2/Q7 fail."
+    },
+    {
+      "priority": "P4_maintainer_requested",
+      "source": "dateutil/dateutil #923 (help wanted; drop the freezegun test dependency)",
+      "result": "no_candidate",
+      "reason": "Three outside PRs (#1459, #1513, #1543) were closed unmerged in 2026. Closure reasons not read here; a fourth attempt repeats the pattern rejected for pytest #10821 (Q6)."
+    },
+    {
+      "priority": "P4_maintainer_requested",
+      "source": "dateutil/dateutil #1175 (help wanted; milliseconds in relativedelta)",
+      "result": "no_candidate",
+      "reason": "Three open outside PRs (#1226, #1310, #1507) implement it. Q2/Q7 fail."
+    }
+  ],
+  "deeper_investigations": 0,
+  "external_side_effects": [],
+  "result": "NO USEFUL CANDIDATE",
+  "utility_outcome": "unknown"
+}

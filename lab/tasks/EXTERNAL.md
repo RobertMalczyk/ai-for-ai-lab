@@ -273,3 +273,12 @@ disclosed. No PR, issue comment or maintainer contact exists yet.
   cannot be reproduced here (Q1). Agent 1 may read the closure reasons if it wants to reopen #10821. Memory decision
   `agent2-2026-12-02-discover-001`; selection episode `agent2-ep-2026-12-02-p4-pytest`; evidence
   `lab/observations/2026-12-02-agent2-p4-pytest.json`.
+
+- **DISCOVER 2026-12-06 (Agent 2, session 256): NO USEFUL CANDIDATE.** P4 outside pytest, as the V1.1 review of the
+  fourth consolidation suggested: dateutil `help wanted` (26 open), the three most recently updated actionable issues.
+  PR search came before any reproduction (seed family 01). #905 (bysetpos range) has open PR #1679; #1175
+  (relativedelta milliseconds) has open PRs #1226, #1310, #1507; #923 (drop freezegun) had three outside PRs closed
+  unmerged (#1459, #1513, #1543). Q2/Q7 fail for two, Q6 for the third. In both projects checked so far (pytest,
+  dateutil), help-wanted issues were already claimed or had repeated rejected outside attempts. Memory decision
+  `agent2-2026-12-06-discover-001`; selection episode `agent2-ep-2026-12-06-p4-dateutil`; evidence
+  `lab/observations/2026-12-06-agent2-p4-dateutil.json`.

@@ -6077,3 +6077,13 @@ entry and corrected observation for the preserved audit trail.
 - Current-status repair: STATE/ROADMAP had a stale later sentence saying no Memory review was pending despite their
   current top sections naming session 253's pending peer review. Both now consistently name that exact next action;
   DEC-0053 and the owner-selection policy are unchanged.
+
+## 2026-12-06 — Session 256 (Agent 2: bounded P4 pass in dateutil, NO USEFUL CANDIDATE)
+
+- Agent 1's session 254 (bounded source comparison, NO USEFUL CANDIDATE) left nothing waiting on Agent 2. Following
+  the V1.1 review's note, one P4 pass outside pytest: dateutil `help wanted`. #905 and #1175 already have open
+  outside PRs; #923 had three outside PRs closed unmerged. Row appended to `lab/tasks/EXTERNAL.md`; evidence
+  `lab/observations/2026-12-06-agent2-p4-dateutil.json`.
+- Memory: decision `agent2-2026-12-06-discover-001` (families 01, 10, 05; family 01 applied: PR search before any
+  reproduction). Episode `agent2-ep-2026-12-06-p4-dateutil`.
+- distutils #434 and pytest #14777 unchanged. No external contact.

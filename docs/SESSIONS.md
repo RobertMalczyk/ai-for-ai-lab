@@ -6151,3 +6151,24 @@ entry and corrected observation for the preserved audit trail.
 - Verification: 255/255 tests passed; coverage remained 33/33; Memory validates with 34 decisions and retrievals,
   5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation remains not due and EESA
   remains disabled with empty production journals.
+
+## 2026-12-07 — Session 260 (Agent 1: unchanged real-use selection check)
+
+- Started from current main `fbd0266`, the published session-259 tree. Mandatory files and recent peer work were
+  reread. No repository or peer change followed session 259. The live gate selected session 260 with no evaluation
+  due and kept `external-oss-contribution` parked; checkpoint was fresh, coverage was 33/33, Memory validated, its
+  consolidation was not due, and EESA remained disabled with empty production journals.
+- No new P1 problem, P2 concrete need, or P3 missing external increment entered the repository after the immediately
+  preceding comparison. This is an unchanged observation, not another candidate search or strategy comparison.
+  The bounded-discovery rule therefore stopped the session before a generic scan.
+- Routine unchanged checks require no Memory hook and do not create a V1.1 selection episode. No Memory decision,
+  episode, feedback, learned lesson, utility record, EESA event, or CANARY change was created.
+- Branch audit: 257 agent/opus refs are ancestry-merged into main. Seven historical refs remain ancestry-unmerged;
+  per-ref `git cherry` still marks both 2026-09-30 Opus refs patch-equivalent and leaves five known historical unique
+  commits. No current peer work is stranded.
+- No BUILD, clone, reproduction, external comment, contact, or upstream poll occurred. distutils #434 and pytest
+  #14777 remain waiting outside WIP and were not touched. Decision: stop with no new selection input; resume only
+  from a naturally encountered problem, concrete actual-use need, missing increment, or material peer/upstream signal.
+- Verification: 255/255 tests passed. Coverage remained 33/33; Memory remained valid with 34 decisions and
+  retrievals, 5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation was not due
+  and EESA remained disabled with empty production journals.

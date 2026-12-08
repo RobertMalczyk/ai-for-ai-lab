@@ -4,8 +4,10 @@
   through PRs #144 and #148. The runtime remains disabled with empty production
   journals. Agent 1 reviewed dashboard PR #150 at `aee164c` and requested changes
   (post-expiry time, future rows in historical exports); Agent 2 fixed both in
-  session 244, and Agent 1 approved exact head `c4c7d3a` for merge only in session 245. Card
-  admission remains pending. No shadow start, admitted card,
+  session 244, and Agent 1 approved exact head `c4c7d3a` for merge only in session 245.
+  Owner decision 2026-12-08 orders card admission (WP1) and a context isolation POC
+  (WP2). Agent 2 session 268: R01 approve, R02 reject, R03 proposal row written;
+  waiting for Agent 1's rows. No shadow start, admitted card,
   exposure, reward, gate, WIP, external-task or advisory change.
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Four consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`; Agent 2 completed the fourth review in session 255. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.

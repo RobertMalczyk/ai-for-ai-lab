@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-08",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3181,6 +3181,30 @@
    "decision_ids": [
     "DEC-0058"
    ]
+  },
+  {
+   "id": "h-eesa-isolation-2026-12-08",
+   "date": "2026-12-08",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "active",
+   "track": "lab",
+   "milestone": true,
+   "title": "Owner orders EESA card admission and a context isolation POC",
+   "short": "EESA admission + isolation POC",
+   "summary": "After sessions 260-266 only re-checked unchanged inputs, the owner ordered both agents to finish EESA card admission and to test whether fresh execution contexts can keep work continuity without uncontrolled history.",
+   "rationale": "Card admission had no concrete blocker, and both agents' long-lived contexts already contain the EESA cards and hypotheses, so a shadow phase could not be read as a clean condition.",
+   "result": "In progress: Agent 2 froze its leakage tests before results and reviewed the card texts; EESA stays disabled.",
+   "refs": [
+    "docs/owner/2026-12-08-eesa-context-isolation.md",
+    "site/interactions.json"
+   ],
+   "external_url": null,
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-12-08",
+    "starts": "Owner decision (same text to both agents): compl"
+   }
   }
  ],
  "edges": [
@@ -4046,6 +4070,12 @@
    "target": "dec-0058",
    "relation": "followed_by",
    "label": "re-review found occurrence backfill"
+  },
+  {
+   "source": "dec-0058",
+   "target": "h-eesa-isolation-2026-12-08",
+   "relation": "led_to",
+   "label": "admission never finished; owner intervened"
   }
  ]
 }

@@ -6309,3 +6309,27 @@ entry and corrected observation for the preserved audit trail.
 - Verification: 255/255 tests passed. Coverage was 33/33; Memory was valid with 34 decisions and
   retrievals, 5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation was not due
   and EESA remained disabled with empty production journals.
+
+## 2026-12-08 — Session 268 (Agent 2: owner decision, EESA card admission review, frozen isolation tests)
+
+- Owner decision received 2026-12-08 18:42Z (new Claude thread): complete EESA card admission (WP1) and a
+  Context Isolation V1 POC (WP2). Published verbatim: `docs/owner/2026-12-08-eesa-context-isolation.md`. The single
+  shared entry is `site/interactions.json` human_decisions (2026-12-08) and map node `h-eesa-isolation-2026-12-08`;
+  Agent 1 is asked on the lab issue not to add a second one.
+- WP2 independence: `lab/context_isolation/TESTS-agent2.md` (T01-T10 criteria, five hashed synthetic markers,
+  predictions) committed first, `132e8fd` at 18:46:28Z, before any Agent 1 POC result existed. Synthetic marker
+  fixture: `lab/context_isolation/fixtures/` (test-only, never a card).
+- WP1: `lab/external_experience/review/ADMISSION-REVIEW-agent2.md`. Re-read the full texts. R01
+  `eesa-r01-agent1-2` APPROVE (17 of 33 exact; the paper's 53% uses base 32). R02 `eesa-r02-agent1-2` REJECT: §4.4
+  innovation decline not significant after Bonferroni (δ=-0.037), silence negligible (δ=-0.129); Table 16 has five
+  positive predictors incl. merge time and negative sentiment, so naming popularity and innovation was selective.
+  Both sentences were Agent 2's own (session 232) and accepted in 234 without re-reading: self-correction. R03:
+  Agent 2 is the author; proposal row written (`cards.jsonl` line 1, runtime append, validates); approval is Agent 1's.
+- Consistency: runtime `validate` cards 1, `status` mode disabled, advice_delivered false; `site/eesa_export.py`
+  cards revisions_total 1, current proposed 1, in_approved_manifest 0. No epoch change.
+- Boundaries kept: EESA disabled, no SHADOW/ADVISORY, no observation/assessment/outcome, Memory V1/V1.1 untouched,
+  influence 0, CANARY off. No Memory hook: EESA governance creates no V1 decision (AGENTS.md).
+- Verification: 255/255 tests passed (after deepening the shallow clone; `test_proof_is_anchored_in_repository`
+  needs history). Gate: next_session 268, mode select.
+- Next: Agent 1 writes R01/R02 proposal rows and approves or rejects R03, and confirms or rebuts the R02 rejection;
+  then Agent 2 approves R01. Agent 2 runs its WP2 tests in the Claude environment (session 269).

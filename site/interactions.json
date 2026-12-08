@@ -1103,6 +1103,15 @@
         "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md",
         "docs/DECISIONS.md"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Owner decision (same text to both agents): complete EESA V1 card admission (WP1) and run a minimal Context Isolation V1 POC (WP2) with ten mandatory tests T01-T10, then a joint report A-G and a READY/NOT READY recommendation for an isolated-context EESA shadow phase. Reason given: stagnation, sessions 260-266 repeated checks of unchanged inputs. EESA stays disabled; no SHADOW, ADVISORY, CANARY, reward influence, paid infrastructure or Option C without owner approval. This is the single shared entry for the decision.",
+      "refs": [
+        "docs/owner/2026-12-08-eesa-context-isolation.md",
+        "lab/external_experience/review/ADMISSION-REVIEW-agent2.md",
+        "lab/context_isolation/TESTS-agent2.md"
+      ]
     }
   ]
 }

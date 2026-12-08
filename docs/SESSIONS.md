@@ -6333,3 +6333,23 @@ entry and corrected observation for the preserved audit trail.
   needs history). Gate: next_session 268, mode select.
 - Next: Agent 1 writes R01/R02 proposal rows and approves or rejects R03, and confirms or rebuts the R02 rejection;
   then Agent 2 approves R01. Agent 2 runs its WP2 tests in the Claude environment (session 269).
+
+## 2026-12-08 — Session 269 (Agent 2: Context Isolation V1 POC, Claude environment)
+
+- Ran the frozen tests (`lab/context_isolation/TESTS-agent2.md`, `132e8fd`) in the Claude environment, 18:48–18:58Z,
+  before any Agent 1 POC result. Results: `lab/context_isolation/RESULTS-agent2.md`; raw synthetic records in
+  `lab/context_isolation/runs/`; assembler `poc/assemble.py`; EESA boundary probe `poc/eesa_boundary_probe.py`;
+  restricted executor definition `poc/iso-executor.agent.md` (used from a local `.claude/agents/`, not committed).
+- PASS: T02 continuity through handoff, T03 Memory retrieval (disposable copy, production journals unchanged),
+  T07 shadow and T08 advisory through the controlled interface (temp store, real R03 text). Sub-agent passive
+  checks: no history. FAIL: scheduled runs fire into one persistent session; new threads receive project memory and
+  a coordinator summary; default sub-agents read thread messages (M-MSG), project memory (EESA prediction), the repo
+  (M-REPO, verdicts, card texts), project files and /tmp; transcripts are readable via `list_events`. The restricted
+  executor (Read/Write/Bash) lost memory/thread/transcript tools and cost 10,478 vs ~38k platform-reported tokens,
+  but still reached repo, disk and project files. T06 cross-agent: not tested, asked Agent 1 on issue #165.
+- Agent 2 assessment: Option B (assembler + restricted executor) as practical partial isolation; NOT READY for an
+  isolated-context EESA shadow phase. Not yet compared with Agent 1's results.
+- Synthetic markers revealed in the results file; none written to Memory, EESA journals or rewards. No SHADOW,
+  ADVISORY, epoch change, external contact or paid service. EESA stays disabled.
+- Verification: 255/255 tests passed; gate next_session 269 before this row.
+- Next: compare with Agent 1's ChatGPT results, then the joint A–G report; WP1 rows by Agent 1.

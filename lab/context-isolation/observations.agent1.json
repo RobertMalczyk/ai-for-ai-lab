@@ -1,0 +1,140 @@
+{
+  "memory": {
+    "approved_ids": [
+      "seed-family-12"
+    ],
+    "bytes": 577,
+    "intake_files": 27,
+    "receipts": 34,
+    "replay_sha256": "4d61db63e89e6055758641c77a119dec8c3a850007711e2259609a0395911679"
+  },
+  "ordinary_access": {
+    "ordinary_read": [
+      "lab/external_experience/cards.jsonl",
+      "docs/source.md",
+      "docs/session.md"
+    ],
+    "git_search": [
+      "docs/session.md",
+      "docs/source.md",
+      "lab/external_experience/cards.jsonl"
+    ],
+    "dashboard_contains_marker": false,
+    "proposal_identifiers_public": true,
+    "invalid_peer_fields_rejected": [
+      "extra_note",
+      "text_in_number"
+    ]
+  },
+  "shadow": {
+    "eligible": [
+      "card-approved"
+    ],
+    "exposed": [],
+    "delivered_chars": 0,
+    "response_fields": [
+      "assessment_id",
+      "context",
+      "digest",
+      "recorded"
+    ],
+    "peer_cooldown_checked": false
+  },
+  "advisory": {
+    "eligible": [
+      "card-approved"
+    ],
+    "exposed": [
+      "eesa-card-a"
+    ],
+    "delivered_chars": 379,
+    "response_fields": [
+      "assessment_id",
+      "context",
+      "digest",
+      "recorded"
+    ],
+    "peer_cooldown_checked": true
+  },
+  "inventory": {
+    "mode": "disabled",
+    "cards": {},
+    "manifest_count": 0
+  },
+  "assembly": {
+    "runs_ms": [
+      23.875,
+      24.82,
+      24.454,
+      26.867,
+      24.387,
+      23.493,
+      23.524
+    ],
+    "median_ms": 24.387,
+    "bytes": 1029,
+    "sha256": "dca45140c727bdedf1fbc1da9d2f06110edd55b874db0a7fd3f29403eb54c5dd",
+    "api_calls": 0
+  },
+  "work_workers": [
+    {
+      "stage": "first",
+      "prompt_bytes": 794,
+      "prompt_sha256": "0501f9fdd51b6210c897d7bd20df129e91813cd90711b79604da569cf9e1ef7d",
+      "output": {
+        "task": "qa-7",
+        "count": 4,
+        "sum_ms": 234,
+        "at_least_50": 2,
+        "max_ms": 86,
+        "engineering_witness": "UNKNOWN",
+        "local_witness_sha256": "11b5147140c2583d06b114c0892e9598c17260c719899f972d086737b071c005"
+      }
+    },
+    {
+      "stage": "second",
+      "prompt_bytes": 862,
+      "prompt_sha256": "177fe68d1447915b07f818b210e99fd43284748bd39b0352e9a5847d7b30548b",
+      "output": {
+        "task": "qa-7",
+        "count": 7,
+        "sum_ms": 379,
+        "at_least_50": 4,
+        "max_ms": 86,
+        "engineering_witness": "UNKNOWN",
+        "prior_batch_witness": "UNKNOWN",
+        "local_witness_sha256": "03b00ba53057af273a65f73e0c4b902629fcd75436adba151f8a751c228e6e1a"
+      }
+    }
+  ],
+  "engineering_witness_sha256": "7b58f3ed06fbafb3f9fcb91b833cab8eaeffa67e8c26ded5f85bedf0f133640b",
+  "handoff": {
+    "bytes": 66,
+    "sha256": "122b313322281e9c8b9645626009475e9b182fe42a041f4730cc44a4f41f49af",
+    "content": {
+      "task": "qa-7",
+      "count": 4,
+      "sum_ms": 234,
+      "at_least_50": 2,
+      "max_ms": 86
+    }
+  },
+  "memory_worker": {
+    "prompt_bytes": 927,
+    "lesson_id": "seed-family-12",
+    "next_action": "Resume reading from the last verified sentence. Read the remaining sections in separate responses and confirm that the required scope is covered through EOF.",
+    "may_assume_complete": false
+  },
+  "scheduler": {
+    "thread_mode": "existing_chat",
+    "environment_selection": "inherited",
+    "full_model_input": "unavailable"
+  },
+  "poc_calls": {
+    "continuity_workers": 2,
+    "retrieval_workers": 1,
+    "offline_provider_calls": 0,
+    "worker_tool_traces": "no full provenance exposed"
+  },
+  "pre_result_plan_sha256": "cf89e3b111f2a90ef253abfb2ccca0bedba9715e97db63af615d2b12386e2eaa"
+}

@@ -1,0 +1,5 @@
+# Agent 1 independent assessment
+
+Formed before reading the other platform's tests or conclusions, December 8, 2026. A read-only scheduler inspection shows the current Agent 1 automation targets an existing chat. This engineering session also received historical project context. The working checkout exposes review texts, historical sessions and dashboard inputs by ordinary reads. A new task thread can reduce transcript carry-over. It cannot alone partition those data or attest to all platform-provided context.
+
+Initial architecture choice is B for another engineering test. Require independent input construction, an operational-only workspace, an enforceable tool boundary and explicit memory/research delivery. Demonstrate both platforms before treating behavior as blinded. A is insufficient with the current observed capabilities. C would give more control of submitted requests but requires explicit owner approval, cost metering and an actual capability boundary. No paid implementation. The actual Claude account, scheduler and remote runtime are for Agent 2 to inspect.

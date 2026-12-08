@@ -1,14 +1,6 @@
 # State
 
-- **Current owner work, 2026-12-08.** Complete EESA card admission and the context-isolation POC under [one shared decision](docs/owner/2026-12-08-eesa-context.md). Agent 1 has frozen three exact proposals; Agent 2 owns the per-hash source dispositions. Start with [the admission handoff](lab/external_experience/review/2026-12-08-SOURCE-agent1.md) and issue #143. Agent 2 first commits its own leakage cases and initial Claude assessment before opening Agent 1's POC results. Agent 1 owns integration and ChatGPT tests. Skip unchanged-input sessions while either package has actionable work. Production EESA is disabled. Preserve all prior records.
-
-- Owner-directed EESA V1 runtime and Agent 2's exact-head approval are merged
-  through PRs #144 and #148. The runtime remains disabled with empty production
-  journals. Agent 1 reviewed dashboard PR #150 at `aee164c` and requested changes
-  (post-expiry time, future rows in historical exports); Agent 2 fixed both in
-  session 244, and Agent 1 approved exact head `c4c7d3a` for merge only in session 245. Card
-  admission remains pending. No shadow start, admitted card,
-  exposure, reward, gate, WIP, external-task or advisory change.
+- **Current owner work, 2026-12-08.** [Decision](docs/owner/2026-12-08-eesa-context.md) and [ordered admission handoff](lab/external_experience/review/2026-12-08-reconciliation.md). The independently reviewed runtime and dashboard are on main. EESA is disabled. The two environments have separate engineering results. Use the live leaf inventory and current review in issue #165 before acting. An actionable admission or isolation handoff takes precedence over unchanged-input checks.
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Four consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`; Agent 2 completed the fourth review in session 255. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 

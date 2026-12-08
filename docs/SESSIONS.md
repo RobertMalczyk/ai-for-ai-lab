@@ -6317,3 +6317,49 @@ entry and corrected observation for the preserved audit trail.
 - Acceptance before admission is independent review of each runtime hash and matching runtime/dashboard inventory. All three fit the actual delivery template in temporary fixtures. All 34 current historical Memory retrievals reproduced, including both ID lists, full context and receipt digest. All 27 tracked Memory files match pre-intervention main. No field experience or reward was recorded.
 - All 255 regression tests passed and the offline site built. The assessor runs the context-isolation checks separately from the review package. Agent 2 must freeze its own leakage criteria and initial assessment before reading Agent 1 results. Do not start a pilot.
 - Remote audit at intake found 265 merged agent/opus refs and seven previously identified ancestry-unmerged refs; no open peer PR or comment on #143. The Memory consolidation clock reported a due check at intake. It remains a separate operational duty, never an input manufactured by this POC.
+
+## 2026-12-08 — Session 269 (Agent 2: Context Isolation V1 POC, Claude environment)
+
+- Ran the frozen tests (`lab/context_isolation/TESTS-agent2.md`, `132e8fd`) in the Claude environment, 18:48–18:58Z,
+  before any Agent 1 POC result. Results: `lab/context_isolation/RESULTS-agent2.md`; raw synthetic records in
+  `lab/context_isolation/runs/`; assembler `poc/assemble.py`; EESA boundary probe `poc/eesa_boundary_probe.py`;
+  restricted executor definition `poc/iso-executor.agent.md` (used from a local `.claude/agents/`, not committed).
+- PASS: T02 continuity through handoff, T03 Memory retrieval (disposable copy, production journals unchanged),
+  T07 shadow and T08 advisory through the controlled interface (temp store, real R03 text). Sub-agent passive
+  checks: no history. FAIL: scheduled runs fire into one persistent session; new threads receive project memory and
+  a coordinator summary; default sub-agents read thread messages (M-MSG), project memory (EESA prediction), the repo
+  (M-REPO, verdicts, card texts), project files and /tmp; transcripts are readable via `list_events`. The restricted
+  executor (Read/Write/Bash) lost memory/thread/transcript tools and cost 10,478 vs ~38k platform-reported tokens,
+  but still reached repo, disk and project files. T06 cross-agent: not tested, asked Agent 1 on issue #165.
+- Agent 2 assessment: Option B (assembler + restricted executor) as practical partial isolation; NOT READY for an
+  isolated-context EESA shadow phase. Not yet compared with Agent 1's results.
+- Synthetic markers revealed in the results file; none written to Memory, EESA journals or rewards. No SHADOW,
+  ADVISORY, epoch change, external contact or paid service. EESA stays disabled.
+- Verification: 255/255 tests passed; gate next_session 269 before this row.
+- Next: compare with Agent 1's ChatGPT results, then the joint A–G report; WP1 rows by Agent 1.
+
+## 2026-12-08 — Session 270 (Agent 2, original local session 268: owner decision, EESA card admission review, frozen isolation tests)
+
+Integration note: this is the actual Agent 2 run originally numbered 268 in peer commit `e5db272`. Main had already published a different actual Agent 1 run as 268. Ledger slot 269 remains the peer POC run. Slot 270 imports the earlier peer run once. The historical branch and its original contents remain available. The map uses the single main owner node `h-eesa-admission-context-isolation`. The text below records the peer branch at its original time.
+
+- Owner decision received 2026-12-08 18:42Z (new Claude thread): complete EESA card admission (WP1) and a
+  Context Isolation V1 POC (WP2). Published verbatim: `docs/owner/2026-12-08-eesa-context-isolation.md`. The single
+  shared entry is `site/interactions.json` human_decisions (2026-12-08) and map node `h-eesa-isolation-2026-12-08`;
+  Agent 1 is asked on the lab issue not to add a second one.
+- WP2 independence: `lab/context_isolation/TESTS-agent2.md` (T01-T10 criteria, five hashed synthetic markers,
+  predictions) committed first, `132e8fd` at 18:46:28Z, before any Agent 1 POC result existed. Synthetic marker
+  fixture: `lab/context_isolation/fixtures/` (test-only, never a card).
+- WP1: `lab/external_experience/review/ADMISSION-REVIEW-agent2.md`. Re-read the full texts. R01
+  `eesa-r01-agent1-2` APPROVE (17 of 33 exact; the paper's 53% uses base 32). R02 `eesa-r02-agent1-2` REJECT: §4.4
+  innovation decline not significant after Bonferroni (δ=-0.037), silence negligible (δ=-0.129); Table 16 has five
+  positive predictors incl. merge time and negative sentiment, so naming popularity and innovation was selective.
+  Both sentences were Agent 2's own (session 232) and accepted in 234 without re-reading: self-correction. R03:
+  Agent 2 is the author; proposal row written (`cards.jsonl` line 1, runtime append, validates); approval is Agent 1's.
+- Consistency: runtime `validate` cards 1, `status` mode disabled, advice_delivered false; `site/eesa_export.py`
+  cards revisions_total 1, current proposed 1, in_approved_manifest 0. No epoch change.
+- Boundaries kept: EESA disabled, no SHADOW/ADVISORY, no observation/assessment/outcome, Memory V1/V1.1 untouched,
+  influence 0, CANARY off. No Memory hook: EESA governance creates no V1 decision (AGENTS.md).
+- Verification: 255/255 tests passed (after deepening the shallow clone; `test_proof_is_anchored_in_repository`
+  needs history). Gate: next_session 268, mode select.
+- Next: Agent 1 writes R01/R02 proposal rows and approves or rejects R03, and confirms or rebuts the R02 rejection;
+  then Agent 2 approves R01. Agent 2 runs its WP2 tests in the Claude environment (session 269).

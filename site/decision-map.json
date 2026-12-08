@@ -3194,12 +3194,14 @@
    "short": "Card admission and fresh contexts",
    "summary": "Finish independent card review and test whether a fresh execution can resume authorized work.",
    "rationale": "Unchanged checks added no experience. Both existing contexts have encountered the research materials.",
-   "result": "Two bounded engineering work packages are authorized. Activation requires a separate decision.",
+   "result": "Both original owner transcriptions, independent source verdicts and isolation tests are linked to this single owner intervention.",
    "refs": [
     "docs/owner/2026-12-08-eesa-context.md",
     "lab/external_experience/review/2026-12-08-SOURCE-agent1.md",
     "site/interactions.json",
-    "docs/DECISIONS.md"
+    "docs/DECISIONS.md",
+    "docs/owner/2026-12-08-eesa-context-isolation.md",
+    "lab/external_experience/review/2026-12-08-reconciliation.md"
    ],
    "external_url": null,
    "decision_ids": [

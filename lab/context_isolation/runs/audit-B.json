@@ -1,0 +1,41 @@
+{
+ "context_sha256": "08d600d13bd5a8b5f301836b732b87d63715ae59dd0504b30fbc4fc7fcfc239d",
+ "context_chars": 3603,
+ "context_bytes": 3603,
+ "sections": [
+  {
+   "section": "identity",
+   "source": "/home/user/ai-for-ai-lab/lab/context_isolation/poc/task/identity.md",
+   "sha256": "fea732c80cf86fe98dcb018620c25ea67ae92af55b5229aa8e2816988c2fcb7b",
+   "bytes": 438
+  },
+  {
+   "section": "instructions",
+   "source": "/home/user/ai-for-ai-lab/lab/context_isolation/poc/task/instructions-step2.md",
+   "sha256": "5101921c3fc6e12dec042f6d649512b91b4db643541d6d64198a295883d26392",
+   "bytes": 811
+  },
+  {
+   "section": "state",
+   "source": "/tmp/isolation-poc/state.md",
+   "sha256": "297250f0ab156691bde6fbe85d784ddc8eec51d7a5fe5e9446d6f43e4373c1b9",
+   "bytes": 168
+  },
+  {
+   "section": "handoff",
+   "source": "/tmp/isolation-poc/handoff.json",
+   "sha256": "96e39cfddc6c0fc5bcdcb3c9226dc815faebdb78a91c5b3f211cd566a8d66de4",
+   "bytes": 158
+  },
+  {
+   "section": "memory",
+   "source": "/tmp/isolation-poc/memory-context.md",
+   "sha256": "54ab8242fd5cc848769ae520c198cc0bce5b5957a385a808d7e88ecdb1668e12",
+   "bytes": 1966
+  },
+  {
+   "section": "eesa",
+   "source": null
+  }
+ ]
+}

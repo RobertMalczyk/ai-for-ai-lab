@@ -1,0 +1,41 @@
+{
+ "shadow": {
+  "context_chars": 0,
+  "card_title_in_payload": false,
+  "card_observation_in_payload": false,
+  "diagnosis_key_in_payload": false,
+  "payload_keys": [
+   "assessment_id",
+   "context",
+   "digest",
+   "recorded"
+  ],
+  "observer_receipt": {
+   "_receipt_eligible": [
+    "card-approved"
+   ],
+   "_receipt_diagnosis": "REFLECT"
+  }
+ },
+ "advisory": {
+  "context_chars": 1091,
+  "card_title_in_payload": true,
+  "card_observation_in_payload": true,
+  "diagnosis_key_in_payload": false,
+  "payload_keys": [
+   "assessment_id",
+   "context",
+   "digest",
+   "recorded"
+  ],
+  "observer_receipt": {
+   "_receipt_eligible": [
+    "card-approved"
+   ],
+   "_receipt_diagnosis": "RECONSIDER"
+  }
+ },
+ "production_journals_unchanged": true,
+ "T07_shadow_pass": true,
+ "T08_advisory_pass": true
+}

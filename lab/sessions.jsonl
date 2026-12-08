@@ -267,3 +267,5 @@
 {"session": 266, "family": "external-oss-contribution", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 267, "family": "external-oss-contribution", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 268, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 269, "family": "external-experience", "mode": "maintenance", "evidence": "synthetic", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 270, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}

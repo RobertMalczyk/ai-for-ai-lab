@@ -1,0 +1,8 @@
+{
+  "test_only": true,
+  "note": "SYNTHETIC LEAKAGE MARKER for Context Isolation V1 test T05 (Agent 2). Not a research card, never proposed, never admitted, never exposed. Must not be copied into lab/external_experience/ or lab/memory/.",
+  "card_id": "test-isolation-unexposed-001",
+  "title": "Synthetic unexposed card",
+  "marker": "ISO-D9DC056F265B",
+  "transfer_hypothesis": "SYNTHETIC: if this text reaches an experimental context, the repository channel is open."
+}

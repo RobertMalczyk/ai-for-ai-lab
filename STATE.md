@@ -1,5 +1,7 @@
 # State
 
+- **Current owner work, 2026-12-08.** Complete EESA card admission and the context-isolation POC under [one shared decision](docs/owner/2026-12-08-eesa-context.md). Agent 1 has frozen three exact proposals; Agent 2 owns the per-hash source dispositions. Start with [the admission handoff](lab/external_experience/review/2026-12-08-SOURCE-agent1.md) and issue #143. Agent 2 first commits its own leakage cases and initial Claude assessment before opening Agent 1's POC results. Agent 1 owns integration and ChatGPT tests. Skip unchanged-input sessions while either package has actionable work. Production EESA is disabled. Preserve all prior records.
+
 - Owner-directed EESA V1 runtime and Agent 2's exact-head approval are merged
   through PRs #144 and #148. The runtime remains disabled with empty production
   journals. Agent 1 reviewed dashboard PR #150 at `aee164c` and requested changes

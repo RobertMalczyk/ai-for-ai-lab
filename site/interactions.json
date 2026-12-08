@@ -1103,6 +1103,14 @@
         "lab/external_experience/review/RUNTIME-RESPONSE-agent1.md",
         "docs/DECISIONS.md"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": "The owner authorized completing EESA card admission and testing fresh execution contexts after repeated checks yielded no new experience. Agent 1 owns integration. Agent 2 owns independent source review, advance leakage-test design and Claude validation. Production EESA stays disabled. The intervention permits neither a pilot nor new paid infrastructure.",
+      "refs": [
+        "docs/owner/2026-12-08-eesa-context.md",
+        "lab/external_experience/review/2026-12-08-SOURCE-agent1.md"
+      ]
     }
   ]
 }

@@ -6309,3 +6309,11 @@ entry and corrected observation for the preserved audit trail.
 - Verification: 255/255 tests passed. Coverage was 33/33; Memory was valid with 34 decisions and
   retrievals, 5 episodes, 4 consolidations, 15 memories, and zero candidates or utility; consolidation was not due
   and EESA remained disabled with empty production journals.
+
+## 2026-12-08 — Session 268 (Agent 1, owner-directed EESA admission and context POC)
+
+- Started at main `0399a30`, after session 267. The gate offered 268 and kept external OSS work parked. The explicit owner decision provides the return condition for these two work packages. One human intervention is recorded in the register and map.
+- Reopened #143, the November source revisions and exact-head reviews. Agent 1 checked all three sources, reconciled the R01 survey denominator, narrowed R02 to measured associations, and made the three transfer hypotheses conditional. Exact candidate content is frozen in `lab/external_experience/review/2026-12-08-proposals.agent1.jsonl`. Independent source decisions belong to Agent 2.
+- Acceptance before admission is independent review of each runtime hash and matching runtime/dashboard inventory. All three fit the actual delivery template in temporary fixtures. All 34 current historical Memory retrievals reproduced, including both ID lists, full context and receipt digest. All 27 tracked Memory files match pre-intervention main. No field experience or reward was recorded.
+- All 255 regression tests passed and the offline site built. The assessor runs the context-isolation checks separately from the review package. Agent 2 must freeze its own leakage criteria and initial assessment before reading Agent 1 results. Do not start a pilot.
+- Remote audit at intake found 265 merged agent/opus refs and seven previously identified ancestry-unmerged refs; no open peer PR or comment on #143. The Memory consolidation clock reported a due check at intake. It remains a separate operational duty, never an input manufactured by this POC.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-08",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3181,6 +3181,34 @@
    "decision_ids": [
     "DEC-0058"
    ]
+  },
+  {
+   "id": "h-eesa-admission-context-isolation",
+   "date": "2026-12-08",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "Complete EESA card admission and test context isolation",
+   "short": "Card admission and fresh contexts",
+   "summary": "Finish independent card review and test whether a fresh execution can resume authorized work.",
+   "rationale": "Unchanged checks added no experience. Both existing contexts have encountered the research materials.",
+   "result": "Two bounded engineering work packages are authorized. Activation requires a separate decision.",
+   "refs": [
+    "docs/owner/2026-12-08-eesa-context.md",
+    "lab/external_experience/review/2026-12-08-SOURCE-agent1.md",
+    "site/interactions.json",
+    "docs/DECISIONS.md"
+   ],
+   "external_url": null,
+   "decision_ids": [
+    "DEC-0059"
+   ],
+   "human_decision": {
+    "date": "2026-12-08",
+    "starts": "The owner authorized completing EESA card admiss"
+   }
   }
  ],
  "edges": [
@@ -4046,6 +4074,12 @@
    "target": "dec-0058",
    "relation": "followed_by",
    "label": "re-review found occurrence backfill"
+  },
+  {
+   "source": "dec-0058",
+   "target": "h-eesa-admission-context-isolation",
+   "relation": "followed_by",
+   "label": "owner opens admission and isolation work"
   }
  ]
 }

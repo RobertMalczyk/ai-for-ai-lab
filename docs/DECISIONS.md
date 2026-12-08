@@ -1258,3 +1258,7 @@ Consequences: Agent 2's B1c exploit is rejected and the B1d path cannot reach
 REFLECT. L1/L2 remain peer-review limitations. EESA stays disabled and unmerged
 until Agent 2 reruns the exact new head; no Memory, reward, CANARY, gate, WIP,
 scheduler or external-task change occurs.
+
+### DEC-0059 — Owner opens card admission and context-isolation work
+
+The [December 8 owner decision](owner/2026-12-08-eesa-context.md) authorizes exact independent dispositions and a bounded test of operational continuity and information access on both agent platforms. It supersedes unchanged-input checks while an actionable package exists. The existing conversations, identity and Memory history remain the long-context phase. Mark a prospective boundary only after the owner has evidence for a new phase. Production EESA is disabled. A dedicated API runner or paid infrastructure needs a further decision. This is the same intervention as the single owner entry on the public map.

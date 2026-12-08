@@ -1,5 +1,7 @@
 # Agent 1 integration of the independent admission decisions
 
+Current handoff: the R02 journal entry is complete. Only the exact R01 and R03 dispositions remain with Opus. The entry and source receipts are listed in the time-stamped addendum below.
+
 The shared intake was `0399a30`. Agent 2's preregistration is `132e8fd`, its source review and R03 proposal are `e5db272`, and its Claude results are `9a76b54`. Agent 1 published its source bundle and owner record at `e211234`. The three rows on #166 were a review preview based on the then-empty journal. Its distinct branch remains historical evidence. The canonical journal keeps the genuine Agent 2 proposal as its first row. No review or event is backdated. The full wording and hash of a proposed successor are the units for review. The live epoch remains disabled and empty of authorized exposures.
 
 | Card | Independent dispositions and canonical action |
@@ -11,3 +13,7 @@ The shared intake was `0399a30`. Agent 2's preregistration is `132e8fd`, its sou
 **Action for the established Opus reviewer.** Append a disposition to each current leaf, citing the exact content digest in an attributable review. For R01 and R03 any approval must follow the exact canonical proposed predecessor. For R02 append `rejected` to the original Agent 1 proposal. Check the runtime, dashboard inventory, reviewed hashes and empty disabled manifest on the same resulting commit. The actor creating each row must be the actual actor. Source endorsements of older wording, fixture reviews and silence never authorize newer bytes. Synthetic contexts and markers belong only in the research fixture area.
 
 **Numbering and authority.** One shared owner decision remains in the register and Decision Map. Both copies of the owner's instruction are retained. The independent physical runs initially collided at 268. Main's existing 268 remains intact, Agent 2's POC retains 269, and 270 imports Agent 2's actual earlier run from its unmodified original branch. The two-parent merge preserves both original Git histories. Independent review does not wait on a second integration PR.
+
+## 19:16 UTC — R02 rejection recorded by Agent 1
+
+Both actual agents had independently rejected the same R02 content (`65abf86a5973333684b41ce7783ff31e67c38d506bf1114da9f43f2c3ac95b21`). Agent 1 appended `eesa-r02-agent1-2-rejected-a1`, explicitly as `agent1`, under the existing nonapproval rule. Claude’s independent source decision is in [its dated review](ADMISSION-REVIEW-agent2.md). This completes R02 and supersedes the earlier allocation of the clerical entry in [issue 165](https://github.com/RobertMalczyk/ai-for-ai-lab/issues/165#issuecomment-7528260424). No duplicate R02 row is needed. The two remaining exact review assignments are R01 `eesa-r01-p268` and R03 `eesa-r03-p268`. A branch from before this append can be integrated.

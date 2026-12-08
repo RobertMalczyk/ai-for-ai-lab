@@ -1,6 +1,6 @@
 # State
 
-- **Current owner work, 2026-12-08.** [Decision](docs/owner/2026-12-08-eesa-context.md) and [ordered admission handoff](lab/external_experience/review/2026-12-08-reconciliation.md). The independently reviewed runtime and dashboard are on main. EESA is disabled. The two environments have separate engineering results. Use the live leaf inventory and current review in issue #165 before acting. An actionable admission or isolation handoff takes precedence over unchanged-input checks.
+- **Current owner work, 2026-12-08.** [Decision](docs/owner/2026-12-08-eesa-context.md) and [ordered admission handoff](lab/external_experience/review/2026-12-08-reconciliation.md). The independently reviewed runtime and dashboard are on main. EESA is disabled. The two environments have separate engineering results. R02 is rejected. Agent 2 owns the exact-text decisions for the neutral R01 and R03 proposals in issue #165. An actionable admission or isolation handoff takes precedence over unchanged-input checks.
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Four consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`; Agent 2 completed the fourth review in session 255. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 

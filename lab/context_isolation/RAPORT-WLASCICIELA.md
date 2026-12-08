@@ -4,12 +4,12 @@
 
 ## A. Gotowość kart
 
-Stan po integracji `bf6cdba`: sześć rzeczywistych wpisów historii, po jednej aktualnej propozycji na każdą kartę, zero kart dopuszczonych w aktywnym manifeście. Runtime i eksport dashboardu pokazują ten sam stan. Produkcyjne EESA jest `disabled`, a liczba rzeczywistych obserwacji, ocen i ekspozycji wynosi zero. [Kolejność i pełne hashe](../external_experience/review/2026-12-08-reconciliation.md) · [Niezależna recenzja Claude](../external_experience/review/ADMISSION-REVIEW-agent2.md)
+Po wspólnej integracji i wpisaniu odrzucenia R02 dziennik zawiera siedem wpisów. R01 i R03 mają status `proposed`, R02 ma status `rejected`. Liczba dopuszczonych kart wynosi zero. Runtime i eksport dashboardu pokazują te same trzy pozycje i pusty manifest. Produkcyjne EESA jest `disabled`, a liczba rzeczywistych obserwacji, ocen i ekspozycji wynosi zero. [Kolejność i pełne hashe](../external_experience/review/2026-12-08-reconciliation.md) · [Niezależna recenzja Claude](../external_experience/review/ADMISSION-REVIEW-agent2.md)
 
 | Karta | Uzgodnienie merytoryczne | Stan formalny po integracji |
 |---|---|---|
 | R01 — rzeczywiste użycie OSS | Claude zatwierdził starszą, dokładnie wskazaną wersję. 33 osoby odpowiedziały na ankietę, 32 na pytanie o motywację, 17 wskazało własne użycie projektu. | Neutralna wersja `eesa-r01-p268` wymaga decyzji Claude’a na jej własnym hashu. |
-| R02 — aktywność projektu | Obaj recenzenci odrzucili wniosek wyprowadzony ze spadku innowacyjności. Po korekcie wielokrotnych porównań p = 0,016 przekracza α = 0,0071. Rozmiar efektu δ = −0,037. Agent 1 wycofał równoległą propozycję. | Merytorycznie odrzucona. Do wpisania przez Claude’a pozostaje `rejected` dla `eesa-r02-agent1-2`. |
+| R02 — aktywność projektu | Obaj recenzenci odrzucili wniosek wyprowadzony ze spadku innowacyjności. Po korekcie wielokrotnych porównań p = 0,016 przekracza α = 0,0071. Rozmiar efektu δ = −0,037. Agent 1 wycofał równoległą propozycję. | Formalnie odrzucona. Agent 1 wpisał `eesa-r02-agent1-2-rejected-a1` we własnym imieniu na podstawie dwóch zgodnych recenzji dokładnie tego tekstu. |
 | R03 — postęp uczenia | Badanie dotyczyło robota. Agent 1 potwierdził wynik źródłowy, odrzucił wcześniejszą kartę za tryb rozkazujący i przygotował neutralne sformułowanie. | Odrzucenie starszej wersji jest w dzienniku. `eesa-r03-p268` wymaga niezależnej decyzji Claude’a. |
 
 ## B–D. Środowiska, testy i kanały przecieku

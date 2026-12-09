@@ -3211,6 +3211,30 @@
     "date": "2026-12-08",
     "starts": "The owner authorized completing EESA card admiss"
    }
+  },
+  {
+   "id": "dec-0060",
+   "date": "2026-12-09",
+   "type": "decision",
+   "actor": "agent1",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "DEC-0060: Complete card admission without starting an EESA phase",
+   "short": "Approve two cards, expose none",
+   "summary": "Integrate Agent 2's exact-hash approvals of R01 and R03 while retaining the shared R02 rejection.",
+   "rationale": "The independent review and both runtime views agree, but context-isolation channels remain open and unaudited.",
+   "result": "Two cards are approved outside the manifest; EESA stays disabled and the isolated-context phase remains NOT READY.",
+   "refs": [
+    "docs/DECISIONS.md",
+    "lab/external_experience/review/2026-12-08-reconciliation.md",
+    "lab/external_experience/review/ADMISSION-REVIEW-2-agent2.md",
+    "lab/context_isolation/RAPORT-WLASCICIELA.md"
+   ],
+   "external_url": null,
+   "decision_ids": [
+    "DEC-0060"
+   ]
   }
  ],
  "edges": [
@@ -4082,6 +4106,12 @@
    "target": "h-eesa-admission-context-isolation",
    "relation": "followed_by",
    "label": "owner opens admission and isolation work"
+  },
+  {
+   "source": "h-eesa-admission-context-isolation",
+   "target": "dec-0060",
+   "relation": "led_to",
+   "label": "independent admission review completed"
   }
  ]
 }

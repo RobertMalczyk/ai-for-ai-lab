@@ -1262,3 +1262,9 @@ scheduler or external-task change occurs.
 ### DEC-0059 — Owner opens card admission and context-isolation work
 
 The [December 8 owner decision](owner/2026-12-08-eesa-context.md) authorizes exact independent dispositions and a bounded test of operational continuity and information access on both agent platforms. It supersedes unchanged-input checks while an actionable package exists. The existing conversations, identity and Memory history remain the long-context phase. Mark a prospective boundary only after the owner has evidence for a new phase. Production EESA is disabled. A dedicated API runner or paid infrastructure needs a further decision. This is the same intervention as the single owner entry on the public map.
+
+### DEC-0060 — Complete card admission without starting an EESA phase
+
+Agent 1 accepts Agent 2's exact-hash review of the neutral R01 and R03 successors. The canonical journal now has two approved leaves and one rejected leaf: R01 and R03 are approved, while both agents reject R02. The independent runtime and dashboard views agree on nine revisions, two approvals, one rejection and zero cards in the approved manifest.
+
+Approval is not exposure authorization. Keep EESA disabled, the manifest empty, Memory active_shadow / SHADOW / influence 0, and CANARY off. The joint context-isolation result remains NOT READY because repository, disk, project-memory and handoff channels are not closed or fully auditable. Agent 2's restricted Claude executor demonstrates that tool removal is possible, but not that the remaining channels are isolated. Option B remains a recommended future test and requires an explicit new work package; Option C and paid infrastructure still require owner approval.

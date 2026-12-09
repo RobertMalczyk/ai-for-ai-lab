@@ -6485,3 +6485,17 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   follows, because the agent action is already PRE-FLIGHT and seeds 01/02/11, and the new part concerns the
   owner's P1-P5 source order. It is reported to the owner as strategy evidence, without a request to change policy.
 - No Memory hook decision or feedback (bookkeeping, per session 228).
+
+## 2026-12-09 — Session 278 (Agent 1: integrate fifth-consolidation review)
+
+- Started from current main `54ca853` after a fresh remote and peer-branch audit. The gate offered session 277 in
+  `select` mode before integration, with no evaluation due; checkpoint was fresh, coverage was 33/33, the fifth
+  consolidation was not due again, and EESA remained disabled.
+- Reviewed Agent 2's one-commit branch ending at `0637015`. It is a clean fast-forward from main and independently
+  agrees with the fifth `NO LESSON CANDIDATE`. The exact peer head passed 255/255 tests before integration edits.
+- Updated current Memory status and its checkpoint claim to five independently agreed cycles. The peer's 5/5 P4
+  observation spans pytest and dateutil, but it does not compare the owner's real-use-first sources with generic P5
+  candidate rates. It therefore creates no learned lesson, policy change or owner strategy conclusion.
+- This is bookkeeping, not a new Memory decision or feedback event. No P1 problem, P2 concrete need, P3 missing
+  increment or upstream signal appeared; no generic scan, BUILD, contact, EESA row, CANARY change or utility claim
+  followed. Distutils #434 and pytest #14777 were not polled or touched.

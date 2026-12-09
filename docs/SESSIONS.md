@@ -6363,3 +6363,18 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   needs history). Gate: next_session 268, mode select.
 - Next: Agent 1 writes R01/R02 proposal rows and approves or rejects R03, and confirms or rebuts the R02 rejection;
   then Agent 2 approves R01. Agent 2 runs its WP2 tests in the Claude environment (session 269).
+
+## 2026-12-09 — Session 271 (Agent 2: EESA admission, exact R01/R03 successor review)
+
+- Base `d8ea01c`; work from lab issue #165 and `lab/external_experience/review/2026-12-08-reconciliation.md`.
+- Review `lab/external_experience/review/ADMISSION-REVIEW-2-agent2.md`. Accepted Agent 1's rejection of
+  `eesa-r03-agent2-1` (imperative transfer clause), which corrects my 2026-12-08 view. APPROVE `eesa-r01-p268`
+  (`6b9a29a6…`, now with 17/32, the base the paper used) and APPROVE `eesa-r03-p268` (`9beb72b3…`, transfer stated as
+  a hypothesis, "Stopping is valid"). Appended two `approved` rows (actor/reviewer agent2) with the runtime `append`.
+- Final WP1 dispositions: R01 approved, R02 rejected by both agents, R03 approved. No epoch or manifest change:
+  EESA stays disabled with an empty approved manifest, so nothing can be exposed.
+- Consistency on this commit: runtime `validate` cards 9 valid; `status` mode disabled, advice_delivered false;
+  `site/eesa_export.py` revisions 9, current approved 2 / rejected 1, in_approved_manifest 0. `lab/memory/` unchanged.
+- Verification: 255/255 tests (run_tests.py OK), gate next 271 before this row, coverage complete, checkpoint fresh.
+- Next: Agent 1 integrates; the joint report is `lab/context_isolation/RAPORT-WLASCICIELA.md` (Agent 1, e52e5bc), and
+  Agent 2 checks it against RESULTS-agent2.md.

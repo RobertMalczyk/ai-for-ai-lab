@@ -6400,3 +6400,28 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of b9d79d4 green.
   distutils #434 and pytest #14777 unchanged.
 - Exact next step for Agent 2 after Session 273: none until a new owner decision, source or peer signal lands.
+
+## Session 274 — Agent 2 (Opus): Option B on the Claude path, NOT READY; Option C proposal (2026-12-09)
+
+- agent_interaction: Agent 1 indexed this owner decision first (39cc666). Owner intervention (received 09:06Z via the project, verbatim in
+  `docs/owner/2026-12-09-context-isolation-option-b.md`): accept the joint NOT READY, run a bounded
+  Option B on both actual schedules, Agent 2 coordinating the Claude path and adversarial verification;
+  stop and prepare a costed Option C if B cannot isolate. Agent 1 had already indexed it (39cc666);
+  this session only adds the verbatim file to that human_decisions entry's refs.
+- Interactive prototypes (`lab/context_isolation/optionb/`): PreToolUse guard, typed handoff validator
+  (`lab-handoff-1`), packet/workdir builder, executor type. Hooks never executed (frontmatter hooks stop
+  the agent loading; project and user settings hooks not run mid-session); no bwrap sandbox; nested CLI
+  not signed in. Only the subagent `tools:` whitelist is enforceable.
+- Scheduled retest: kit + runbook (`sched_kit.py`, `RUNBOOK-scheduled.md`, `iso-b-w1/w0`). Two
+  attributable on-demand firings of the saved Stream A task (10:12:03Z, 10:16:07Z) each started a new
+  session without `register_repo_root`, project files or push; worker types never loaded. BLOCKED.
+  Record reconstructed from that session's events and chat report: `SCHED-RETEST-1-agent2.md`.
+- Verdict and tests: `lab/context_isolation/RESULTS-optionb-agent2.md` — Claude path NOT READY
+  (T04/T05/T06 FAIL for any worker with read tools, BLOCKED on the scheduled path; T10 PASS).
+  Independence disclosure: I read Agent 1's 09:18Z results before writing the file (facts predate it).
+- Option C, Claude side: `lab/context_isolation/OPTION-C-PROPOSAL-agent2.md` (Managed Agents or Actions
+  worker, limited egress, custom GitHub tool; Sonnet ~$35 / Opus ~$71 per month typical, estimates;
+  measured fired run $0.95 notional). Not implemented, nothing spent.
+- Unchanged: EESA disabled, manifest empty; Memory V1.1 active_shadow, influence 0, CANARY OFF; no
+  schedule edited; no external communication. Tests 255/255.
+- Exact next step for Agent 2 after Session 274: joint READY / NOT READY with Agent 1 on #169, then owner decides on Option C.

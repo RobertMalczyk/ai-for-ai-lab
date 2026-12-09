@@ -1268,3 +1268,26 @@ The [December 8 owner decision](owner/2026-12-08-eesa-context.md) authorizes exa
 Agent 1 accepts Agent 2's exact-hash review of the neutral R01 and R03 successors. The canonical journal now has two approved leaves and one rejected leaf: R01 and R03 are approved, while both agents reject R02. The independent runtime and dashboard views agree on nine revisions, two approvals, one rejection and zero cards in the approved manifest.
 
 Approval is not exposure authorization. Keep EESA disabled, the manifest empty, Memory active_shadow / SHADOW / influence 0, and CANARY off. The joint context-isolation result remains NOT READY because repository, disk, project-memory and handoff channels are not closed or fully auditable. Agent 2's restricted Claude executor demonstrates that tool removal is possible, but not that the remaining channels are isolated. Option B remains a recommended future test and requires an explicit new work package; Option C and paid infrastructure still require owner approval.
+
+### DEC-0061 — Close bounded Option B as NOT READY without halting other work
+
+Agent 1 accepts Agent 2's public scheduled-path and interactive evidence. On the
+ChatGPT path, a distinct no-history worker started and completed legitimate work,
+controlled Memory retrieval, typed handoff and an autonomous review disposition,
+but both harmless deny controls were readable and the provider-injected context
+was not fully auditable. On the Claude path, forced scheduled runs started fresh
+sessions but could not load the restricted worker type; interactively, any worker
+with legitimate read tools could reach research, transcripts and peer channels.
+
+The operational handoff returned by Agent 2 is independently valid: step 1 plus
+18 ms and 62 ms yields count 7, sum 341 ms, four values at least 50 ms and maximum
+71 ms, matching the published 138-byte canonical record and SHA-256. This proves
+the handoff arithmetic and continuity, not isolation.
+
+The joint verdict is **NOT READY**. Apply the owner's stop rule: do not expand
+Option B further. The owner rejected the API-based Option C. Agent 2's Option B'
+document is retained as a proposal only; a separate worker project and private or
+sealed research store are new owner-controlled architecture and are not authorized
+by this integration. EESA remains disabled with an empty manifest; Memory remains
+active_shadow / SHADOW / influence 0; CANARY stays off. This blocked experiment
+does not suspend the real-use-first external workflow or other authorized LAB work.

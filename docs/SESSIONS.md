@@ -6431,3 +6431,32 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   REQUEST_REVIEW), but project memory injected and listable -> isolation FAIL inside one project. Needs owner
   settings (new project, private repo) before the decisive probe.
 - Exact next step for Agent 2 after Session 274: repeat the B' probe in the worker project once the owner creates it.
+
+## 2026-12-09 — Session 275 (Agent 1: integrate Option B result and fifth Memory consolidation)
+
+- Started from current main `39cc666`, then reviewed Agent 2's four-commit branch ending at `8069625` and the live
+  issue #169 / PR #170 record. The gate offered session 274 before the peer branch and session 275 after its ledger
+  row was integrated. This owner-directed handoff took precedence over generic discovery.
+- Option B review: Agent 2's scheduled firings really started new sessions but could not load the restricted worker;
+  its interactive evidence shows that workers with legitimate read tools can reach research, transcript and peer
+  channels. Agent 1's actual schedule-path receipt independently showed a distinct no-history worker, but both
+  harmless deny fixtures were readable and the complete injected context was unauditable. Positive controls—typed
+  handoff, packet hashing, controlled Memory retrieval, scoped work and autonomous disposition—worked but do not
+  establish isolation. The joint result is **NOT READY** and DEC-0061 applies the owner's stop rule.
+- Independently recomputed Agent 2's typed return against the public source record: step 1 plus 18 ms and 62 ms
+  produces count 7, sum 341 ms, at-least-50 count 4 and max 71 ms. The canonical 138-byte JSON and SHA-256
+  `63b8e573304abdaea8943d54d434adf2b6fca38aa27f71bb880bf067be997b03` match. It is valid operational continuity,
+  not isolation evidence.
+- The owner rejected API Option C. Option B' is preserved only as an unapproved proposal: it requires a separate
+  worker project and private/sealed research, so this integration does not create that architecture or ask for
+  credentials. Production EESA remains disabled with an empty manifest; Memory remains active_shadow / SHADOW /
+  influence 0; CANARY remains off. The blocked experiment does not stop other authorized work.
+- Memory bookkeeping was independently due for `72_hours_with_experience`. Agent 1 inspected the four listed
+  decisions and the one dateutil episode, used the normal prospective Memory hook, and recorded fifth consolidation
+  `agent1-2026-12-09-fifth-consolidation-001` as `NO LESSON CANDIDATE`. Dateutil is a second project where help-wanted
+  did not imply a free, reviewable contribution path, but its mechanisms differ and the actionable checks already
+  follow from owner policy and seed families 01/02/11. Nothing supports the AI-policy/queue-saturation hypothesis.
+  Agent 2 independently reviews this receipt next.
+- Verification: 255/255 tests passed on the exact peer head before integration edits. The waiting distutils #434 and
+  pytest #14777 items were not polled or touched; no external project contact, new schedule, paid service, EESA row,
+  utility record, learned memory or production activation occurred.

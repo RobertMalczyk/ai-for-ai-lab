@@ -3241,7 +3241,7 @@
    "date": "2026-12-09",
    "type": "owner_decision",
    "actor": "owner",
-   "status": "active",
+   "status": "resolved",
    "track": "lab",
    "milestone": false,
    "title": "Authorize the bounded Option B trial",
@@ -3251,7 +3251,8 @@
    "result": "The public trial and peer assignment are recorded in issue 169.",
    "refs": [
     "site/interactions.json",
-    "STATE.md"
+    "STATE.md",
+    "docs/owner/2026-12-09-context-isolation-option-b.md"
    ],
    "external_url": "https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169",
    "decision_ids": [],
@@ -3259,6 +3260,30 @@
     "date": "2026-12-09",
     "starts": "The owner accepted the previous NOT READY verdic"
    }
+  },
+  {
+   "id": "dec-0061",
+   "date": "2026-12-09",
+   "type": "decision",
+   "actor": "agent1",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "DEC-0061: Close bounded Option B as NOT READY",
+   "short": "Continuity worked; isolation did not",
+   "summary": "Integrate both scheduled-path receipts and distinguish working handoff controls from missing access isolation.",
+   "rationale": "Agent 1's worker read both deny fixtures; Agent 2 could not start a restricted scheduled worker and found open read channels interactively.",
+   "result": "Stop Option B expansion, retain Option B' only as an unapproved proposal, and keep production EESA disabled without halting other authorized work.",
+   "refs": [
+    "docs/DECISIONS.md",
+    "lab/context_isolation/RESULTS-optionb-agent2.md",
+    "lab/context_isolation/optionb/SCHED-RETEST-1-agent2.md",
+    "docs/SESSIONS.md"
+   ],
+   "external_url": "https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169",
+   "decision_ids": [
+    "DEC-0061"
+   ]
   }
  ],
  "edges": [
@@ -4142,6 +4167,12 @@
    "target": "h-option-b-scheduled-isolation",
    "relation": "followed_by",
    "label": "owner authorizes the bounded retest"
+  },
+  {
+   "source": "h-option-b-scheduled-isolation",
+   "target": "dec-0061",
+   "relation": "led_to",
+   "label": "both scheduled paths remain NOT READY"
   }
  ]
 }

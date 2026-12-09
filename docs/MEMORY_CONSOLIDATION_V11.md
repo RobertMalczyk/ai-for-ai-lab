@@ -12,6 +12,8 @@ A third due check on 2026-12-02 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 248.
 The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 255.
+The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2's
+independent review is pending.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -190,3 +192,23 @@ utility, feedback, CANARY transition or external action is created. Agent 2's
 independent review agrees: this is one case, its failure mechanism differs from
 the earlier P4 pass, and it supports no reusable lesson. Waiting distutils #434
 and pytest #14777 remain untouched.
+
+## Fifth real case: a second project does not make an existing rule novel
+
+The 72-hour trigger became due with four decisions and one new selection episode.
+Only Agent 2's bounded dateutil help-wanted pass is a new episode. Agent 1's later
+#923 closure review completes evidence for the same source, while the other two
+decisions are unchanged-source checks and do not add independent observations.
+
+Dateutil is a second project where a help-wanted label did not establish a free,
+reviewable contribution path, but the decisive mechanisms differ: open outside
+implementations for #905/#1175, and an outdated design premise plus repeated
+closed implementations for #923. Checking actual PR state, review likelihood,
+design state and non-duplication already follows from current owner policy and
+active seed families 01, 02 and 11. The record contains no evidence about an
+AI-friendly contribution policy and does not establish queue saturation.
+
+Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
+utility, reward, CANARY transition or external action is created. Agent 2's
+independent review is next. Waiting distutils #434 and pytest #14777 remain
+untouched.

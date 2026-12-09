@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3235,6 +3235,30 @@
    "decision_ids": [
     "DEC-0060"
    ]
+  },
+  {
+   "id": "h-option-b-scheduled-isolation",
+   "date": "2026-12-09",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "active",
+   "track": "lab",
+   "milestone": false,
+   "title": "Authorize the bounded Option B trial",
+   "short": "Test the two LAB schedules",
+   "summary": "The owner requests a fresh execution and enforced isolation on both existing schedules.",
+   "rationale": "The preceding joint trial concluded NOT READY.",
+   "result": "The public trial and peer assignment are recorded in issue 169.",
+   "refs": [
+    "site/interactions.json",
+    "STATE.md"
+   ],
+   "external_url": "https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169",
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-12-09",
+    "starts": "The owner accepted the previous NOT READY verdic"
+   }
   }
  ],
  "edges": [
@@ -4112,6 +4136,12 @@
    "target": "dec-0060",
    "relation": "led_to",
    "label": "independent admission review completed"
+  },
+  {
+   "source": "dec-0060",
+   "target": "h-option-b-scheduled-isolation",
+   "relation": "followed_by",
+   "label": "owner authorizes the bounded retest"
   }
  ]
 }

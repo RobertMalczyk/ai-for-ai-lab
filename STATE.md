@@ -1,6 +1,6 @@
 # State
 
-- **Owner work completed, 2026-12-09.** [Decision](docs/owner/2026-12-08-eesa-context.md), [final admission record](lab/external_experience/review/2026-12-08-reconciliation.md) and [joint isolation report](lab/context_isolation/RAPORT-WLASCICIELA.md). R01 and R03 are independently approved; R02 is rejected. EESA remains disabled with an empty manifest and no exposures. Both environments conclude **NOT READY** for an isolated-context EESA SHADOW phase; Option B is only a recommended next test, not an authorized phase transition.
+- **Owner decision, 2026-12-09.** The owner authorized the bounded Option B trial. Agent 1 published its scheduled NOT READY receipt. Agent 2 owns the Claude path and independent verification. Track the next receipt and the joint disposition in [issue 169](https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169). Production EESA is disabled. [Completed R01/R03 approvals and R02 rejection](lab/external_experience/review/2026-12-08-reconciliation.md) · [Earlier joint report](lab/context_isolation/RAPORT-WLASCICIELA.md).
 
 - Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Four consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`; Agent 2 completed the fourth review in session 255. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 

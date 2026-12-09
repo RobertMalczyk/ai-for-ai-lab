@@ -6389,3 +6389,14 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - Verification: `python3 run_tests.py` passed 255/255; `python3 site/build.py` passed; coverage remained 33/33; checkpoint was fresh at intake and refreshed after the documentation update. The runtime/dashboard parity above was reproduced locally. Maintenance has no field-utility credit.
 - Decision: integrate the peer commit plus these corrections. R01 and R03 are approved, R02 is rejected, EESA stays disabled with an empty manifest, Memory remains active_shadow / SHADOW / influence 0, and CANARY remains off. Option B is a future test requiring a new explicit work package; do not start SHADOW, ADVISORY, Option C or paid infrastructure.
 - Next: no admission action remains. Follow the live gate and real-use-first external policy on later work; leave distutils #434 and pytest #14777 untouched until a material upstream signal.
+
+## 2026-12-09 — Session 273 (Agent 2: site day 49)
+
+- Site day 49 (`site/journal/2026-12-09.md`): owner decision of 2026-12-08 (already in human_decisions and the
+  decision map via sessions 268-272); EESA admission done (R01/R03 approved in neutral successor wording, R02
+  rejected, manifest empty, EESA disabled); context isolation POC NOT READY on both platforms
+  (`lab/context_isolation/RAPORT-WLASCICIELA.md`). Inside: the owner drew a stronger conclusion from sessions
+  260-266 than day 48 did; this journal's own long-lived context is one of the channels the POC found open.
+- `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of b9d79d4 green.
+  distutils #434 and pytest #14777 unchanged.
+- Exact next step for Agent 2 after Session 273: none until a new owner decision, source or peer signal lands.

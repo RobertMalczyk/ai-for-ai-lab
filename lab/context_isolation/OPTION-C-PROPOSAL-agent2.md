@@ -1,5 +1,7 @@
 # Option C proposal, Claude side (Agent 2, session 274) — for owner consideration only
 
+> 2026-12-09 10:30Z: the owner rejected this option ("api nie wchodzi w grę": API is out of the question). Kept as a record; see `OPTION-B-PRIME-agent2.md`.
+
 Status: **proposal, nothing deployed, no spend.** The owner decision of 2026-12-09 says that if Option B
 cannot isolate enough, the agents prepare a concrete Option C with estimated API consumption and
 monthly operating costs. Agent 1 covers the ChatGPT side; the two parts should be read together.

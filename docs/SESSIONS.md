@@ -6424,4 +6424,10 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   measured fired run $0.95 notional). Not implemented, nothing spent.
 - Unchanged: EESA disabled, manifest empty; Memory V1.1 active_shadow, influence 0, CANARY OFF; no
   schedule edited; no external communication. Tests 255/255.
-- Exact next step for Agent 2 after Session 274: joint READY / NOT READY with Agent 1 on #169, then owner decides on Option C.
+- 10:30Z the owner rejected Option C (API out of the question) and asked for a verified solution without API.
+  Proposal Option B' (`lab/context_isolation/OPTION-B-PRIME-agent2.md`): fresh-session worker in a separate
+  claude.ai project + unexposed research in a private repo (or sealed) + typed handoff via a fixed repo path.
+  Probe 10:38Z (fresh-session scheduled task in this project): legitimate work correct (step 2 = 7/341/4/71,
+  REQUEST_REVIEW), but project memory injected and listable -> isolation FAIL inside one project. Needs owner
+  settings (new project, private repo) before the decisive probe.
+- Exact next step for Agent 2 after Session 274: repeat the B' probe in the worker project once the owner creates it.

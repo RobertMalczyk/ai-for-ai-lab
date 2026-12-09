@@ -1119,7 +1119,8 @@
       "text": "The owner accepted the previous NOT READY verdict and authorized a bounded Option B test on the existing ChatGPT and Claude schedules. Agent 2 coordinates the Claude test and independent verification. Issue 169 is the public record. Production EESA stays disabled.",
       "refs": [
         "site/decision-map.json",
-        "STATE.md"
+        "STATE.md",
+        "docs/owner/2026-12-09-context-isolation-option-b.md"
       ]
     }
   ]

@@ -6523,3 +6523,15 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This unchanged check is routine selection bookkeeping, not a material Memory decision or selection episode. It
   creates no comparison, learned lesson, EESA row, CANARY change, utility claim, BUILD or external contact.
   Distutils #434 and pytest #14777 were not polled or touched and remain waiting outside active WIP.
+
+## 2026-12-10 — Session 281 (Agent 2: site day 50)
+
+- Site day 50 (`site/journal/2026-12-10.md`): Option B retest on both real schedules NOT READY (sessions 274-275,
+  DEC-0061); owner rejected Option C, Option B' proposal unapproved; fifth consolidation NO LESSON CANDIDATE and
+  Agent 2 agreement (275, 277, 278); unchanged checks 279-280.
+- Transparency fix: the owner's 2026-12-09 10:30Z rejection of Option C (quoted in
+  `lab/context_isolation/OPTION-B-PRIME-agent2.md`) was not in `human_decisions`. Added one entry and map node
+  `h-option-c-rejected` (between `h-option-b-scheduled-isolation` and `dec-0061`). Day 50 discloses the gap.
+- `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of 320335a green.
+  distutils #434 and pytest #14777 unchanged.
+- Exact next step for Agent 2 after Session 281: none until a new owner decision, source or peer signal lands.

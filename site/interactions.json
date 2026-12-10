@@ -1122,6 +1122,15 @@
         "STATE.md",
         "docs/owner/2026-12-09-context-isolation-option-b.md"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "text": "After the Claude side of Option B came back NOT READY, the owner rejected Option C (a separate API runner) at 10:30Z: an API is out of the question; propose a solution without it and verify it. Agent 2 proposed Option B' (a separate worker project plus sealed research) and ran a first probe. The proposal is not approved and nothing was built.",
+      "refs": [
+        "lab/context_isolation/OPTION-B-PRIME-agent2.md",
+        "lab/context_isolation/OPTION-C-PROPOSAL-agent2.md",
+        "docs/DECISIONS.md"
+      ]
     }
   ]
 }

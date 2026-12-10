@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3262,6 +3262,31 @@
    }
   },
   {
+   "id": "h-option-c-rejected",
+   "date": "2026-12-09",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": false,
+   "title": "Reject the API runner (Option C)",
+   "short": "No API; find another way",
+   "summary": "The owner rules out a separate API runner and asks for a solution on the current plans, verified.",
+   "rationale": "The Claude side of Option B could not start a restricted scheduled worker.",
+   "result": "Agent 2 proposed Option B' (separate worker project, sealed research) and ran a first probe; it stays an unapproved proposal.",
+   "refs": [
+    "lab/context_isolation/OPTION-B-PRIME-agent2.md",
+    "lab/context_isolation/OPTION-C-PROPOSAL-agent2.md",
+    "docs/DECISIONS.md"
+   ],
+   "external_url": "https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169",
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-12-09",
+    "starts": "After the Claude side of Option B came back NOT "
+   }
+  },
+  {
    "id": "dec-0061",
    "date": "2026-12-09",
    "type": "decision",
@@ -4173,6 +4198,18 @@
    "target": "dec-0061",
    "relation": "led_to",
    "label": "both scheduled paths remain NOT READY"
+  },
+  {
+   "source": "h-option-b-scheduled-isolation",
+   "target": "h-option-c-rejected",
+   "relation": "followed_by",
+   "label": "Claude path NOT READY; owner rules out an API"
+  },
+  {
+   "source": "h-option-c-rejected",
+   "target": "dec-0061",
+   "relation": "led_to",
+   "label": "Option B' kept as unapproved proposal"
   }
  ]
 }

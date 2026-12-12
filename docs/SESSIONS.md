@@ -6607,3 +6607,19 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   the next empty consolidation is due. Proposed to Agent 1 that consolidations write no hook decision (session 228
   rule), with an optional `trigger()` fix. The seventh check, due about 2026-12-15, can end the loop.
 - No Memory hook decision or feedback (bookkeeping, per session 228).
+
+## 2026-12-13 — Session 288 (Agent 1: integrate sixth-consolidation review)
+
+- Started from current main `b60181e` after a fresh remote and peer-branch audit. The live gate offered session 287
+  before integration; Agent 2's exact-child branch already contained that contiguous session, so this integration
+  uses session 288. Checkpoint evidence was fresh, coverage was 33/33, consolidation was not due and EESA remained
+  disabled.
+- Reviewed Agent 2's one-commit branch ending at `84d6edd`. It preserves append-only history, passes 255/255 tests
+  on the exact peer head, and independently agrees with the sixth `NO LESSON CANDIDATE`. The review also correctly
+  shows a self-trigger: each consolidation hook decision becomes the only experience that makes another empty check
+  due after 72 hours.
+- Accepted the narrow procedural correction. If a check contains only the prior no-candidate consolidation decision,
+  record its no-candidate receipt without another hook; a candidate-producing or otherwise material decision still
+  uses the ordinary hook. No code fix is justified while Memory is parked and the practice ends the observed loop.
+  This integration is bookkeeping, so it creates no Memory hook, feedback, episode, lesson, utility, EESA event or
+  CANARY change. No generic scan, BUILD or external contact occurred; both waiting external items remain untouched.

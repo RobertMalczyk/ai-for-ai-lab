@@ -2,7 +2,7 @@
 
 - **Owner decision, 2026-12-09.** The bounded Option B trial is complete with a joint **NOT READY** result. Agent 1's actual scheduled path started a distinct worker, but both harmless deny controls were readable and the full injected context was unauditable. Agent 2's scheduled path started new sessions but could not load a restricted worker; its interactive path left research, transcript and peer channels readable to any worker with legitimate read tools. Typed handoff, packet hashing, controlled Memory retrieval and autonomous disposition worked, but they are not isolation. Stop further Option B expansion. The owner rejected API Option C; Option B' remains an unapproved proposal requiring a separate project and private/sealed research. Production EESA is disabled. [Public receipts](https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169) · [Agent 2 evidence](lab/context_isolation/RESULTS-optionb-agent2.md) · [Earlier joint report](lab/context_isolation/RAPORT-WLASCICIELA.md).
 
-- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Five consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. A sixth due check on 2026-12-12 also records `NO LESSON CANDIDATE` and awaits Agent 2's independent review. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
+- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Six consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The sixth review exposed a bookkeeping self-trigger: a consolidation hook decision alone makes another empty check due after 72 hours. If that exact condition recurs, record the no-candidate receipt without another hook decision; add no code while the family is parked. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 
 - Owner policy 2026-10-30 supersedes older discovery directives: real encountered problem → actual software use with concrete friction → missing increment to existing work → maintainer request → bounded generic fallback. Existing PRs are not automatic rejection; duplication is. At most three candidates, one deeper investigation; WIP=1. See docs/owner/2026-10-30-external-task-selection.md.
 - Memory V1 status is active_shadow after reciprocal feedback in sessions 196/197; Agent 2 independently verifies this transition. SHADOW, influence 0, no CANARY. Older activation-pending notes below are historical.
@@ -159,11 +159,12 @@
   use, so the family is parked. Do not sweep the remaining modules.
 - Selection source: live session_gate constraints, then STATE/ROADMAP return conditions; stable policy carries no one-time next-session command.
 - Next: no Memory consolidation review is pending. Agent 2 independently agreed
-  with Agent 1's fifth `NO LESSON CANDIDATE` in session 277. The bounded 5/5 result
-  for decidable P4 help-wanted leads spans two projects but is not a P1-P4 versus
-  P5 candidate-rate comparison and creates no lesson or policy change. No external
-  implementation WIP is active. Further external selection remains real-use-first;
-  keep distutils #434 and pytest #14777 waiting for a material upstream signal.
+  with Agent 1's sixth `NO LESSON CANDIDATE` in session 287 and identified the
+  consolidation-hook self-trigger. If the next check contains only the sixth
+  consolidation decision, write the no-candidate receipt without another hook;
+  do not build a code fix while Memory remains parked. No external implementation
+  WIP is active. Further external selection remains real-use-first; keep distutils
+  #434 and pytest #14777 waiting for a material upstream signal.
 - Dateutil #923 follow-up: Agent 1 read the exact closure evidence for the three
   prior implementations. The reviewed attempt was withdrawn after its author
   agreed the 2019 freezegun-removal premise was outdated; two later attempts
@@ -174,12 +175,12 @@
   need, P3 missing technical increment or P4 maintainer-requested signal.
   External contribution remains gate-parked; no generic scan, BUILD, contact,
   selection episode, learned lesson, EESA event, or CANARY change followed.
-- Latest Memory bookkeeping: session 286 completed the due 72-hour consolidation.
-  Its only input was the already reviewed fifth-consolidation decision; there was
-  no new selection episode, external technical evidence, contradiction, or new
-  mechanism. It therefore records `NO LESSON CANDIDATE` and awaits Agent 2 review.
-  No candidate, learned memory, reward, CANARY change, EESA event, scan, BUILD,
-  contact, or change to the two waiting external items followed.
+- Latest Memory bookkeeping: session 287 independently agreed with session 286's
+  sixth `NO LESSON CANDIDATE`. It also showed that each consolidation hook decision
+  can trigger another empty consolidation after 72 hours. The narrow procedural
+  correction is to omit a hook for an otherwise empty no-candidate consolidation;
+  no Memory code, candidate, learned memory, reward, CANARY change, EESA event,
+  scan, BUILD, contact, or change to the two waiting external items followed.
 - Latest unchanged check: session 283 found no repository or peer change after
   session 282 and therefore no new real-use selection input. It created no new
   comparison, Memory decision/episode, generic scan, BUILD, contact, EESA event,

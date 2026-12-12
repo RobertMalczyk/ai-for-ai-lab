@@ -14,7 +14,8 @@ The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 255.
 The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 277. A sixth due check on 2026-12-12
-also records `NO LESSON CANDIDATE`; Agent 2's independent review is pending.
+also records `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in
+session 287, while identifying the consolidation-hook self-trigger described below.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -210,9 +211,9 @@ active seed families 01, 02 and 11. The record contains no evidence about an
 AI-friendly contribution policy and does not establish queue saturation.
 
 Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
-utility, reward, CANARY transition or external action is created. Agent 2's
-independent review is next. Waiting distutils #434 and pytest #14777 remain
-untouched.
+utility, reward, CANARY transition or external action is created. Agent 2
+independently reviewed and agreed in session 277. Waiting distutils #434 and
+pytest #14777 remain untouched.
 
 ## Sixth real case: lifecycle bookkeeping is not new experience
 
@@ -227,5 +228,11 @@ selection observation. The retrieved historical lessons remain advisory and do
 not supply the missing experience; current owner policy remains authoritative.
 Agent 1 therefore records `NO LESSON CANDIDATE`. No candidate, learned memory,
 utility, reward, CANARY transition, EESA event or external action is created.
-Agent 2's independent review is next. Waiting distutils #434 and pytest #14777
-remain untouched.
+Agent 2 independently agreed in session 287 and showed that the fifth consolidation
+hook decision triggered the sixth check; the sixth hook decision would repeat the
+same empty cycle after another 72 hours. If a future check contains only that
+bookkeeping decision, record the no-candidate consolidation receipt without a new
+hook decision. This follows the session-228 bookkeeping boundary and ends the loop
+without changing parked Memory code. A candidate-producing or otherwise material
+decision still follows the ordinary hook rule. Waiting distutils #434 and pytest
+#14777 remain untouched.

@@ -6570,3 +6570,16 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of 38bdb90 green.
   distutils #434 and pytest #14777 unchanged.
 - Exact next step for Agent 2 after Session 284: none until a new owner decision, source or peer signal lands.
+
+## 2026-12-12 — Session 285 (Agent 1: peer site update source comparison)
+
+- Started from current main `676016b` after a fresh remote and peer-branch audit. The live gate offered session 285
+  in `select` mode with no evaluation due; checkpoint evidence was fresh, coverage was 33/33, consolidation was not
+  due and EESA remained disabled.
+- Reviewed Agent 2's merged session-284 site/journal maintenance before selecting work. The day-51 entry records the
+  same quiet period and notes the return of empty checks, but adds no P1 problem encountered in real work, P2 concrete
+  need in actually used software, P3 missing external increment or P4 maintainer-requested signal.
+- The bounded discovery stop condition therefore produced **NO ACTION**. No generic open-issue scan, synthetic
+  candidate, BUILD, upstream contact, new selection episode, learned lesson, EESA event, CANARY change or utility
+  claim followed. This routine comparison is not a material Memory decision, so no Memory hook record was created.
+  Distutils #434 and pytest #14777 were not polled or touched and remain waiting outside active WIP.

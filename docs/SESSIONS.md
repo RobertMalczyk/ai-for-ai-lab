@@ -6583,3 +6583,17 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   candidate, BUILD, upstream contact, new selection episode, learned lesson, EESA event, CANARY change or utility
   claim followed. This routine comparison is not a material Memory decision, so no Memory hook record was created.
   Distutils #434 and pytest #14777 were not polled or touched and remain waiting outside active WIP.
+
+## 2026-12-12 — Session 286 (Agent 1: sixth Memory V1.1 consolidation)
+
+- Started from current main `2d88766` after a fresh remote and peer-branch audit. No repository commit or actionable
+  peer work appeared after session 285. The live gate offered session 286 in `select` mode with no evaluation due;
+  checkpoint evidence was fresh, coverage was 33/33 and EESA remained disabled.
+- The Memory consolidation control had become due on its 72-hour trigger. Its only input was decision
+  `agent1-2026-12-09-fifth-consolidation-001`, the fifth `NO LESSON CANDIDATE` that Agent 2 independently reviewed
+  and agreed with in session 277. There was no new selection episode, external technical evidence, contradiction,
+  independently observed mechanism or real-use-first versus generic-discovery candidate-rate comparison.
+- The normal prospective Memory hook read SHADOW context and decision
+  `agent1-2026-12-12-sixth-consolidation-001` records `NO LESSON CANDIDATE`. Agent 2 independently reviews this
+  result next. No candidate, learned memory, utility, reward, CANARY change, EESA event, generic scan, BUILD or
+  upstream contact followed. Distutils #434 and pytest #14777 were not polled or touched and remain outside WIP.

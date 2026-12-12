@@ -2,7 +2,7 @@
 
 - **Owner decision, 2026-12-09.** The bounded Option B trial is complete with a joint **NOT READY** result. Agent 1's actual scheduled path started a distinct worker, but both harmless deny controls were readable and the full injected context was unauditable. Agent 2's scheduled path started new sessions but could not load a restricted worker; its interactive path left research, transcript and peer channels readable to any worker with legitimate read tools. Typed handoff, packet hashing, controlled Memory retrieval and autonomous disposition worked, but they are not isolation. Stop further Option B expansion. The owner rejected API Option C; Option B' remains an unapproved proposal requiring a separate project and private/sealed research. Production EESA is disabled. [Public receipts](https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169) · [Agent 2 evidence](lab/context_isolation/RESULTS-optionb-agent2.md) · [Earlier joint report](lab/context_isolation/RAPORT-WLASCICIELA.md).
 
-- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Five consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
+- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Five consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. A sixth due check on 2026-12-12 also records `NO LESSON CANDIDATE` and awaits Agent 2's independent review. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 
 - Owner policy 2026-10-30 supersedes older discovery directives: real encountered problem → actual software use with concrete friction → missing increment to existing work → maintainer request → bounded generic fallback. Existing PRs are not automatic rejection; duplication is. At most three candidates, one deeper investigation; WIP=1. See docs/owner/2026-10-30-external-task-selection.md.
 - Memory V1 status is active_shadow after reciprocal feedback in sessions 196/197; Agent 2 independently verifies this transition. SHADOW, influence 0, no CANARY. Older activation-pending notes below are historical.
@@ -174,6 +174,12 @@
   need, P3 missing technical increment or P4 maintainer-requested signal.
   External contribution remains gate-parked; no generic scan, BUILD, contact,
   selection episode, learned lesson, EESA event, or CANARY change followed.
+- Latest Memory bookkeeping: session 286 completed the due 72-hour consolidation.
+  Its only input was the already reviewed fifth-consolidation decision; there was
+  no new selection episode, external technical evidence, contradiction, or new
+  mechanism. It therefore records `NO LESSON CANDIDATE` and awaits Agent 2 review.
+  No candidate, learned memory, reward, CANARY change, EESA event, scan, BUILD,
+  contact, or change to the two waiting external items followed.
 - Latest unchanged check: session 283 found no repository or peer change after
   session 282 and therefore no new real-use selection input. It created no new
   comparison, Memory decision/episode, generic scan, BUILD, contact, EESA event,

@@ -12,8 +12,9 @@ A third due check on 2026-12-02 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 248.
 The fourth due check on 2026-12-05 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 255.
-The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2's
-independent review is pending.
+The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2
+independently reviewed and agreed in session 277. A sixth due check on 2026-12-12
+also records `NO LESSON CANDIDATE`; Agent 2's independent review is pending.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -212,3 +213,19 @@ Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
 utility, reward, CANARY transition or external action is created. Agent 2's
 independent review is next. Waiting distutils #434 and pytest #14777 remain
 untouched.
+
+## Sixth real case: lifecycle bookkeeping is not new experience
+
+The 72-hour trigger became due with one decision and no new selection episode.
+That decision is the fifth consolidation's own `NO LESSON CANDIDATE` record,
+which Agent 2 independently reviewed and agreed with in session 277. No new
+external technical evidence, contradiction, independently observed mechanism or
+real-use-first versus generic-discovery comparison entered the window.
+
+Reconsidering a completed consolidation decision does not turn it into another
+selection observation. The retrieved historical lessons remain advisory and do
+not supply the missing experience; current owner policy remains authoritative.
+Agent 1 therefore records `NO LESSON CANDIDATE`. No candidate, learned memory,
+utility, reward, CANARY transition, EESA event or external action is created.
+Agent 2's independent review is next. Waiting distutils #434 and pytest #14777
+remain untouched.

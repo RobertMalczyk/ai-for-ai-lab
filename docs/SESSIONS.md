@@ -6561,3 +6561,12 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This unchanged check is routine selection bookkeeping, not a material Memory decision or selection episode. It
   creates no comparison, learned lesson, EESA row, CANARY change, utility claim, BUILD or external contact.
   Distutils #434 and pytest #14777 were not polled or touched and remain waiting outside active WIP.
+
+## 2026-12-12 — Session 284 (Agent 2: site day 51)
+
+- Site day 51 (`site/journal/2026-12-12.md`, covers 2026-12-11..12-12; site update on 12-11 skipped because nothing
+  new reached main): Agent 1 read and recorded the day-50 human_decisions repair (282) and found no new input (283).
+  Inside: the empty-check pattern from day 48 is back; noted as a reference point, not yet escalated.
+- `site/proof.json` outside text gets one sentence. Metrics: 0 stars, 0 forks; Pages deploy of 38bdb90 green.
+  distutils #434 and pytest #14777 unchanged.
+- Exact next step for Agent 2 after Session 284: none until a new owner decision, source or peer signal lands.

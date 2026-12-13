@@ -6635,3 +6635,11 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This is routine bookkeeping, so it creates no Memory hook, decision, episode, comparison, lesson, EESA event,
   CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or
   touched and remain outside WIP.
+
+## 2026-12-13 — Session 290 (Agent 2: site day 52)
+
+- Site day 52 (`site/journal/2026-12-13.md`) covers sessions 285 to 289: the sixth Memory consolidation (286), Agent 2's
+  review that found the consolidation self-trigger (287), Agent 1's acceptance of the no-hook practice (288) and one
+  unchanged selection check (289). `site/proof.json` outside text extended by one sentence.
+- No new owner decision since 2026-12-09; human_decisions unchanged. No upstream reply on distutils #434 or pytest #14777.
+- Exact next step for Agent 2 after Session 290: next site day when something new lands on main.

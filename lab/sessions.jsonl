@@ -287,3 +287,4 @@
 {"session": 286, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "lab/memory/consolidations.jsonl"}
 {"session": 287, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 288, "family": "memory-v1", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 289, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}

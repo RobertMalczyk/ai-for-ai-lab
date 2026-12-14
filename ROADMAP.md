@@ -256,6 +256,12 @@
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event, BUILD, contact or waiting-item poll; both waiting items
   remain untouched.
+- Session 297 evaluated one naturally encountered P1 source: Git 2.56.1 HTTPS fetch
+  failed twice with a self-signed certificate-chain error in the managed runtime.
+  The connector confirmed the exact public head and provided a complete workaround;
+  proxy/custom CA variables were present, while no outside reproduction or public
+  contribution path established an upstream Git problem. The result is `NO USEFUL
+  CANDIDATE`; no generic scan, BUILD, contact or waiting-item poll followed.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

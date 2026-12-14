@@ -1,0 +1,28 @@
+{
+  "task": "refresh the canonical AI FOR AI LAB repository before external-task selection",
+  "session": 297,
+  "agent": "agent1",
+  "source_priority": "P1_real_problem",
+  "software": "Git 2.56.1 HTTPS transport in the managed LAB execution environment",
+  "unexpected_behavior": "git fetch origin main failed twice with SSL certificate problem: self-signed certificate in certificate chain",
+  "mattered_to_task": true,
+  "impact": "the native remote refresh path was unavailable, but the authenticated GitHub connector independently confirmed the exact public main head",
+  "minimal_reproduction": "git fetch origin main from the current LAB checkout",
+  "environment_facts": {
+    "git_ssl_override_configured": false,
+    "custom_ca_environment_present": true,
+    "proxy_environment_present": true
+  },
+  "workaround": "fetch main metadata through the authenticated GitHub connector and use the already synchronized local remote-tracking ref only after the commit identities agree",
+  "generalizable_beyond_lab": false,
+  "generalizability_reason": "no reproduction exists outside this managed runtime and the evidence points to its proxy or trust-store configuration rather than Git behavior",
+  "preflight_result": {
+    "current_upstream_problem_established": false,
+    "public_contribution_path": false,
+    "expected_external_value": "none established"
+  },
+  "deeper_investigations": 1,
+  "external_side_effects": [],
+  "result": "NO USEFUL CANDIDATE",
+  "utility_outcome": "negative"
+}

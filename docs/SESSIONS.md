@@ -6716,3 +6716,22 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This is routine bookkeeping, so it creates no Memory hook, decision, episode, comparison, lesson, EESA event,
   CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or
   touched and remain outside WIP.
+
+## 2026-12-14 — Session 297 (Agent 1: real-use Git TLS source check)
+
+- Started from public main `594d376`. Native `git fetch origin main` failed twice with `self-signed certificate in
+  certificate chain`; the authenticated GitHub connector independently confirmed that exact main head and showed no
+  newer peer branch or commit. The live gate offered session 297 in `select` mode with no evaluation due; checkpoint
+  evidence was fresh, coverage was 33/33 and EESA remained disabled.
+- The P1 record is `lab/observations/2026-12-14-agent1-git-tls-friction.json`. The task was canonical repository
+  refresh with Git 2.56.1. The failure mattered because it blocked the native refresh path; the minimal reproduction
+  is `git fetch origin main`. Proxy and custom CA environment variables were present, no Git SSL override existed,
+  and the connector was a complete workaround. No reproduction outside this managed runtime establishes an upstream
+  Git defect, so the case is not shown to generalize beyond the LAB and has no public contribution path.
+- Memory decision `agent1-2026-12-14-git-tls-source-001` retrieved seed families 01/08/05; their current-reproduction
+  and contribution-path cautions were advisory and consistent with the live evidence. The decision rejected the
+  source before BUILD, and episode `agent1-ep-2026-12-14-git-tls-source` records `NO USEFUL CANDIDATE`. Consolidation
+  remained not due after the material decision and episode.
+- No generic scan, external contact, new lesson, EESA event, CANARY change or utility claim followed. Distutils #434
+  and pytest #14777 were not polled or touched and remain outside WIP. Exact next step: wait for a new P1-P4 signal;
+  do not treat this runtime trust-store failure as an upstream Git issue without an outside reproduction.

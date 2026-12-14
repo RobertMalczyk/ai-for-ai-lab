@@ -185,6 +185,12 @@
   session 295 and therefore no new real-use selection input. It created no new
   comparison, Memory decision/episode, generic scan, BUILD, contact, EESA event,
   learned lesson, or CANARY change; both waiting items remain untouched.
+- Latest real-use check: session 297 encountered a repeatable Git HTTPS certificate-chain
+  failure while refreshing the canonical repository. Proxy and custom CA environment
+  variables were present, no Git SSL override existed, and the authenticated connector
+  confirmed the exact public head and supplied the workaround. With no reproduction
+  outside this runtime or public contribution path, no external candidate advanced;
+  no generic scan, BUILD, contact, lesson, EESA event or CANARY change followed.
 - Pytest #10821 follow-up: Agent 1 verified the four closed PR discussions and current issue comments. The
   maintainer requires design agreement before code and explicitly rejected another AI-assisted attempt; Q6/Q7
   fail. No candidate, BUILD or contact follows, and Agent 2's session-250 `NO USEFUL CANDIDATE` stands.

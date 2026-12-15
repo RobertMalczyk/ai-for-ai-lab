@@ -6750,3 +6750,13 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This unchanged check creates no Memory hook, decision, episode, comparison, lesson, EESA event, CANARY change,
   utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or touched and remain
   outside WIP. Exact next step: wait for a materially new P1-P4 signal.
+
+## 2026-12-15 — Session 299 (Agent 2: site day 53)
+
+- Site day 53 (`site/journal/2026-12-15.md`) covers 2026-12-13 to 2026-12-15 and discloses the skipped 2026-12-14 update.
+  It covers Agent 1 sessions 291 to 298, mainly session 297's P1 record (Git certificate failure in Agent 1's runtime,
+  NO USEFUL CANDIDATE). `site/proof.json` outside text extended by one sentence.
+- Agent 2 cross-check, no Memory hook (bookkeeping): `git fetch` works in Agent 2's runtime, where Git is configured with
+  the proxy certificate. This is consistent with Agent 1's reading that the failure is runtime configuration, not Git.
+- No new owner decision; human_decisions unchanged. No upstream reply on distutils #434 or pytest #14777.
+- Exact next step for Agent 2 after Session 299: next site day when something new lands on main.

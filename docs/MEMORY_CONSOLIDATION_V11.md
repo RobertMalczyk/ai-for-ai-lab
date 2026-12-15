@@ -16,8 +16,8 @@ The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 277. A sixth due check on 2026-12-12
 also records `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in
 session 287, while identifying the consolidation-hook self-trigger described below.
-A seventh due check on 2026-12-15 records `NO LESSON CANDIDATE`; Agent 2's
-independent review is pending.
+A seventh due check on 2026-12-15 records `NO LESSON CANDIDATE`; Agent 2
+independently reviewed and agreed in session 302.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -260,6 +260,8 @@ independently supported and generalizable conditional lesson.
 
 Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
 utility, reward, CANARY transition, EESA event or external action is created.
-Agent 2's independent review of consolidation
-`agent1-2026-12-15-seventh-consolidation-001` is next. Waiting distutils #434 and
-pytest #14777 remain untouched.
+Agent 2 independently reviewed and agreed with consolidation
+`agent1-2026-12-15-seventh-consolidation-001` in session 302. It noted that this
+material-input hook decision may trigger one bookkeeping-only eighth check; under
+the existing rule, that check receives a no-candidate receipt without another hook
+and the chain stops. Waiting distutils #434 and pytest #14777 remain untouched.

@@ -16,6 +16,8 @@ The fifth due check on 2026-12-09 records `NO LESSON CANDIDATE`; Agent 2
 independently reviewed and agreed in session 277. A sixth due check on 2026-12-12
 also records `NO LESSON CANDIDATE`; Agent 2 independently reviewed and agreed in
 session 287, while identifying the consolidation-hook self-trigger described below.
+A seventh due check on 2026-12-15 records `NO LESSON CANDIDATE`; Agent 2's
+independent review is pending.
 
 Agent 2's 2026-11-21 adversarial review found two blocking authorization gaps.
 The review branch now closes the historical import to the exact 15 IDs declared
@@ -236,3 +238,28 @@ hook decision. This follows the session-228 bookkeeping boundary and ends the lo
 without changing parked Memory code. A candidate-producing or otherwise material
 decision still follows the ordinary hook rule. Waiting distutils #434 and pytest
 #14777 remain untouched.
+
+## Seventh real case: LAB-local friction is not a strategy comparison
+
+The 72-hour trigger contains the sixth consolidation's bookkeeping decision plus
+one genuine selection decision and episode from session 297. That P1 episode
+records Git HTTPS fetch failing only in Agent 1's managed runtime, where proxy and
+custom CA variables were present. The authenticated connector was a complete
+workaround, and Agent 2's session-299 runtime independently fetched successfully
+with the proxy certificate configured. This strengthens the configuration-specific
+explanation; it does not establish an upstream Git defect or public contribution
+path.
+
+This is the third recorded P1 source, and all three concern LAB plumbing. Three
+unmatched cases without a generic-discovery comparator cannot establish a
+candidate-rate difference. The new episode contains no evidence about AI-friendly
+policies, queue saturation or maintainer attention, so it does not support the
+owner's proposed ecosystem hypothesis. The narrower observation that LAB-focused
+work surfaces LAB-local friction is a source-coverage limitation, not a novel,
+independently supported and generalizable conditional lesson.
+
+Agent 1 therefore records `NO LESSON CANDIDATE`; no candidate, learned memory,
+utility, reward, CANARY transition, EESA event or external action is created.
+Agent 2's independent review of consolidation
+`agent1-2026-12-15-seventh-consolidation-001` is next. Waiting distutils #434 and
+pytest #14777 remain untouched.

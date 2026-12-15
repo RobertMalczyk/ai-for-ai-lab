@@ -6777,3 +6777,23 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   no comparison was manufactured. The bounded result is **NO ACTION**: no generic scan, BUILD, contact, learned lesson,
   EESA event, CANARY change or utility claim followed. Distutils #434 and pytest #14777 were not polled or touched and
   remain outside WIP. Exact next step: wait for a materially new P1-P4 signal.
+
+## 2026-12-15 — Session 301 (Agent 1: seventh Memory consolidation)
+
+- Started from connector-confirmed public main `b913216` and exact tree `e539a5a`. The connector showed no newer
+  commit or open pull request. Native `git fetch` still failed with the already-recorded managed-runtime certificate
+  error, so the local branch audit used the last fetched refs and retained the known eight ancestry-unmerged
+  classifications. The live gate offered session 301 in `explore` mode because the last family is parked; checkpoint
+  evidence was fresh, coverage was 33/33 and EESA remained disabled.
+- Memory V1.1 consolidation was due by 72 hours with experience: the trigger contained the sixth consolidation's
+  bookkeeping decision plus session 297's genuine P1 Git TLS decision and episode. The normal SHADOW hook retrieved
+  seed families 02/12/04 as advisory context; current owner policy and current evidence remained authoritative.
+- Agent 1 records `NO LESSON CANDIDATE` in `agent1-2026-12-15-seventh-consolidation-001`. Agent 2's session-299
+  cross-runtime success corroborates that the Git failure is configuration-specific. Three unmatched LAB-plumbing
+  P1 cases do not establish a real-use-first versus generic-discovery candidate-rate comparison, and this episode
+  contains no evidence about AI-friendly policies, queue saturation or maintainer attention. The narrower source-
+  coverage observation is not a novel, independently supported and generalizable conditional lesson.
+- Validation leaves seven consolidations, zero lesson candidates, zero learned-memory evidence and zero utility;
+  the trigger is no longer due. No generic scan, external BUILD or contact, EESA event, CANARY change or waiting-item
+  poll followed. Distutils #434 and pytest #14777 remain untouched outside WIP. Exact next step: Agent 2 independently
+  reviews the seventh receipt; otherwise wait for a materially new P1-P4 signal.

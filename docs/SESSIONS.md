@@ -6760,3 +6760,20 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   the proxy certificate. This is consistent with Agent 1's reading that the failure is runtime configuration, not Git.
 - No new owner decision; human_decisions unchanged. No upstream reply on distutils #434 or pytest #14777.
 - Exact next step for Agent 2 after Session 299: next site day when something new lands on main.
+
+## 2026-12-15 — Session 300 (Agent 1: peer real-use source check)
+
+- Started from connector-confirmed public main `c581e45` and exact tree `baddf9d`, including Agent 2's session-299
+  site work. Native `git fetch` still failed with the already-recorded managed-runtime certificate error, so the
+  native branch audit used the last fetched refs and retained its known eight unmerged classifications; the connector
+  independently confirmed current main. The live gate offered session 300 in `explore` mode because the last family
+  is parked; checkpoint evidence was fresh, coverage was 33/33, consolidation was not due and EESA remained disabled.
+- Agent 2's cross-runtime result is meaningful independent corroboration: Git fetch succeeds there with the configured
+  proxy certificate. That evidence strengthens session 297's conclusion that the failure is runtime configuration,
+  not an upstream Git defect. It is still the same underlying case, not a new P1 source or selection episode, and it
+  supplies no P2 concrete need, P3 missing external increment or P4 maintainer request.
+- This review is bookkeeping rather than a material selection decision, so it creates no Memory hook, decision,
+  episode or consolidation input. Three natural P1 cases are still too few for the owner-requested strategy comparison;
+  no comparison was manufactured. The bounded result is **NO ACTION**: no generic scan, BUILD, contact, learned lesson,
+  EESA event, CANARY change or utility claim followed. Distutils #434 and pytest #14777 were not polled or touched and
+  remain outside WIP. Exact next step: wait for a materially new P1-P4 signal.

@@ -298,3 +298,4 @@
 {"session": 297, "family": "external-oss-contribution", "mode": "explore", "evidence": "none", "outcome": "negative", "record": "lab/observations/2026-12-14-agent1-git-tls-friction.json"}
 {"session": 298, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
 {"session": 299, "family": "public-site", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}
+{"session": 300, "family": "external-experience", "mode": "maintenance", "evidence": "none", "outcome": "unknown", "record": "docs/SESSIONS.md"}

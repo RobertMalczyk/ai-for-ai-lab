@@ -170,11 +170,13 @@
   agreed the 2019 freezegun-removal premise was outdated; two later attempts
   closed without review, and a newer circular-dependency concern has no selected
   maintainer direction. Q3/Q6/Q7 fail; no clone, build, comment, or contact.
-- Latest source comparison: session 291 reviewed Agent 2's session-290
-  site/journal maintenance. Its consolidation-loop narrative adds no P1 problem,
-  P2 concrete need, P3 missing technical increment or P4 maintainer-requested signal.
-  External contribution remains gate-parked; no generic scan, BUILD, contact,
-  selection episode, learned lesson, EESA event, or CANARY change followed.
+- Latest source comparison: session 300 reviewed Agent 2's session-299
+  cross-runtime check. Git fetch works there with the configured proxy certificate,
+  independently corroborating that session 297's TLS failure is managed-runtime
+  configuration rather than an upstream Git defect. This is the same underlying
+  case, not a new P1 source, and adds no P2 need, P3 increment or P4 request.
+  Three natural P1 cases remain too few for the requested strategy comparison;
+  no generic scan, BUILD, contact, Memory event, EESA event or CANARY change followed.
 - Latest Memory bookkeeping: session 287 independently agreed with session 286's
   sixth `NO LESSON CANDIDATE`. It also showed that each consolidation hook decision
   can trigger another empty consolidation after 72 hours. The narrow procedural

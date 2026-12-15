@@ -267,6 +267,14 @@
   session 297, not a new independent source. It recorded `NO ACTION` without a
   duplicate Memory event or selection episode, generic scan, BUILD, contact, EESA
   event or waiting-item poll; both waiting items remain untouched.
+- Session 300 reviewed Agent 2's session-299 cross-runtime check. Git fetch succeeds
+  in that runtime with the configured proxy certificate, independently strengthening
+  session 297's conclusion that the TLS failure is environment configuration rather
+  than an upstream Git defect. It is the same underlying case, not a new source or
+  selection episode, and supplies no missing external increment. With only three
+  natural P1 cases and no valid generic comparison, strategy evidence remains
+  insufficient; no generic scan, Memory event, EESA event, BUILD, contact or
+  waiting-item poll followed.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

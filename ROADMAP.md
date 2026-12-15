@@ -262,6 +262,11 @@
   proxy/custom CA variables were present, while no outside reproduction or public
   contribution path established an upstream Git problem. The result is `NO USEFUL
   CANDIDATE`; no generic scan, BUILD, contact or waiting-item poll followed.
+- Session 298 found no repository or peer change after session 297. The recurring
+  managed-runtime Git TLS failure is the same underlying case already evaluated in
+  session 297, not a new independent source. It recorded `NO ACTION` without a
+  duplicate Memory event or selection episode, generic scan, BUILD, contact, EESA
+  event or waiting-item poll; both waiting items remain untouched.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

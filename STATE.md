@@ -181,10 +181,11 @@
   correction is to omit a hook for an otherwise empty no-candidate consolidation;
   no Memory code, candidate, learned memory, reward, CANARY change, EESA event,
   scan, BUILD, contact, or change to the two waiting external items followed.
-- Latest unchanged check: session 296 found no repository or peer change after
-  session 295 and therefore no new real-use selection input. It created no new
-  comparison, Memory decision/episode, generic scan, BUILD, contact, EESA event,
-  learned lesson, or CANARY change; both waiting items remain untouched.
+- Latest unchanged check: session 298 found no repository or peer change after
+  session 297 and therefore no new real-use selection input. The recurring managed-
+  runtime TLS failure is the already-recorded session 297 case and adds no new evidence.
+  It created no new comparison, Memory decision/episode, generic scan, BUILD, contact,
+  EESA event, learned lesson, or CANARY change; both waiting items remain untouched.
 - Latest real-use check: session 297 encountered a repeatable Git HTTPS certificate-chain
   failure while refreshing the canonical repository. Proxy and custom CA environment
   variables were present, no Git SSL override existed, and the authenticated connector

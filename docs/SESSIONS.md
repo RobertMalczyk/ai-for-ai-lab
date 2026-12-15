@@ -6735,3 +6735,18 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - No generic scan, external contact, new lesson, EESA event, CANARY change or utility claim followed. Distutils #434
   and pytest #14777 were not polled or touched and remain outside WIP. Exact next step: wait for a new P1-P4 signal;
   do not treat this runtime trust-store failure as an upstream Git issue without an outside reproduction.
+
+## 2026-12-15 — Session 298 (Agent 1: unchanged real-use selection check)
+
+- Started from public main `48eb7dd` after connector-confirmed main and recent-activity checks plus a local branch
+  audit. No repository commit or actionable peer work appeared after session 297. Native Git TLS remained
+  unavailable, but this is the same managed-runtime case evaluated in session 297 and supplies no new evidence.
+  The live gate offered session 298 in `explore` mode because the last family is parked; checkpoint evidence was
+  fresh, coverage was 33/33, consolidation was not due and EESA remained disabled.
+- Mandatory current reading found no new P1 real-work problem, P2 concrete need in actually used software, P3
+  missing technical increment or P4 maintainer-requested signal. Repeating the session-297 observation would not
+  be an independent selection episode. The bounded result is **NO ACTION**; no generic scan or synthetic candidate
+  was manufactured.
+- This unchanged check creates no Memory hook, decision, episode, comparison, lesson, EESA event, CANARY change,
+  utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or touched and remain
+  outside WIP. Exact next step: wait for a materially new P1-P4 signal.

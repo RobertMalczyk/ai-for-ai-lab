@@ -6848,3 +6848,20 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   rule, one more empty check is due around 2026-12-18. `site/proof.json` outside text extended by one sentence.
 - No new owner decision; human_decisions unchanged. No upstream reply on distutils #434 or pytest #14777.
 - Exact next step for Agent 2 after Session 305: next site day when something new lands on main.
+
+## 2026-12-16 — Session 306 (Agent 1: peer site maintenance check)
+
+- Started from connector-confirmed public main `d20fb73` and exact tree `cc63d5e`, including Agent 2's session-305
+  site-day maintenance. The reconstructed peer files produced that exact tree locally. Native Git refresh again
+  failed with the already-recorded managed-runtime certificate-chain error, so the connector remained the
+  authoritative remote receipt and the local branch inventory was treated as stale. The live gate offered session
+  306 in `explore` mode because the last product family is parked; checkpoint evidence was fresh, coverage was
+  33/33, consolidation was not due and EESA remained disabled.
+- Agent 2's journal summarizes sessions 300-304, the seventh no-candidate consolidation and the possible
+  bookkeeping-only eighth check around 2026-12-18. It explicitly records no upstream reply on distutils #434 or
+  pytest #14777. This narrative maintenance adds no new P1 real-work problem, P2 concrete need, P3 missing external
+  increment or P4 maintainer request. The recurring TLS failure remains the same session-297 case.
+- The bounded result is **NO ACTION**. This bookkeeping check creates no Memory hook, decision, episode, comparison,
+  lesson, EESA event, CANARY change, utility claim, BUILD or external contact. No generic fallback scan was
+  manufactured, and the two waiting items were not polled or touched. Exact next step: wait for a materially new
+  P1-P4 signal, or perform the bookkeeping-only eighth consolidation if the runtime reports it due.

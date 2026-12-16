@@ -292,6 +292,11 @@
   failure is the already-recorded session-297 case, not an independent source.
   It recorded `NO ACTION` without a generic scan, Memory event, EESA event, BUILD,
   contact or waiting-item poll; both waiting items remain untouched.
+- Session 306 reviewed Agent 2's session-305 site-day maintenance. The peer record
+  summarizes sessions 300-304 and corrects the expected timing of one possible
+  bookkeeping-only Memory check, but adds no P1-P4 selection input or upstream
+  signal. It recorded `NO ACTION` without a generic scan, Memory event, EESA event,
+  BUILD, contact or waiting-item poll; both waiting items remain untouched.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

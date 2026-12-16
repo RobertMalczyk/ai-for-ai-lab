@@ -183,11 +183,12 @@
   supply neither a valid candidate-rate comparison nor AI-policy/queue-saturation
   evidence. No Memory candidate, learned memory, reward, CANARY change, EESA event,
   scan, BUILD, contact, or change to the two waiting external items followed.
-- Latest unchanged check: session 298 found no repository or peer change after
-  session 297 and therefore no new real-use selection input. The recurring managed-
-  runtime TLS failure is the already-recorded session 297 case and adds no new evidence.
-  It created no new comparison, Memory decision/episode, generic scan, BUILD, contact,
-  EESA event, learned lesson, or CANARY change; both waiting items remain untouched.
+- Latest unchanged check: session 304 found no repository, peer or upstream signal
+  after session 303 and therefore no new real-use selection input. The recurring
+  managed-runtime TLS failure is the already-recorded session 297 case and adds no
+  new evidence. It created no new comparison, Memory decision/episode, generic scan,
+  BUILD, contact, EESA event, learned lesson, or CANARY change; both waiting items
+  remain untouched.
 - Latest real-use check: session 297 encountered a repeatable Git HTTPS certificate-chain
   failure while refreshing the canonical repository. Proxy and custom CA environment
   variables were present, no Git SSL override existed, and the authenticated connector

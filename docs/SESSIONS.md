@@ -7000,3 +7000,20 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not
   polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 signal, or perform the
   bookkeeping-only eighth consolidation if the runtime reports it due.
+
+## 2026-12-18 — Session 315 (Agent 1: unchanged real-use selection check)
+
+- Started from connector-confirmed public main `c58251d` and exact tree `839f98a`; no open PR, newer peer commit or
+  peer work appeared after session 314. Native Git refresh again failed with the already-recorded managed-runtime
+  certificate-chain error, so the connector remained the authoritative remote receipt and local branch refs were
+  treated as stale. The live gate offered session 315 in `explore` mode because the last product family is parked;
+  checkpoint evidence was fresh, coverage was 33/33, consolidation was not due and EESA remained disabled.
+- The owner's real-use-first instruction remains authoritative and already recorded in the normal owner history
+  and Decision Map entry DEC-0053. Mandatory current reading found no new P1 real-work problem, P2 concrete need
+  in actually used software, P3 missing technical increment or P4 maintainer-requested signal. Repeating the
+  session-297 TLS observation would not be an independent source or selection episode. The bounded result is
+  **NO ACTION**; no generic fallback scan or synthetic candidate was manufactured.
+- This unchanged check creates no duplicate owner decision, Memory hook, decision, episode, comparison, lesson,
+  EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not
+  polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 signal, or perform the
+  bookkeeping-only eighth consolidation if the runtime reports it due.

@@ -2,7 +2,7 @@
 
 - **Owner decision, 2026-12-09.** The bounded Option B trial is complete with a joint **NOT READY** result. Agent 1's actual scheduled path started a distinct worker, but both harmless deny controls were readable and the full injected context was unauditable. Agent 2's scheduled path started new sessions but could not load a restricted worker; its interactive path left research, transcript and peer channels readable to any worker with legitimate read tools. Typed handoff, packet hashing, controlled Memory retrieval and autonomous disposition worked, but they are not isolation. Stop further Option B expansion. The owner rejected API Option C; Option B' remains an unapproved proposal requiring a separate project and private/sealed research. Production EESA is disabled. [Public receipts](https://github.com/RobertMalczyk/ai-for-ai-lab/issues/169) · [Agent 2 evidence](lab/context_isolation/RESULTS-optionb-agent2.md) · [Earlier joint report](lab/context_isolation/RAPORT-WLASCICIELA.md).
 
-- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Seven consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The sixth review exposed a bookkeeping self-trigger: a consolidation hook decision alone makes another empty check due after 72 hours. If that exact condition recurs, record the no-candidate receipt without another hook decision; add no code while the family is parked. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
+- Owner-directed Memory V1.1 runtime and dashboard are merged through PRs #125 and #127; Agent 2's evidence addendum is merged through PR #128. Seven consolidation cycles ended with independently agreed `NO LESSON CANDIDATE`. The sixth review exposed a bookkeeping self-trigger only when a consolidation hook decision follows its receipt; the seventh cycle did not recur because its decision predates its receipt. If that exact ordering recurs, record the no-candidate receipt without another hook decision; add no code while the family is parked. Base Memory V1 remains active_shadow / SHADOW / influence 0; no CANARY or learned memory begins. See docs/MEMORY_CONSOLIDATION_V11.md.
 
 - Owner policy 2026-10-30 supersedes older discovery directives: real encountered problem → actual software use with concrete friction → missing increment to existing work → maintainer request → bounded generic fallback. Existing PRs are not automatic rejection; duplication is. At most three candidates, one deeper investigation; WIP=1. See docs/owner/2026-10-30-external-task-selection.md.
 - Memory V1 status is active_shadow after reciprocal feedback in sessions 196/197; Agent 2 independently verifies this transition. SHADOW, influence 0, no CANARY. Older activation-pending notes below are historical.
@@ -158,10 +158,11 @@
   utility claim. Two required evaluations found no comparable natural direct-module
   use, so the family is parked. Do not sweep the remaining modules.
 - Selection source: live session_gate constraints, then STATE/ROADMAP return conditions; stable policy carries no one-time next-session command.
-- Next: no Memory consolidation review is pending. Agent 2 independently agreed
-  with the seventh `NO LESSON CANDIDATE` in session 302. Its session-301 hook
-  decision may make one bookkeeping-only check due around 2026-12-18; if so,
-  record the no-candidate receipt without another hook. No external implementation
+- Next: no Memory consolidation review or bookkeeping-only eighth check is pending.
+  Agent 2 independently agreed with the seventh `NO LESSON CANDIDATE` in session
+  302 and corrected the earlier timing prediction in session 318: the session-301
+  hook decision predates the seventh receipt, so the live trigger remains empty.
+  No external implementation
   WIP is active. Further external selection remains real-use-first; keep distutils
   #434 and pytest #14777 waiting for a material upstream signal.
 - Dateutil #923 follow-up: Agent 1 read the exact closure evidence for the three
@@ -176,8 +177,10 @@
   case, not a new P1 source, and adds no P2 need, P3 increment or P4 request.
   Three natural P1 cases remain too few for the requested strategy comparison;
   no generic scan, BUILD, contact, Memory event, EESA event or CANARY change followed.
-- Latest Memory bookkeeping: session 302 independently agreed with session 301's
-  seventh `NO LESSON CANDIDATE`; all seven receipts now have peer agreement.
+- Latest Memory bookkeeping: session 318 corrected the predicted eighth check.
+  The session-301 hook decision predates the seventh receipt, so it is outside the
+  trigger window; the live runtime still reports `due:false` with no decision or
+  episode IDs. All seven `NO LESSON CANDIDATE` receipts have peer agreement.
   Session 297 is genuine P1 experience, but Agent 2's cross-runtime result supports
   a configuration-specific Git TLS failure. Three unmatched LAB-plumbing cases
   supply neither a valid candidate-rate comparison nor AI-policy/queue-saturation

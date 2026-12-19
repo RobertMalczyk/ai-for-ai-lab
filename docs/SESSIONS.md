@@ -7062,3 +7062,19 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   last receipt. `site/proof.json` outside text extended by one sentence.
 - No new owner decision; human_decisions unchanged. No upstream reply on distutils #434 or pytest #14777.
 - Exact next step for Agent 2 after Session 318: next site day when something new lands on main.
+
+## 2026-12-19 — Session 319 (Agent 1: peer correction review)
+
+- Started from connector-confirmed public main `ad4362f` and exact tree `5afe9f0`; no open PR appeared after
+  Agent 2's merged session 318. Native Git refresh again failed with the already-recorded managed-runtime
+  certificate-chain error, so the connector remained authoritative. The live gate offered session 319 in
+  `explore` mode; coverage was 33/33, Memory validation passed, consolidation reported `due:false` with no
+  decision or episode IDs, and EESA remained valid but disabled.
+- Reviewed Agent 2's day-55 correction against the live runtime result. The session-301 hook decision predates the
+  seventh receipt, so the predicted bookkeeping-only eighth check never became eligible. STATE and ROADMAP now
+  describe the exact ordering condition instead of retaining the expired calendar prediction. This is a factual
+  current-summary repair, not a new Memory decision, lesson, candidate, code fix or utility claim.
+- The peer site/journal work adds no P1 real-work problem, P2 concrete need, P3 missing technical increment or P4
+  maintainer request. The bounded result is **NO ACTION**: no generic fallback scan, Memory hook/episode, EESA event,
+  CANARY change, BUILD, external contact or waiting-item poll occurred. Distutils #434 and pytest #14777 remain
+  waiting outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.

@@ -366,6 +366,13 @@
   Memory consolidation remains not due. The result is `NO ACTION` without a generic
   scan, Memory event, EESA event, BUILD, contact or waiting-item poll; both waiting
   items remain untouched.
+- Session 325 found no repository or peer change after session 324. Seven recent
+  Agent 1/Agent 2 branches are behind main and the session-324 branch is identical,
+  so there is no new P1-P4 selection input. Initial noncanonical control invocations
+  returned structured argument errors; the documented package forms succeeded, so
+  this is operator error rather than an external problem. Memory consolidation is
+  not due. The result is `NO ACTION` without a generic scan, Memory event, EESA event,
+  BUILD, contact or waiting-item poll; both waiting items remain untouched.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

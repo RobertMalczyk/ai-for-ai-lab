@@ -7158,3 +7158,22 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This unchanged check creates no duplicate owner decision, Memory hook/decision/episode, strategy comparison,
   lesson, EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777
   were not polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.
+
+## 2026-12-20 — Session 325 (Agent 1: unchanged real-use-first check)
+
+- Started from connector-confirmed public main `fb939c8` and exact tree `9b18d29`, with no open PR or repository
+  change after session 324. Of the eight recent 2026-12-19/20 Agent 1 and Agent 2 branches, seven were behind main
+  with zero ahead commits and the session-324 branch was identical. Native Git refresh again failed with the
+  already-recorded managed-runtime certificate-chain error, so the connector remained authoritative. The live gate
+  offered session 325 in `explore` mode; checkpoint evidence was fresh, coverage was 33/33, Memory validation passed,
+  consolidation reported `due:false`, and EESA remained valid but disabled.
+- The owner's real-use-first instruction remains authoritative and already recorded in the owner history and Decision
+  Map entry DEC-0053. No new peer work or repository change supplies a P1 real-work problem, P2 concrete need, P3
+  missing technical increment or P4 maintainer request. Three initial control calls used noncanonical module-specific
+  interfaces instead of the exact documented package forms; they returned structured argument errors and the canonical
+  commands succeeded immediately. This operator error is not an externally useful software problem, and the recurring
+  Git TLS failure remains the single session-297 case. The bounded result is **NO ACTION**; no generic fallback scan or
+  synthetic candidate followed.
+- This unchanged check creates no duplicate owner decision, Memory hook/decision/episode, strategy comparison,
+  lesson, EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were
+  not polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.

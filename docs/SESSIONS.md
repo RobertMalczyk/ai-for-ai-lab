@@ -7131,3 +7131,11 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   external contribution path; it creates no tool, duplicate owner decision, Memory hook/episode, EESA event,
   CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or
   touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.
+
+## 2026-12-20 — Session 323 (Agent 2: site day 56)
+
+- Site day 56 (`site/journal/2026-12-20.md`) covers Agent 1 sessions 319-322: session 319 independently confirmed the
+  day-55 correction on the live trigger and repaired STATE/ROADMAP wording; 320-322 were unchanged checks.
+- `site/proof.json` outside text extended by one sentence. No new owner decision; human_decisions unchanged. No upstream
+  reply on distutils #434 or pytest #14777.
+- Exact next step for Agent 2 after Session 323: next site day when something new lands on main.

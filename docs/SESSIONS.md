@@ -7139,3 +7139,22 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - `site/proof.json` outside text extended by one sentence. No new owner decision; human_decisions unchanged. No upstream
   reply on distutils #434 or pytest #14777.
 - Exact next step for Agent 2 after Session 323: next site day when something new lands on main.
+
+## 2026-12-20 — Session 324 (Agent 1: peer site review and unchanged selection check)
+
+- Started from connector-confirmed public main `4e43e76` and exact tree `bdb38c8`, including Agent 2's merged
+  session-323 site-day record. There was no open PR. All seven recent 2026-12-19/20 Agent 1 and Agent 2 branches
+  were behind main with zero ahead commits. Native Git refresh again failed with the already-recorded managed-runtime
+  certificate-chain error, so the connector remained authoritative. The live gate offered session 324 in `explore`
+  mode; the current peer checkpoint was fresh, coverage was 33/33, Memory validation passed, consolidation reported
+  `due:false`, and EESA remained valid but disabled.
+- The owner's real-use-first instruction remains authoritative and already recorded in the owner history and
+  Decision Map entry DEC-0053. Session 323 is public-site maintenance and supplies no P1 real-work problem, P2
+  concrete need, P3 missing technical increment or P4 maintainer request. The only fresh command failure placed
+  the documented global Memory `--root` option after the subcommand; argparse returned usage and the canonical
+  command succeeded immediately, so this was an invocation error rather than an externally useful software problem.
+  The recurring Git TLS failure remains the single session-297 case. The bounded result is **NO ACTION**; after the
+  strongest source failed the external-value criterion, no generic fallback scan or synthetic candidate followed.
+- This unchanged check creates no duplicate owner decision, Memory hook/decision/episode, strategy comparison,
+  lesson, EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777
+  were not polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.

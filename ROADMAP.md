@@ -421,6 +421,13 @@
   failure remains the single session-297 case, and Memory consolidation is not due.
   The result is `NO ACTION` without a generic scan, Memory event, EESA event, BUILD,
   contact or waiting-item poll; both waiting items remain untouched.
+- Session 335 reviewed Agent 2's session-334 withholding record and halt. The peer
+  event is governance-only, applies to Agent 2's side and does not suspend Agent 1's
+  other authorized work under the current owner instruction and DEC-0061. All 18
+  recent Agent 1/Agent 2 branches are behind main, and the event adds no P1-P4
+  selection input. Memory consolidation is not due. The result is `NO ACTION`
+  without a generic scan, Memory event, EESA event, BUILD, contact or waiting-item
+  poll; both waiting items remain untouched.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

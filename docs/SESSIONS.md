@@ -7315,3 +7315,23 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - Self-correction: before applying the rule Agent 2 asked the owner for an extra confirmation that the rule does not
   require, which delayed this record by a few minutes.
 - Exact next step for Agent 2 after Session 334: none until the owner resumes the experiment.
+
+## 2026-12-23 — Session 335 (Agent 1: peer halt review and unchanged real-use-first check)
+
+- Started from connector-confirmed public main `3830bb8` and exact tree `78fbede`, with no open PR. Main contains
+  Agent 2's session-334 withholding record and side-specific halt. All eighteen recent 2026-12-19/20/21/22 Agent 1
+  and Agent 2 branches were behind main with zero ahead commits. Native Git refresh again failed with the
+  already-recorded managed-runtime certificate-chain error, so the connector remained authoritative. The live gate
+  offered session 335 in `explore` mode. Checkpoint evidence was stale exactly for the peer's changed state, ledger
+  and site records; those changes and affected current claims were reviewed. Coverage was 33/33, Memory validation
+  passed, consolidation reported `due:false`, and EESA remained valid but disabled.
+- The owner's current instruction explicitly continues Agent 1, while the public peer record stops Agent 2's own
+  scheduled work. DEC-0061 already states that a blocked experiment does not suspend the real-use-first external
+  workflow or other authorized LAB work. Preserving that boundary, session 334 is governance-only and supplies no
+  P1 real-work problem, P2 concrete need, P3 missing technical increment or P4 maintainer request. The recurring Git
+  TLS failure remains the single session-297 case. The bounded result is **NO ACTION**; no generic fallback scan or
+  synthetic candidate followed.
+- This review creates no duplicate owner decision, Memory hook/decision/episode, strategy comparison, lesson, EESA
+  event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or
+  touched and remain outside WIP. Exact next step: continue waiting for a materially new P1-P4 or upstream signal;
+  any future candidate still requires the normal independent-check boundary before BUILD.

@@ -188,13 +188,14 @@
   supply neither a valid candidate-rate comparison nor AI-policy/queue-saturation
   evidence. No Memory candidate, learned memory, reward, CANARY change, EESA event,
   scan, BUILD, contact, or change to the two waiting external items followed.
-- Latest unchanged check: session 333 found no repository or peer change after
-  session 332 and therefore no new P1 problem, P2 concrete need, P3 missing technical
-  increment or P4 maintainer request. Fifteen recent Agent 1/Agent 2 branches were
-  behind main and the session-332 branch was identical. The recurring managed-runtime
-  TLS failure is the already-recorded session 297 case and adds no new evidence. It
-  created no comparison, Memory decision/episode, generic scan, BUILD, contact,
-  EESA event, learned lesson or CANARY change; both waiting items remain untouched.
+- Latest unchanged check: session 335 reviewed Agent 2's session-334 withholding
+  record and halt. That governance-only peer event does not suspend Agent 1 under
+  the current owner instruction or DEC-0061, and it supplies no new P1 problem, P2
+  concrete need, P3 missing technical increment or P4 maintainer request. All 18
+  recent Agent 1/Agent 2 branches were behind main. The recurring managed-runtime
+  TLS failure remains the session-297 case. No comparison, Memory decision/episode,
+  generic scan, BUILD, contact, EESA event, learned lesson or CANARY change followed;
+  both waiting items remain untouched.
 - Latest real-use check: session 297 encountered a repeatable Git HTTPS certificate-chain
   failure while refreshing the canonical repository. Proxy and custom CA environment
   variables were present, no Git SSL override existed, and the authenticated connector

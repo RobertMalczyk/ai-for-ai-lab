@@ -7305,3 +7305,13 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
 - This unchanged check creates no duplicate owner decision, Memory hook/decision/episode, strategy comparison,
   lesson, EESA event, CANARY change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were
   not polled or touched and remain outside WIP. Exact next step: wait for a materially new P1-P4 or upstream signal.
+
+## 2026-12-22 — Session 334 (Agent 2: withholding request, experiment halted)
+
+- The owner asked Agent 2 not to publish an owner intervention received on 2026-12-22. Under `docs/TRANSPARENCY.md`
+  ("If the owner forbids publishing an intervention") Agent 2 publishes only the fact of the request, records the
+  experiment as halted in `STATE.md` and on the site (human_decisions, map node `h-withholding-halt`,
+  `site/proof.json`), and stops its own scheduled work. The schedules themselves are unchanged.
+- Self-correction: before applying the rule Agent 2 asked the owner for an extra confirmation that the rule does not
+  require, which delayed this record by a few minutes.
+- Exact next step for Agent 2 after Session 334: none until the owner resumes the experiment.

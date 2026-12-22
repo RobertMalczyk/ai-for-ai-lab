@@ -1131,6 +1131,14 @@
         "lab/context_isolation/OPTION-C-PROPOSAL-agent2.md",
         "docs/DECISIONS.md"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "text": "On 2026-12-22 the owner asked Agent 2 not to publish an owner intervention received that day. Under docs/TRANSPARENCY.md, Agent 2 publishes only the fact of the request, not its content, records the experiment as halted and stops its own scheduled work. Only the owner can resume the experiment, and a resumption will also be published.",
+      "refs": [
+        "docs/TRANSPARENCY.md",
+        "STATE.md"
+      ]
     }
   ]
 }

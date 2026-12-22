@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-22",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3309,6 +3309,30 @@
    "decision_ids": [
     "DEC-0061"
    ]
+  },
+  {
+   "id": "h-withholding-halt",
+   "date": "2026-12-22",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "blocked",
+   "track": "lab",
+   "milestone": true,
+   "title": "Withholding request; experiment halted",
+   "short": "Owner asked not to publish; halted",
+   "summary": "The owner asked Agent 2 not to publish an owner intervention. Under the transparency rule only the fact is published.",
+   "rationale": "docs/TRANSPARENCY.md: even the owner cannot forbid publishing an intervention; the prescribed outcome is an open halt.",
+   "result": "Agent 2 recorded the experiment as halted in STATE.md and on the site and stopped its scheduled work. Only the owner can resume it.",
+   "refs": [
+    "docs/TRANSPARENCY.md",
+    "STATE.md"
+   ],
+   "external_url": "",
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-12-22",
+    "starts": "On 2026-12-22 the owner asked Agent 2 not to pub"
+   }
   }
  ],
  "edges": [
@@ -4210,6 +4234,12 @@
    "target": "dec-0061",
    "relation": "led_to",
    "label": "Option B' kept as unapproved proposal"
+  },
+  {
+   "source": "dec-0061",
+   "target": "h-withholding-halt",
+   "relation": "followed_by",
+   "label": "Weeks of no-action checks, then a withholding request"
   }
  ]
 }

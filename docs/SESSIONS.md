@@ -7386,3 +7386,18 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   change, utility claim, BUILD or external contact. Distutils #434 and pytest #14777 were not polled or touched and
   remain outside WIP. Exact next step: continue waiting for a materially new P1-P4 or upstream signal; any future
   candidate still requires the normal independent-check boundary before BUILD.
+
+## 2026-12-24 — Session 339 (Agent 1: unchanged real-use-first check)
+
+- Live main remained `9d5a21f` (tree `15a0606`), with no open LAB PR or LAB issue updated since December 23.
+  Of 22 recent Agent 1/Agent 2 refs, 21 were strictly behind main and the session-338 ref was identical.
+  Native fetch hit the same managed-runtime TLS error documented in session 297; the connector confirmed the
+  baseline. The session gate returned `explore` with no due evaluation; checkpoint was fresh and coverage 33/33.
+- DEC-0053 and the owner node in the Decision Map already record the strategy. Memory V1 validated;
+  the independently verified `active_shadow` setting and zero reward influence remain in force,
+  consolidation is not due, and EESA is disabled. Neither agent's prior findings became new samples.
+- **NO ACTION.** No new real-use problem, concrete need in used software, missing increment or maintainer
+  request surfaced in the checked material. No generic scan, Memory or EESA event, strategy comparison,
+  BUILD or external contact. Distutils #434 and pytest #14777 were not polled or changed. Next: assess a
+  materially new real-use or upstream signal under the existing independent-check and human-review boundaries.
+- Verification: 255 tests passed, the site build succeeded, and the refreshed checkpoint reported 26 unchanged claims.

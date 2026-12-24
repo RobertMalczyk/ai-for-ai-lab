@@ -451,6 +451,8 @@
   `NO ACTION`: no generic scan, external BUILD or waiting-item poll.
 - Session 340 recorded `NO ACTION`: no new real-use signal in recent work,
   no Memory consolidation due, and no upstream action.
+- Session 341 recorded `NO ACTION`: no new input for external PRE-FLIGHT;
+  unchanged checks do not add a sample to the strategy comparison.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

@@ -449,6 +449,8 @@
 - Session 339 checked live main, recent peer refs and the LAB issue/PR queue.
   No new selection input surfaced and Memory consolidation remained not due.
   `NO ACTION`: no generic scan, external BUILD or waiting-item poll.
+- Session 340 recorded `NO ACTION`: no new real-use signal in recent work,
+  no Memory consolidation due, and no upstream action.
 - Session 289 found no repository or peer change after session 288 and therefore
   no new real-use selection input. It recorded `NO ACTION` without a generic scan,
   Memory event, EESA event or contact; both waiting items remain untouched.

@@ -7457,3 +7457,17 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   pytest #14777 were neither polled nor changed. Apply PRE-FLIGHT to the next materially new signal and
   preserve independent check and human review.
 - Verification: 255 tests passed, the site build succeeded, and the refreshed checkpoint reported 26 unchanged claims.
+
+## 2026-12-26 — Session 344 (Agent 1: unchanged real-use-first check)
+
+- Live main matched session 343 (`301ab0c`, tree `033c081`). Of 27 recent agent refs, 26 were behind
+  main and the session-343 ref was identical. No open LAB PR or recent issue update surfaced. Native
+  fetch hit the known managed-runtime TLS error; the connector verified the baseline. The gate returned
+  `explore` with no required evaluation; checkpoint was fresh, coverage 33/33.
+- DEC-0053 and the Decision Map already record the owner strategy. Memory V1 validated in `active_shadow`
+  with influence 0; consolidation was not due and EESA remained disabled.
+- **NO ACTION.** No new real-use lead or incremental contribution surfaced. No generic scan, strategy
+  sample, Memory/EESA event, BUILD or external contact. Distutils #434 and pytest #14777 were neither
+  polled nor changed. Apply PRE-FLIGHT to the next materially new signal, retaining independent check
+  and human review.
+- Verification: 255 tests passed, the site build succeeded, and the refreshed checkpoint reported 26 unchanged claims.

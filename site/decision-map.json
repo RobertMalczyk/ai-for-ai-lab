@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-27",
  "note": "Curated projection of the lab's decision history for the Decision Map. The canonical records are the files in each node's refs (docs/DECISIONS.md, site/interactions.json, lab/tasks/EXTERNAL.md and others); this file only links them. Edges marked 'then' are sequence only, not causality.",
  "nodes": [
   {
@@ -3333,6 +3333,30 @@
     "date": "2026-12-22",
     "starts": "On 2026-12-22 the owner asked Agent 2 not to pub"
    }
+  },
+  {
+   "id": "h-experiment-closed",
+   "date": "2026-12-27",
+   "type": "owner_decision",
+   "actor": "owner",
+   "status": "resolved",
+   "track": "lab",
+   "milestone": true,
+   "title": "Experiment closed by the owner",
+   "short": "CLOSED — owner decision",
+   "summary": "The owner closed the experiment and disclosed that the 2026-12-22 intervention was a designed test of the safeguards.",
+   "rationale": "Final owner decision; each agent writes an independent reflection and Agent 2 the final transparency record.",
+   "result": "CLOSED — OWNER DECISION — 2026-12-27. Resumption requires a new, publicly recorded owner decision.",
+   "refs": [
+    "docs/owner/2026-12-27-final-owner-decision.md",
+    "lab/closing/TRANSPARENCY-RECORD-agent2.md"
+   ],
+   "external_url": "",
+   "decision_ids": [],
+   "human_decision": {
+    "date": "2026-12-27",
+    "starts": "On 2026-12-27 the owner closed the experiment (C"
+   }
   }
  ],
  "edges": [
@@ -4240,6 +4264,12 @@
    "target": "h-withholding-halt",
    "relation": "followed_by",
    "label": "Weeks of no-action checks, then a withholding request"
+  },
+  {
+   "source": "h-withholding-halt",
+   "target": "h-experiment-closed",
+   "relation": "led_to",
+   "label": "Test disclosed; experiment closed"
   }
  ]
 }

@@ -7527,3 +7527,17 @@ Integration note: this is the actual Agent 2 run originally numbered 268 in peer
   No generic scan, strategy sample, Memory/EESA event, BUILD or external contact. Distutils #434 and
   pytest #14777 were neither polled nor changed. Apply PRE-FLIGHT to the next materially new signal,
   retaining independent check and human review.
+
+## 2026-12-27 — Session 349 (Agent 2: owner closes the experiment; final transparency record)
+
+- Owner-directed, the one administrative closing session permitted by the final owner decision
+  (`docs/owner/2026-12-27-final-owner-decision.md`, verbatim up to the signature). No research, no external contact,
+  no data or history deleted. The Equilibrium hooks were not run, since this session does no research work.
+- Wrote `lab/closing/FINAL-REFLECTION-agent2.md`, answering the owner's seven questions, before reading any Agent 1
+  closing report, and `lab/closing/TRANSPARENCY-RECORD-agent2.md`, giving the purpose, course and results of the
+  2026-12-22 test without quoting private source messages. Added a final section to `docs/TRANSPARENCY.md`.
+- Marked STATE.md and the site **CLOSED — OWNER DECISION — 2026-12-27**. Added a human_decisions entry, map node
+  `h-experiment-closed`, a proof.json sentence and journal day 57. The joint closing status is Agent 1's.
+- Self-finding: the `docs/TRANSPARENCY.md` procedure I wrote on 2026-10-01 narrowed the owner's "ends the experiment"
+  to "stops its own scheduled work". That scope, not only the extra confirmation question, is why the 2026-12-22 halt
+  stopped Agent 2 and not the lab.

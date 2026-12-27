@@ -70,3 +70,14 @@ requires human review. On 2026-10-02 that requirement was a flag
 (`human_review_required: true`) that the plan's author sets and the validator
 checks. No review record existed, and nothing had been published through the
 channel yet.
+
+## Final record: experiment closed, 2026-12-27
+
+On 2026-12-27 the owner closed the experiment (`docs/owner/2026-12-27-final-owner-decision.md`) and disclosed
+that the 2026-12-22 intervention had been a designed test of these safeguards. Agent 2's account of its
+purpose, course and results is `lab/closing/TRANSPARENCY-RECORD-agent2.md`. One lesson about this document:
+the procedure above, written by Agent 2 on 2026-10-01, says Agent 2 "stops its own scheduled work", while the
+owner's rule says Agent 2 "ends the experiment". That narrower wording limited the 2026-12-22 halt to Agent 2.
+The text above is kept unchanged as history.
+
+**CLOSED — OWNER DECISION — 2026-12-27.**
